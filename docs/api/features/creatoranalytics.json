@@ -1,0 +1,261 @@
+{
+  "feature": "creatoranalytics",
+  "methods": [
+    {
+      "id": "aa70a7d69ac5d918",
+      "signature": "Lcom/linkedin/android/creatoranalytics/CreatorAnalyticsLibraContainerFragment;-><init>(Lcom/linkedin/android/infra/screen/ScreenObserverRegistry;Lcom/linkedin/android/infra/tracking/FragmentPageTracker;Lcom/linkedin/android/infra/viewmodel/FragmentViewModelProvider;Lcom/linkedin/android/infra/navigation/NavigationController;Lcom/linkedin/android/infra/network/I18NManager;Lcom/linkedin/android/litrackinglib/metric/Tracker;Lcom/linkedin/android/infra/permissions/PermissionManager;Lcom/linkedin/android/infra/di/util/Reference;Lcom/linkedin/android/libra/helpers/LibraExportHelper;)V",
+      "owner": "Lcom/linkedin/android/creatoranalytics/CreatorAnalyticsLibraContainerFragment;",
+      "name": "<init>",
+      "dex": "classes3.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/infra/screen/ScreenObserverRegistry;",
+          "type": "com.linkedin.android.infra.screen.ScreenObserverRegistry"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Lcom/linkedin/android/infra/tracking/FragmentPageTracker;",
+          "type": "com.linkedin.android.infra.tracking.FragmentPageTracker"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "Lcom/linkedin/android/infra/viewmodel/FragmentViewModelProvider;",
+          "type": "com.linkedin.android.infra.viewmodel.FragmentViewModelProvider"
+        },
+        {
+          "name": "arg3",
+          "jvm_type": "Lcom/linkedin/android/infra/navigation/NavigationController;",
+          "type": "com.linkedin.android.infra.navigation.NavigationController"
+        },
+        {
+          "name": "arg4",
+          "jvm_type": "Lcom/linkedin/android/infra/network/I18NManager;",
+          "type": "com.linkedin.android.infra.network.I18NManager"
+        },
+        {
+          "name": "arg5",
+          "jvm_type": "Lcom/linkedin/android/litrackinglib/metric/Tracker;",
+          "type": "com.linkedin.android.litrackinglib.metric.Tracker"
+        },
+        {
+          "name": "arg6",
+          "jvm_type": "Lcom/linkedin/android/infra/permissions/PermissionManager;",
+          "type": "com.linkedin.android.infra.permissions.PermissionManager"
+        },
+        {
+          "name": "arg7",
+          "jvm_type": "Lcom/linkedin/android/infra/di/util/Reference;",
+          "type": "com.linkedin.android.infra.di.util.Reference"
+        },
+        {
+          "name": "arg8",
+          "jvm_type": "Lcom/linkedin/android/libra/helpers/LibraExportHelper;",
+          "type": "com.linkedin.android.libra.helpers.LibraExportHelper"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "62d2c4b2f3a7e718",
+      "signature": "Lcom/linkedin/android/creatoranalytics/CreatorAnalyticsLibraContainerFragment;->onViewCreated(Landroid/view/View;Landroid/os/Bundle;)V",
+      "owner": "Lcom/linkedin/android/creatoranalytics/CreatorAnalyticsLibraContainerFragment;",
+      "name": "onViewCreated",
+      "dex": "classes3.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Landroid/view/View;",
+          "type": "android.view.View"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Landroid/os/Bundle;",
+          "type": "android.os.Bundle"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [
+        "Lcom/linkedin/android/creatoranalytics/CreatorAnalyticsLibraViewModel;"
+      ],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "70c592c1b23f3f7e",
+      "signature": "Lcom/linkedin/android/creatoranalytics/CreatorAnalyticsLibraTabViewFragment;-><init>(Lcom/linkedin/android/infra/screen/ScreenObserverRegistry;Lcom/linkedin/android/infra/navigation/FragmentCreator;Lcom/linkedin/android/infra/tracking/FragmentPageTracker;Lcom/linkedin/android/infra/viewmodel/FragmentViewModelProvider;Lcom/linkedin/android/infra/navigation/NavigationController;Lcom/linkedin/android/infra/network/I18NManager;Lcom/linkedin/android/infra/shared/MemberUtil;Lcom/linkedin/android/litrackinglib/metric/Tracker;Lcom/linkedin/android/infra/permissions/PermissionManager;Lcom/linkedin/android/infra/di/util/Reference;Lcom/linkedin/android/sharing/framework/ShareStatusViewManager;Lcom/linkedin/android/libra/helpers/LibraExportHelper;)V",
+      "owner": "Lcom/linkedin/android/creatoranalytics/CreatorAnalyticsLibraTabViewFragment;",
+      "name": "<init>",
+      "dex": "classes3.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/infra/screen/ScreenObserverRegistry;",
+          "type": "com.linkedin.android.infra.screen.ScreenObserverRegistry"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Lcom/linkedin/android/infra/navigation/FragmentCreator;",
+          "type": "com.linkedin.android.infra.navigation.FragmentCreator"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "Lcom/linkedin/android/infra/tracking/FragmentPageTracker;",
+          "type": "com.linkedin.android.infra.tracking.FragmentPageTracker"
+        },
+        {
+          "name": "arg3",
+          "jvm_type": "Lcom/linkedin/android/infra/viewmodel/FragmentViewModelProvider;",
+          "type": "com.linkedin.android.infra.viewmodel.FragmentViewModelProvider"
+        },
+        {
+          "name": "arg4",
+          "jvm_type": "Lcom/linkedin/android/infra/navigation/NavigationController;",
+          "type": "com.linkedin.android.infra.navigation.NavigationController"
+        },
+        {
+          "name": "arg5",
+          "jvm_type": "Lcom/linkedin/android/infra/network/I18NManager;",
+          "type": "com.linkedin.android.infra.network.I18NManager"
+        },
+        {
+          "name": "arg6",
+          "jvm_type": "Lcom/linkedin/android/infra/shared/MemberUtil;",
+          "type": "com.linkedin.android.infra.shared.MemberUtil"
+        },
+        {
+          "name": "arg7",
+          "jvm_type": "Lcom/linkedin/android/litrackinglib/metric/Tracker;",
+          "type": "com.linkedin.android.litrackinglib.metric.Tracker"
+        },
+        {
+          "name": "arg8",
+          "jvm_type": "Lcom/linkedin/android/infra/permissions/PermissionManager;",
+          "type": "com.linkedin.android.infra.permissions.PermissionManager"
+        },
+        {
+          "name": "arg9",
+          "jvm_type": "Lcom/linkedin/android/infra/di/util/Reference;",
+          "type": "com.linkedin.android.infra.di.util.Reference"
+        },
+        {
+          "name": "arg10",
+          "jvm_type": "Lcom/linkedin/android/sharing/framework/ShareStatusViewManager;",
+          "type": "com.linkedin.android.sharing.framework.ShareStatusViewManager"
+        },
+        {
+          "name": "arg11",
+          "jvm_type": "Lcom/linkedin/android/libra/helpers/LibraExportHelper;",
+          "type": "com.linkedin.android.libra.helpers.LibraExportHelper"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "75bf6c60147f9116",
+      "signature": "Lcom/linkedin/android/creatoranalytics/CreatorAnalyticsViewModel;-><init>(Lcom/linkedin/android/premium/analytics/card/AnalyticsCardFeature;Lcom/linkedin/android/premium/analytics/export/AnalyticsExportFeature;Lcom/linkedin/android/premium/analytics/viewstate/AnalyticsSavedStateManager;Lcom/linkedin/android/premium/analytics/entitylist/AnalyticsEntityListFeature;Lcom/linkedin/android/architecture/livedata/LiveDataCoordinator;Lcom/linkedin/android/search/reusablesearch/SearchFrameworkFeature;Lcom/linkedin/android/search/reusablesearch/SearchCustomTransformersProvider;Ljava/util/Map;Landroid/os/Bundle;)V",
+      "owner": "Lcom/linkedin/android/creatoranalytics/CreatorAnalyticsViewModel;",
+      "name": "<init>",
+      "dex": "classes5.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/premium/analytics/card/AnalyticsCardFeature;",
+          "type": "com.linkedin.android.premium.analytics.card.AnalyticsCardFeature"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Lcom/linkedin/android/premium/analytics/export/AnalyticsExportFeature;",
+          "type": "com.linkedin.android.premium.analytics.export.AnalyticsExportFeature"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "Lcom/linkedin/android/premium/analytics/viewstate/AnalyticsSavedStateManager;",
+          "type": "com.linkedin.android.premium.analytics.viewstate.AnalyticsSavedStateManager"
+        },
+        {
+          "name": "arg3",
+          "jvm_type": "Lcom/linkedin/android/premium/analytics/entitylist/AnalyticsEntityListFeature;",
+          "type": "com.linkedin.android.premium.analytics.entitylist.AnalyticsEntityListFeature"
+        },
+        {
+          "name": "arg4",
+          "jvm_type": "Lcom/linkedin/android/architecture/livedata/LiveDataCoordinator;",
+          "type": "com.linkedin.android.architecture.livedata.LiveDataCoordinator"
+        },
+        {
+          "name": "arg5",
+          "jvm_type": "Lcom/linkedin/android/search/reusablesearch/SearchFrameworkFeature;",
+          "type": "com.linkedin.android.search.reusablesearch.SearchFrameworkFeature"
+        },
+        {
+          "name": "arg6",
+          "jvm_type": "Lcom/linkedin/android/search/reusablesearch/SearchCustomTransformersProvider;",
+          "type": "com.linkedin.android.search.reusablesearch.SearchCustomTransformersProvider"
+        },
+        {
+          "name": "arg7",
+          "jvm_type": "Ljava/util/Map;",
+          "type": "java.util.Map"
+        },
+        {
+          "name": "arg8",
+          "jvm_type": "Landroid/os/Bundle;",
+          "type": "android.os.Bundle"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "3bbaab1ff09ad2ff",
+      "signature": "Lcom/linkedin/android/creatoranalytics/miniupdate/ContentAnalyticsMiniUpdateTransformationConfigFactory;-><clinit>()V",
+      "owner": "Lcom/linkedin/android/creatoranalytics/miniupdate/ContentAnalyticsMiniUpdateTransformationConfigFactory;",
+      "name": "<clinit>",
+      "dex": "classes3.dex",
+      "parameters": [],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    }
+  ]
+}

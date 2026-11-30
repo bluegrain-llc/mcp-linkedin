@@ -1,0 +1,96 @@
+{
+  "feature": "identity",
+  "methods": [
+    {
+      "id": "1ecacbd25602bace",
+      "signature": "Lcom/linkedin/android/identity/profile/games/GamesWebViewBundleBuilder$Companion;->getPlayUrl(Landroid/os/Bundle;)Ljava/lang/String;",
+      "owner": "Lcom/linkedin/android/identity/profile/games/GamesWebViewBundleBuilder$Companion;",
+      "name": "getPlayUrl",
+      "dex": "classes6.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Landroid/os/Bundle;",
+          "type": "android.os.Bundle"
+        }
+      ],
+      "return_type": "java.lang.String",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [
+        "/",
+        "https://www.linkedin.com/games/view/"
+      ],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "d612d7bd0b8a7b52",
+      "signature": "Lcom/linkedin/android/identity/shared/IdentityApplicationModule;->provideNotificationsShortcut(Landroid/content/Context;Lcom/linkedin/android/home/HomeIntent;Lcom/linkedin/android/infra/network/I18NManager;)Landroid/content/pm/ShortcutInfo;",
+      "owner": "Lcom/linkedin/android/identity/shared/IdentityApplicationModule;",
+      "name": "provideNotificationsShortcut",
+      "dex": "classes5.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Landroid/content/Context;",
+          "type": "android.content.Context"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Lcom/linkedin/android/home/HomeIntent;",
+          "type": "com.linkedin.android.home.HomeIntent"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "Lcom/linkedin/android/infra/network/I18NManager;",
+          "type": "com.linkedin.android.infra.network.I18NManager"
+        }
+      ],
+      "return_type": "android.content.pm.ShortcutInfo",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 60,
+          "target": "Lcom/linkedin/android/infra/app/ShortcutHelper;->createAppShortcutInfo(Landroid/content/Context; Lcom/linkedin/android/home/HomeIntent; Lcom/linkedin/android/home/HomeBundle; Lcom/linkedin/android/deeplink/routes/LinkingRoutes; Ljava/lang/String; I Ljava/lang/String; Landroid/content/Intent;)Landroid/content/pm/ShortcutInfo;",
+          "arguments": [
+            {
+              "expr": "parameter:arg0",
+              "type": "android.content.Context"
+            },
+            {
+              "expr": "parameter:arg1",
+              "type": "com.linkedin.android.home.HomeIntent"
+            },
+            {
+              "new": "Lcom/linkedin/android/home/HomeBundle;",
+              "expr": "new:Lcom/linkedin/android/home/HomeBundle;",
+              "constructor_arguments": []
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/deeplink/routes/LinkingRoutes;->NOTIFICATIONS Lcom/linkedin/android/deeplink/routes/LinkingRoutes;"
+            },
+            "Notifications",
+            2131232649,
+            {
+              "expr": "getString(parameter:arg2,2132023459)",
+              "result_of": "Lcom/linkedin/android/infra/network/I18NManagerImpl;->getString(I)Ljava/lang/String;"
+            },
+            0
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    }
+  ]
+}

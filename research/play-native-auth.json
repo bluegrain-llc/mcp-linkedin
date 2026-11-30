@@ -1,0 +1,45 @@
+{
+  "play_version": "4.1.1276",
+  "version_code": 218400,
+  "base_apk_sha256": "392506632957f74bc68c7491925d0a461979cb2154621d52b18c56ae5d2bee54",
+  "auth_origin": "https://www.linkedin.com",
+  "auth_path": "/uas/authenticate",
+  "method": "POST",
+  "form_fields": [
+    "session_key",
+    "session_password",
+    "rememberMeOptIn",
+    "first-party cookie name/value pairs"
+  ],
+  "content_type": "application/x-www-form-urlencoded",
+  "csrf": "AuthModule.HttpStack.getCookie creates JSESSIONID through CsrfCookieHelper. Token: ajax: plus 19-digit decimal Math.abs(SecureRandom.nextLong()), MIN_VALUE mapped to MAX_VALUE. This skips the generic auth-library GET fallback.",
+  "headers": {
+    "User-Agent": "ANDROID OS (AuthHttpStackWrapper)",
+    "X-LI-User-Agent": "LIAuthLibrary:0.0.3 com.linkedin.android:4.1.1276 MANUFACTURER_MODEL:android_RELEASE",
+    "X-UDID": "persisted UUID string, Installation.id",
+    "X-LI-Track": "networking.util.XLiTrackHeader JSON; different from the unused generic NetworkUtils track helper",
+    "X-LI-Lang": "locale with underscore",
+    "Accept-Language": "locale with hyphen",
+    "Csrf-Token": "JSESSIONID value",
+    "X-RestLi-Protocol-Version": "2.0.0"
+  },
+  "implementation_limits": [
+    "Independent httpx implementation, not the Android runtime or Chromium network engine.",
+    "Generic ANDROID OS User-Agent is reused for API requests; its exact underlying engine default has not been captured on the wire.",
+    "Optional AppConfig mpName/mpVersion and Android runtime integrity/anti-abuse machinery are not reproduced.",
+    "Challenge responses stop login; native challenge completion is not implemented.",
+    "Native authentication, authenticated API reads, and writes have not been live verified."
+  ],
+  "evidence_files": {
+    "com/linkedin/android/liauthlib/LiAuthImpl.java": "be04d0eca8c4f8176284bbb595bfd7de9539c00d5dbe4bea29c1b6783b7c9ed3",
+    "com/linkedin/android/liauthlib/network/NetworkUtils.java": "32b37d2244e135899cb3d9865a3817ced77df5cdcc1e37353f3912c3d8c3b534",
+    "com/linkedin/android/liauthlib/network/impl/AuthHttpStackWrapper.java": "6efac855bac0cfc81780f0661655f6c6a23b628a02b70c0c3aa92ba112ef9334",
+    "com/linkedin/android/infra/modules/AuthModule.java": "9d5ab9e21f1b61b278ca802c1e168e21d13b800b117ad376d073823baf39fc64",
+    "com/linkedin/android/networking/cookies/CsrfCookieHelper.java": "636f80de072ed61187a31eea21b4547951f99be98ad7b9c49c796bc8a73d4eaf",
+    "com/linkedin/android/networking/util/HeaderUtil.java": "b800bb88e1b882aa52939bd69156b36b6982585e5988a76a0e75747832163e94",
+    "com/linkedin/android/networking/util/Installation.java": "b181273f6e013a745d88ed36b41cf46acd0f0ae342f5775dd546e7cbd16630e7",
+    "com/linkedin/android/networking/util/XLiTrackHeader.java": "645f77d42b67d4c131fe36faa08c1a135a0b0e0b24f01fc12dda1aeebc17a36b",
+    "com/linkedin/android/growth/login/LoginRepository.java": "c05b0447f9f8e33c6439caf3d165bf73452cf7d4734a869f59b32b3eda1d5301"
+  },
+  "live_authenticated": false
+}

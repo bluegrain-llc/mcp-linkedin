@@ -1,0 +1,833 @@
+{
+  "feature": "realtime",
+  "methods": [
+    {
+      "id": "2b7fb9cdcc7c143d",
+      "signature": "Lcom/linkedin/android/realtime/api/FlowRealTimeSystemManager;-><init>(Landroid/content/Context;Lcom/linkedin/android/litrackinglib/metric/Tracker;Lcom/linkedin/android/networking/AppConfig;Ljava/lang/String;Lcom/google/firebase/messaging/GmsRpc;Lcom/linkedin/android/realtime/api/RealTimeHeaders;Lcom/linkedin/android/messaging/realtime/RealTimeHelper$$ExternalSyntheticLambda0;Lkotlin/coroutines/CoroutineContext;)V",
+      "owner": "Lcom/linkedin/android/realtime/api/FlowRealTimeSystemManager;",
+      "name": "<init>",
+      "dex": "classes6.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Landroid/content/Context;",
+          "type": "android.content.Context"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Lcom/linkedin/android/litrackinglib/metric/Tracker;",
+          "type": "com.linkedin.android.litrackinglib.metric.Tracker"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "Lcom/linkedin/android/networking/AppConfig;",
+          "type": "com.linkedin.android.networking.AppConfig"
+        },
+        {
+          "name": "arg3",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        },
+        {
+          "name": "arg4",
+          "jvm_type": "Lcom/google/firebase/messaging/GmsRpc;",
+          "type": "com.google.firebase.messaging.GmsRpc"
+        },
+        {
+          "name": "arg5",
+          "jvm_type": "Lcom/linkedin/android/realtime/api/RealTimeHeaders;",
+          "type": "com.linkedin.android.realtime.api.RealTimeHeaders"
+        },
+        {
+          "name": "arg6",
+          "jvm_type": "Lcom/linkedin/android/messaging/realtime/RealTimeHelper$$ExternalSyntheticLambda0;",
+          "type": "com.linkedin.android.messaging.realtime.RealTimeHelper$$ExternalSyntheticLambda0"
+        },
+        {
+          "name": "arg7",
+          "jvm_type": "Lkotlin/coroutines/CoroutineContext;",
+          "type": "kotlin.coroutines.CoroutineContext"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 196,
+          "target": "Lcom/linkedin/android/realtime/api/RealTimeConfig$Builder;-><init>(Landroid/content/Context; Lcom/linkedin/android/networking/NetworkClient; Lcom/linkedin/android/networking/util/NetworkMonitor; Lcom/linkedin/android/networking/interfaces/RequestFactory; Lcom/linkedin/android/networking/LongPollStreamNetworkClient; Lcom/linkedin/android/litrackinglib/metric/Tracker; Lcom/linkedin/android/datamanager/DataRequestBodyFactory; Lcom/linkedin/android/datamanager/DataResponseParserFactory; Lcom/linkedin/android/realtime/api/DefaultConnectionRetryStrategy;)V",
+          "arguments": [
+            {
+              "new": "Lcom/linkedin/android/realtime/api/RealTimeConfig$Builder;",
+              "expr": "new:Lcom/linkedin/android/realtime/api/RealTimeConfig$Builder;"
+            },
+            {
+              "expr": "parameter:arg0",
+              "type": "android.content.Context"
+            },
+            {
+              "expr": "field:Lcom/google/firebase/messaging/GmsRpc;->app Ljava/lang/Object;"
+            },
+            {
+              "expr": "field:Lcom/google/firebase/messaging/GmsRpc;->metadata Ljava/lang/Object;"
+            },
+            {
+              "expr": "field:Lcom/google/firebase/messaging/GmsRpc;->rpc Ljava/lang/Object;"
+            },
+            {
+              "expr": "field:Lcom/google/firebase/messaging/GmsRpc;->userAgentPublisher Ljava/lang/Object;"
+            },
+            {
+              "expr": "parameter:arg1",
+              "type": "com.linkedin.android.litrackinglib.metric.Tracker"
+            },
+            {
+              "expr": "field:Lcom/google/firebase/messaging/GmsRpc;->heartbeatInfo Ljava/lang/Object;"
+            },
+            {
+              "expr": "field:Lcom/google/firebase/messaging/GmsRpc;->firebaseInstallations Ljava/lang/Object;"
+            },
+            {
+              "new": "Lcom/linkedin/android/realtime/api/DefaultConnectionRetryStrategy;",
+              "expr": "new:Lcom/linkedin/android/realtime/api/DefaultConnectionRetryStrategy;",
+              "constructor_arguments": []
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "725a9e09aa3d551f",
+      "signature": "Lcom/linkedin/android/realtime/api/LiveDataRealTimeSystemManager;-><init>(Landroid/content/Context;Lcom/linkedin/android/litrackinglib/metric/Tracker;Lcom/linkedin/android/networking/AppConfig;Ljava/lang/String;Lcom/google/firebase/messaging/GmsRpc;Lcom/linkedin/android/realtime/api/RealTimeHeaders;Lcom/linkedin/android/messaging/realtime/RealTimeHelper$$ExternalSyntheticLambda0;Lcom/linkedin/android/messaging/realtime/RealTimeHelper$$ExternalSyntheticLambda0;)V",
+      "owner": "Lcom/linkedin/android/realtime/api/LiveDataRealTimeSystemManager;",
+      "name": "<init>",
+      "dex": "classes6.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Landroid/content/Context;",
+          "type": "android.content.Context"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Lcom/linkedin/android/litrackinglib/metric/Tracker;",
+          "type": "com.linkedin.android.litrackinglib.metric.Tracker"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "Lcom/linkedin/android/networking/AppConfig;",
+          "type": "com.linkedin.android.networking.AppConfig"
+        },
+        {
+          "name": "arg3",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        },
+        {
+          "name": "arg4",
+          "jvm_type": "Lcom/google/firebase/messaging/GmsRpc;",
+          "type": "com.google.firebase.messaging.GmsRpc"
+        },
+        {
+          "name": "arg5",
+          "jvm_type": "Lcom/linkedin/android/realtime/api/RealTimeHeaders;",
+          "type": "com.linkedin.android.realtime.api.RealTimeHeaders"
+        },
+        {
+          "name": "arg6",
+          "jvm_type": "Lcom/linkedin/android/messaging/realtime/RealTimeHelper$$ExternalSyntheticLambda0;",
+          "type": "com.linkedin.android.messaging.realtime.RealTimeHelper$$ExternalSyntheticLambda0"
+        },
+        {
+          "name": "arg7",
+          "jvm_type": "Lcom/linkedin/android/messaging/realtime/RealTimeHelper$$ExternalSyntheticLambda0;",
+          "type": "com.linkedin.android.messaging.realtime.RealTimeHelper$$ExternalSyntheticLambda0"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 312,
+          "target": "Lcom/linkedin/android/realtime/api/RealTimeConfig$Builder;-><init>(Landroid/content/Context; Lcom/linkedin/android/networking/NetworkClient; Lcom/linkedin/android/networking/util/NetworkMonitor; Lcom/linkedin/android/networking/interfaces/RequestFactory; Lcom/linkedin/android/networking/LongPollStreamNetworkClient; Lcom/linkedin/android/litrackinglib/metric/Tracker; Lcom/linkedin/android/datamanager/DataRequestBodyFactory; Lcom/linkedin/android/datamanager/DataResponseParserFactory; Lcom/linkedin/android/realtime/api/DefaultConnectionRetryStrategy;)V",
+          "arguments": [
+            {
+              "new": "Lcom/linkedin/android/realtime/api/RealTimeConfig$Builder;",
+              "expr": "new:Lcom/linkedin/android/realtime/api/RealTimeConfig$Builder;"
+            },
+            {
+              "expr": "parameter:arg0",
+              "type": "android.content.Context"
+            },
+            {
+              "expr": "field:Lcom/google/firebase/messaging/GmsRpc;->app Ljava/lang/Object;"
+            },
+            {
+              "expr": "field:Lcom/google/firebase/messaging/GmsRpc;->metadata Ljava/lang/Object;"
+            },
+            {
+              "expr": "field:Lcom/google/firebase/messaging/GmsRpc;->rpc Ljava/lang/Object;"
+            },
+            {
+              "expr": "field:Lcom/google/firebase/messaging/GmsRpc;->userAgentPublisher Ljava/lang/Object;"
+            },
+            {
+              "expr": "parameter:arg1",
+              "type": "com.linkedin.android.litrackinglib.metric.Tracker"
+            },
+            {
+              "expr": "field:Lcom/google/firebase/messaging/GmsRpc;->heartbeatInfo Ljava/lang/Object;"
+            },
+            {
+              "expr": "field:Lcom/google/firebase/messaging/GmsRpc;->firebaseInstallations Ljava/lang/Object;"
+            },
+            {
+              "new": "Lcom/linkedin/android/realtime/api/DefaultConnectionRetryStrategy;",
+              "expr": "new:Lcom/linkedin/android/realtime/api/DefaultConnectionRetryStrategy;",
+              "constructor_arguments": []
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "8c329f1691059649",
+      "signature": "Lcom/linkedin/android/realtime/api/RealTimeConfig$Builder;->build()Lcom/linkedin/android/realtime/api/RealTimeConfig;",
+      "owner": "Lcom/linkedin/android/realtime/api/RealTimeConfig$Builder;",
+      "name": "build",
+      "dex": "classes6.dex",
+      "parameters": [],
+      "return_type": "com.linkedin.android.realtime.api.RealTimeConfig",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 136,
+          "target": "Lcom/linkedin/android/realtime/api/RealTimeConfig;-><init>(Landroid/content/Context; Lcom/linkedin/android/networking/NetworkClient; Lcom/linkedin/android/networking/util/NetworkMonitor; Lcom/linkedin/android/networking/interfaces/RequestFactory; Lcom/linkedin/android/networking/LongPollStreamNetworkClient; Lcom/linkedin/android/litrackinglib/metric/Tracker; Lcom/linkedin/android/datamanager/DataRequestBodyFactory; Lcom/linkedin/android/datamanager/DataResponseParserFactory; Lcom/linkedin/android/paymentslibrary/gpb/lbp/GpbProductDetailsResource$$ExternalSyntheticLambda0; Lcom/linkedin/android/paymentslibrary/gpb/lbp/GpbProductDetailsResource$$ExternalSyntheticLambda0; Lcom/linkedin/android/realtime/api/RealTimeConfig$ConnectionStateListener; Lcom/linkedin/android/realtime/api/DefaultConnectionRetryStrategy; Lcom/linkedin/android/networking/AppConfig; Ljava/lang/String; I J Z Z J Lcom/linkedin/android/profile/photo/edit/ProfilePhotoEditFilterPanelPresenter$$ExternalSyntheticLambda1;)V",
+          "arguments": [
+            {
+              "new": "Lcom/linkedin/android/realtime/api/RealTimeConfig;",
+              "expr": "new:Lcom/linkedin/android/realtime/api/RealTimeConfig;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/realtime/api/RealTimeConfig$Builder;->applicationContext Landroid/content/Context;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/realtime/api/RealTimeConfig$Builder;->networkClient Lcom/linkedin/android/networking/NetworkClient;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/realtime/api/RealTimeConfig$Builder;->networkMonitor Lcom/linkedin/android/networking/util/NetworkMonitor;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/realtime/api/RealTimeConfig$Builder;->requestFactory Lcom/linkedin/android/networking/interfaces/RequestFactory;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/realtime/api/RealTimeConfig$Builder;->longPollNetworkClient Lcom/linkedin/android/networking/LongPollStreamNetworkClient;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/realtime/api/RealTimeConfig$Builder;->tracker Lcom/linkedin/android/litrackinglib/metric/Tracker;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/realtime/api/RealTimeConfig$Builder;->requestBodyFactory Lcom/linkedin/android/datamanager/DataRequestBodyFactory;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/realtime/api/RealTimeConfig$Builder;->responseParserFactory Lcom/linkedin/android/datamanager/DataResponseParserFactory;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/realtime/api/RealTimeConfig$Builder;->connectionListener Lcom/linkedin/android/paymentslibrary/gpb/lbp/GpbProductDetailsResource$$ExternalSyntheticLambda0;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/realtime/api/RealTimeConfig$Builder;->connectionChangeListener Lcom/linkedin/android/paymentslibrary/gpb/lbp/GpbProductDetailsResource$$ExternalSyntheticLambda0;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/realtime/api/RealTimeConfig$Builder;->connectionStateListener Lcom/linkedin/android/realtime/api/RealTimeConfig$ConnectionStateListener;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/realtime/api/RealTimeConfig$Builder;->connectionRetryStrategy Lcom/linkedin/android/realtime/api/DefaultConnectionRetryStrategy;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/realtime/api/RealTimeConfig$Builder;->appConfig Lcom/linkedin/android/networking/AppConfig;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/realtime/api/RealTimeConfig$Builder;->clientId Ljava/lang/String;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/realtime/api/RealTimeConfig$Builder;->longPollTimeoutMillis I"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/realtime/api/RealTimeConfig$Builder;->serverDropReconnectThresholdMillis J"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/realtime/api/RealTimeConfig$Builder;->applicationContext Landroid/content/Context;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/realtime/api/RealTimeConfig$Builder;->useTunnelRequest Z"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/realtime/api/RealTimeConfig$Builder;->respectPreSubscribedTopics Z"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/realtime/api/RealTimeConfig$Builder;->onlineHeartBeatIntervalMillis J"
+            },
+            {
+              "expr": "register:v21"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/realtime/api/RealTimeConfig$Builder;->failedEventReceivedListener Lcom/linkedin/android/profile/photo/edit/ProfilePhotoEditFilterPanelPresenter$$ExternalSyntheticLambda1;"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "f57afcebf1732829",
+      "signature": "Lcom/linkedin/android/realtime/internal/LegacyEventProcessor$Parser;->line(Ljava/lang/StringBuilder;)V",
+      "owner": "Lcom/linkedin/android/realtime/internal/LegacyEventProcessor$Parser;",
+      "name": "line",
+      "dex": "classes7.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Ljava/lang/StringBuilder;",
+          "type": "java.lang.StringBuilder"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [
+        "Lcom/linkedin/android/realtime/realtimefrontend/CustomDecoratedEvent;"
+      ],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "46a8be9ff0d6fcf3",
+      "signature": "Lcom/linkedin/android/realtime/internal/RealTimeConnection;->buildAndSendRequest(Ljava/util/Set;Lradiography/AttributeAppendable;II)V",
+      "owner": "Lcom/linkedin/android/realtime/internal/RealTimeConnection;",
+      "name": "buildAndSendRequest",
+      "dex": "classes6.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Ljava/util/Set;",
+          "type": "java.util.Set"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Lradiography/AttributeAppendable;",
+          "type": "radiography.AttributeAppendable"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "I",
+          "type": "int"
+        },
+        {
+          "name": "arg3",
+          "jvm_type": "I",
+          "type": "int"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [
+        "Lcom/linkedin/android/pegasus/gen/realtimefrontend/Subscription$Builder;",
+        "Lcom/linkedin/android/realtime/api/model/RealTimeTopic;"
+      ],
+      "http_methods_observed": [],
+      "protocol_literals": [
+        "/realtime/realtimeFrontendSubscriptions?ids=List("
+      ],
+      "call_evidence": [
+        {
+          "offset": 328,
+          "target": "Lcom/linkedin/android/realtime/realtimefrontend/CustomBatchSubscriptionRequest$Builder;-><init>()V",
+          "arguments": [
+            {
+              "new": "Lcom/linkedin/android/realtime/realtimefrontend/CustomBatchSubscriptionRequest$Builder;",
+              "expr": "new:Lcom/linkedin/android/realtime/realtimefrontend/CustomBatchSubscriptionRequest$Builder;"
+            }
+          ]
+        },
+        {
+          "offset": 368,
+          "target": "Lcom/linkedin/android/realtime/realtimefrontend/CustomBatchSubscriptionRequest$Builder;->build()Lcom/linkedin/android/realtime/realtimefrontend/CustomBatchSubscriptionRequest;",
+          "arguments": [
+            {
+              "expr": "register:v0"
+            }
+          ]
+        },
+        {
+          "offset": 386,
+          "target": "Lcom/linkedin/android/datamanager/DataRequestBodyFactory;->serializeToByteArray(Lcom/linkedin/data/lite/DataTemplate; Ljava/lang/String;)[B",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/realtime/api/RealTimeConfig;->requestBodyFactory Lcom/linkedin/android/datamanager/DataRequestBodyFactory;"
+            },
+            {
+              "expr": "build(register:v0)",
+              "result_of": "Lcom/linkedin/android/realtime/realtimefrontend/CustomBatchSubscriptionRequest$Builder;->build()Lcom/linkedin/android/realtime/realtimefrontend/CustomBatchSubscriptionRequest;"
+            },
+            {
+              "expr": "register:v2"
+            }
+          ]
+        },
+        {
+          "offset": 394,
+          "target": "Lcom/linkedin/android/networking/request/LinkedInRequestBodyFactory;->create(Ljava/lang/String; Z [B)Lcom/linkedin/android/networking/request/LinkedInRequestBodyFactory$ByteArrayRequestBody;",
+          "arguments": [
+            {
+              "expr": "register:v2"
+            },
+            {
+              "expr": "register:v10"
+            },
+            {
+              "expr": "serializeToByteArray(field:Lcom/linkedin/android/realtime/api/RealTimeConfig;->requestBodyFactory Lcom/linkedin/android/datamanager/DataRequestBodyFactory;,build(register:v0),register:v2)",
+              "result_of": "Lcom/linkedin/android/datamanager/DataRequestBodyFactory;->serializeToByteArray(Lcom/linkedin/data/lite/DataTemplate; Ljava/lang/String;)[B"
+            }
+          ]
+        },
+        {
+          "offset": 512,
+          "target": "Lcom/linkedin/android/networking/request/RequestDelegateBuilder;->create()Lcom/linkedin/android/networking/request/RequestDelegateBuilder;",
+          "arguments": []
+        },
+        {
+          "offset": 576,
+          "target": "Lcom/linkedin/android/networking/interfaces/RequestFactory;->getRelativeRequest(I Ljava/lang/String; Lcom/linkedin/android/networking/interfaces/ResponseListener; Landroid/content/Context; Lcom/linkedin/android/networking/interfaces/RequestDelegate;)Lcom/linkedin/android/networking/request/AbstractRequest;",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/realtime/api/RealTimeConfig;->requestFactory Lcom/linkedin/android/networking/interfaces/RequestFactory;"
+            },
+            {
+              "expr": "register:v19"
+            },
+            {
+              "expr": "register:v9"
+            },
+            {
+              "new": "Lcom/google/firebase/messaging/Metadata;",
+              "expr": "new:Lcom/google/firebase/messaging/Metadata;",
+              "constructor_arguments": [
+                {
+                  "expr": "register:v1"
+                },
+                {
+                  "expr": "register:v20"
+                },
+                {
+                  "expr": "register:v4"
+                },
+                {
+                  "expr": "register:v17"
+                },
+                {
+                  "expr": "register:v18"
+                }
+              ]
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/realtime/api/RealTimeConfig;->applicationContext Landroid/content/Context;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/networking/request/RequestDelegateBuilder;->requestDelegate Lcom/linkedin/android/networking/request/DefaultRequestDelegate;"
+            }
+          ]
+        },
+        {
+          "offset": 600,
+          "target": "Lcom/linkedin/android/networking/util/QueryTunnelUtil;->getTunnelRequest(Lcom/linkedin/android/networking/request/AbstractRequest; Landroid/content/Context; I Lcom/linkedin/android/networking/interfaces/RequestFactory; Ljava/util/List;)Lcom/linkedin/android/networking/request/AbstractRequest;",
+          "arguments": [
+            {
+              "expr": "register:v0"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/realtime/api/RealTimeConfig;->applicationContext Landroid/content/Context;"
+            },
+            {
+              "expr": "register:v1"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/realtime/api/RealTimeConfig;->requestFactory Lcom/linkedin/android/networking/interfaces/RequestFactory;"
+            },
+            {
+              "expr": "register:v11"
+            }
+          ]
+        },
+        {
+          "offset": 612,
+          "target": "Lcom/linkedin/android/networking/LinkedInNetwork;->performRequestAsync(Lcom/linkedin/android/networking/request/AbstractRequest;)V",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/networking/NetworkClient;->network Lcom/linkedin/android/networking/LinkedInNetwork;"
+            },
+            {
+              "expr": "getTunnelRequest(register:v0,field:Lcom/linkedin/android/realtime/api/RealTimeConfig;->applicationContext Landroid/content/Context;,register:v1,field:Lcom/linkedin/android/realtime/api/RealTimeConfig;->requestFactory Lcom/linkedin/android/networking/interfaces/RequestFactory;,register:v11)",
+              "result_of": "Lcom/linkedin/android/networking/util/QueryTunnelUtil;->getTunnelRequest(Lcom/linkedin/android/networking/request/AbstractRequest; Landroid/content/Context; I Lcom/linkedin/android/networking/interfaces/RequestFactory; Ljava/util/List;)Lcom/linkedin/android/networking/request/AbstractRequest;"
+            }
+          ]
+        },
+        {
+          "offset": 638,
+          "target": "Lcom/linkedin/android/networking/LinkedInNetwork;->performRequestAsync(Lcom/linkedin/android/networking/request/AbstractRequest;)V",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/networking/NetworkClient;->network Lcom/linkedin/android/networking/LinkedInNetwork;"
+            },
+            {
+              "expr": "register:v0"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "d9f2aee28ae58a04",
+      "signature": "Lcom/linkedin/android/realtime/internal/RealTimeOnlineManager;->access$200(Lcom/linkedin/android/realtime/internal/RealTimeOnlineManager;)V",
+      "owner": "Lcom/linkedin/android/realtime/internal/RealTimeOnlineManager;",
+      "name": "access$200",
+      "dex": "classes6.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/realtime/internal/RealTimeOnlineManager;",
+          "type": "com.linkedin.android.realtime.internal.RealTimeOnlineManager"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "5ae6993d5c850fab",
+      "signature": "Lcom/linkedin/android/realtime/internal/RealTimeOnlineManager;->connect()V",
+      "owner": "Lcom/linkedin/android/realtime/internal/RealTimeOnlineManager;",
+      "name": "connect",
+      "dex": "classes6.dex",
+      "parameters": [],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [
+        "Lcom/linkedin/android/pegasus/gen/realtimefrontend/TopicToGraphQLQueryParamsMap$Builder;"
+      ],
+      "http_methods_observed": [],
+      "protocol_literals": [
+        "/realtime/connect"
+      ],
+      "call_evidence": [
+        {
+          "offset": 196,
+          "target": "Lcom/linkedin/android/realtime/internal/ServerTimeManager;->sendRequest(I I)V",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/realtime/internal/RealTimeOnlineManager;->serverTimeManager Lcom/linkedin/android/realtime/internal/ServerTimeManager;"
+            },
+            {
+              "expr": "register:v2"
+            },
+            {
+              "expr": "register:v2"
+            }
+          ]
+        },
+        {
+          "offset": 558,
+          "target": "Lcom/linkedin/android/networking/request/RequestDelegateBuilder;->create()Lcom/linkedin/android/networking/request/RequestDelegateBuilder;",
+          "arguments": []
+        },
+        {
+          "offset": 596,
+          "target": "Lcom/linkedin/android/networking/interfaces/RequestFactory;->getRelativeRequest(I Ljava/lang/String; Lcom/linkedin/android/networking/interfaces/ResponseListener; Landroid/content/Context; Lcom/linkedin/android/networking/interfaces/RequestDelegate;)Lcom/linkedin/android/networking/request/AbstractRequest;",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/networking/LongPollStreamNetworkClient;->requestFactory Lcom/linkedin/android/networking/interfaces/RequestFactory;"
+            },
+            0,
+            {
+              "expr": "register:v9"
+            },
+            {
+              "new": "Lcom/linkedin/android/media/ingester/tracking/TrackingUtil;",
+              "expr": "new:Lcom/linkedin/android/media/ingester/tracking/TrackingUtil;",
+              "constructor_arguments": [
+                {
+                  "expr": "register:v6"
+                },
+                {
+                  "expr": "register:v0"
+                },
+                {
+                  "expr": "register:v2"
+                },
+                {
+                  "expr": "register:v3"
+                }
+              ]
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/networking/LongPollStreamNetworkClient;->appContext Landroid/content/Context;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/networking/request/RequestDelegateBuilder;->requestDelegate Lcom/linkedin/android/networking/request/DefaultRequestDelegate;"
+            }
+          ]
+        },
+        {
+          "offset": 620,
+          "target": "Lcom/linkedin/android/networking/LinkedInNetwork;->performRequestAsync(Lcom/linkedin/android/networking/request/AbstractRequest;)V",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/networking/LongPollStreamNetworkClient;->network Lcom/linkedin/android/networking/LinkedInNetwork;"
+            },
+            {
+              "expr": "getRelativeRequest(field:Lcom/linkedin/android/networking/LongPollStreamNetworkClient;->requestFactory Lcom/linkedin/android/networking/interfaces/RequestFactory;,0,register:v9,new:Lcom/linkedin/android/media/ingester/tracking/TrackingUtil;,field:Lcom/linkedin/android/networking/LongPollStreamNetworkClient;->appContext Landroid/content/Context;,field:Lcom/linkedin/android/networking/request/Reques",
+              "result_of": "Lcom/linkedin/android/networking/interfaces/RequestFactory;->getRelativeRequest(I Ljava/lang/String; Lcom/linkedin/android/networking/interfaces/ResponseListener; Landroid/content/Context; Lcom/linkedin/android/networking/interfaces/RequestDelegate;)Lcom/linkedin/android/networking/request/AbstractRequest;"
+            }
+          ]
+        },
+        {
+          "offset": 630,
+          "target": "Lcom/linkedin/android/networking/request/AbstractRequest;->getUrl()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "getRelativeRequest(field:Lcom/linkedin/android/networking/LongPollStreamNetworkClient;->requestFactory Lcom/linkedin/android/networking/interfaces/RequestFactory;,0,register:v9,new:Lcom/linkedin/android/media/ingester/tracking/TrackingUtil;,field:Lcom/linkedin/android/networking/LongPollStreamNetworkClient;->appContext Landroid/content/Context;,field:Lcom/linkedin/android/networking/request/Reques",
+              "result_of": "Lcom/linkedin/android/networking/interfaces/RequestFactory;->getRelativeRequest(I Ljava/lang/String; Lcom/linkedin/android/networking/interfaces/ResponseListener; Landroid/content/Context; Lcom/linkedin/android/networking/interfaces/RequestDelegate;)Lcom/linkedin/android/networking/request/AbstractRequest;"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "e914af19d03a9d26",
+      "signature": "Lcom/linkedin/android/realtime/internal/RealTimeOnlineManager;->disconnect()V",
+      "owner": "Lcom/linkedin/android/realtime/internal/RealTimeOnlineManager;",
+      "name": "disconnect",
+      "dex": "classes6.dex",
+      "parameters": [],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 118,
+          "target": "Lcom/linkedin/android/networking/request/AbstractRequest;->cancel()V",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/networking/LongPollStreamNetworkClient;->networkRequest Lcom/linkedin/android/networking/request/AbstractRequest;"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "211a4e20eedd3f02",
+      "signature": "Lcom/linkedin/android/realtime/internal/ServerTimeManager;->sendRequest(II)V",
+      "owner": "Lcom/linkedin/android/realtime/internal/ServerTimeManager;",
+      "name": "sendRequest",
+      "dex": "classes6.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "I",
+          "type": "int"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "I",
+          "type": "int"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [
+        "/realtime/realtimeFrontendTimestamp"
+      ],
+      "call_evidence": [
+        {
+          "offset": 0,
+          "target": "Lcom/linkedin/android/networking/request/RequestDelegateBuilder;->create()Lcom/linkedin/android/networking/request/RequestDelegateBuilder;",
+          "arguments": []
+        },
+        {
+          "offset": 44,
+          "target": "Lcom/linkedin/android/networking/interfaces/RequestFactory;->getRelativeRequest(I Ljava/lang/String; Lcom/linkedin/android/networking/interfaces/ResponseListener; Landroid/content/Context; Lcom/linkedin/android/networking/interfaces/RequestDelegate;)Lcom/linkedin/android/networking/request/AbstractRequest;",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/realtime/api/RealTimeConfig;->requestFactory Lcom/linkedin/android/networking/interfaces/RequestFactory;"
+            },
+            0,
+            "/realtime/realtimeFrontendTimestamp",
+            {
+              "new": "Landroidx/compose/runtime/OffsetApplier;",
+              "expr": "new:Landroidx/compose/runtime/OffsetApplier;",
+              "constructor_arguments": [
+                {
+                  "expr": "this"
+                },
+                {
+                  "expr": "parameter:arg0",
+                  "type": "int"
+                },
+                {
+                  "expr": "parameter:arg1",
+                  "type": "int"
+                },
+                9
+              ]
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/realtime/api/RealTimeConfig;->applicationContext Landroid/content/Context;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/networking/request/RequestDelegateBuilder;->requestDelegate Lcom/linkedin/android/networking/request/DefaultRequestDelegate;"
+            }
+          ]
+        },
+        {
+          "offset": 72,
+          "target": "Lcom/linkedin/android/networking/LinkedInNetwork;->performRequestAsync(Lcom/linkedin/android/networking/request/AbstractRequest;)V",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/networking/NetworkClient;->network Lcom/linkedin/android/networking/LinkedInNetwork;"
+            },
+            {
+              "expr": "getRelativeRequest(field:Lcom/linkedin/android/realtime/api/RealTimeConfig;->requestFactory Lcom/linkedin/android/networking/interfaces/RequestFactory;,0,/realtime/realtimeFrontendTimestamp,new:Landroidx/compose/runtime/OffsetApplier;,field:Lcom/linkedin/android/realtime/api/RealTimeConfig;->applicationContext Landroid/content/Context;,field:Lcom/linkedin/android/networking/request/RequestDelegate",
+              "result_of": "Lcom/linkedin/android/networking/interfaces/RequestFactory;->getRelativeRequest(I Ljava/lang/String; Lcom/linkedin/android/networking/interfaces/ResponseListener; Landroid/content/Context; Lcom/linkedin/android/networking/interfaces/RequestDelegate;)Lcom/linkedin/android/networking/request/AbstractRequest;"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "137e4bfde423afa1",
+      "signature": "Lcom/linkedin/android/realtime/internal/SubscriptionManager;->subscribe([Lcom/linkedin/android/realtime/api/SubscriptionInfo;)V",
+      "owner": "Lcom/linkedin/android/realtime/internal/SubscriptionManager;",
+      "name": "subscribe",
+      "dex": "classes6.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "[Lcom/linkedin/android/realtime/api/SubscriptionInfo;",
+          "type": "com.linkedin.android.realtime.api.SubscriptionInfo[]"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "4131e622778a8c3c",
+      "signature": "Lcom/linkedin/android/realtime/internal/SubscriptionManager;->unsubscribe([Lcom/linkedin/android/realtime/api/SubscriptionInfo;)V",
+      "owner": "Lcom/linkedin/android/realtime/internal/SubscriptionManager;",
+      "name": "unsubscribe",
+      "dex": "classes6.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "[Lcom/linkedin/android/realtime/api/SubscriptionInfo;",
+          "type": "com.linkedin.android.realtime.api.SubscriptionInfo[]"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "ce1dee88ec1cb7f8",
+      "signature": "Lcom/linkedin/android/realtime/realtimefrontend/CustomRealtimeEventBuilder;->build(Lcom/linkedin/data/lite/DataReader;)Ljava/lang/Object;",
+      "owner": "Lcom/linkedin/android/realtime/realtimefrontend/CustomRealtimeEventBuilder;",
+      "name": "build",
+      "dex": "classes6.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/data/lite/DataReader;",
+          "type": "com.linkedin.data.lite.DataReader"
+        }
+      ],
+      "return_type": "java.lang.Object",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [
+        "Lcom/linkedin/android/pegasus/gen/realtimefrontend/ClientConnectionBuilder;",
+        "Lcom/linkedin/android/pegasus/gen/realtimefrontend/FailedEventBuilder;",
+        "Lcom/linkedin/android/pegasus/gen/realtimefrontend/HeartbeatBuilder;"
+      ],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    }
+  ]
+}

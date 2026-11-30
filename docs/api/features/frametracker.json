@@ -1,0 +1,114 @@
+{
+  "feature": "frametracker",
+  "methods": [
+    {
+      "id": "d03426681558dc9a",
+      "signature": "Lcom/linkedin/android/frametracker/FrameTracker$$ExternalSyntheticLambda2;->run()V",
+      "owner": "Lcom/linkedin/android/frametracker/FrameTracker$$ExternalSyntheticLambda2;",
+      "name": "run",
+      "dex": "classes3.dex",
+      "parameters": [],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [
+        "Lcom/linkedin/android/feed/framework/action/reaction/ReactionMenuView;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/feed/social/ReactionType;"
+      ],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 980,
+          "target": "Lcom/linkedin/android/feed/framework/repo/updates/UpdatesRepository;->fetchUpdates(Lcom/linkedin/android/tracking/v2/event/PageInstance; Lcom/linkedin/android/infra/paging/PaginationRumSessionIdProvider; Lcom/linkedin/android/datamanager/resources/DataManagerRequestType; Ljava/util/concurrent/atomic/AtomicBoolean; Ljava/util/ArrayList;)Landroidx/lifecycle/MediatorLiveData;",
+          "arguments": [
+            {
+              "new": "Lcom/linkedin/android/feed/framework/repo/updates/UpdatesRepository;",
+              "expr": "new:Lcom/linkedin/android/feed/framework/repo/updates/UpdatesRepository;",
+              "constructor_arguments": [
+                {
+                  "expr": "field:Lcom/linkedin/android/feed/framework/repo/updates/UpdatesRepository$Factory;->metricsSensor Lcom/linkedin/android/tracking/sensor/MetricsSensor;"
+                },
+                {
+                  "expr": "field:Lcom/linkedin/android/feed/framework/repo/updates/UpdatesRepository$Factory;->lixHelper Lcom/linkedin/android/infra/lix/LixHelper;"
+                },
+                {
+                  "expr": "field:Lcom/linkedin/android/feed/framework/repo/updates/UpdatesRepository$Factory;->tracker Lcom/linkedin/android/litrackinglib/metric/Tracker;"
+                },
+                {
+                  "expr": "createUpdatesRepositoryConfig$default(field:Lcom/linkedin/android/feed/pages/main/MainFeedPrefetcherImpl;->configFactory Lcom/linkedin/android/feed/pages/main/MainFeedUpdatesConfigFactory;,register:v6,register:v6,5)",
+                  "result_of": "Lcom/linkedin/android/feed/pages/main/MainFeedUpdatesConfigFactory;->createUpdatesRepositoryConfig$default(Lcom/linkedin/android/feed/pages/main/MainFeedUpdatesConfigFactory; Lcom/linkedin/android/feed/pages/main/highlightedupdate/MainFeedHighlightedUpdateManager; Lcom/linkedin/android/feed/pages/main/MainFeedUpdatesFeature$$ExternalSyntheticLambda2; I)Lcom/linkedin/android/feed/framework/repo/updates/UpdatesRepositoryConfigFactory$create$6;"
+                }
+              ]
+            },
+            {
+              "new": "Lcom/linkedin/android/tracking/v2/event/PageInstance;",
+              "expr": "new:Lcom/linkedin/android/tracking/v2/event/PageInstance;",
+              "constructor_arguments": [
+                {
+                  "expr": "randomUUID()",
+                  "result_of": "Ljava/util/UUID;->randomUUID()Ljava/util/UUID;"
+                },
+                {
+                  "expr": "field:Lcom/linkedin/android/feed/pages/main/MainFeedPrefetcherImpl;->initialPageKey Ljava/lang/String;"
+                }
+              ]
+            },
+            {
+              "new": "Lcom/linkedin/android/conversations/component/comment/CommentReshareInlineCalloutTransformer$$ExternalSyntheticLambda0;",
+              "expr": "new:Lcom/linkedin/android/conversations/component/comment/CommentReshareInlineCalloutTransformer$$ExternalSyntheticLambda0;",
+              "constructor_arguments": [
+                {
+                  "expr": "register:v11"
+                },
+                13
+              ]
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;->NETWORK_ONLY Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;"
+            },
+            {
+              "new": "Ljava/util/concurrent/atomic/AtomicBoolean;",
+              "expr": "new:Ljava/util/concurrent/atomic/AtomicBoolean;",
+              "constructor_arguments": [
+                {
+                  "expr": "register:v4"
+                }
+              ]
+            },
+            {
+              "new": "Ljava/util/ArrayList;",
+              "expr": "new:Ljava/util/ArrayList;",
+              "constructor_arguments": []
+            }
+          ]
+        },
+        {
+          "offset": 1708,
+          "target": "Lcom/linkedin/android/tracking/v2/event/PegasusTrackingEventBuilder;->buildUserRequestHeader(Lcom/linkedin/android/litrackinglib/metric/Tracker; Ljava/lang/String;)Lcom/linkedin/gen/avro2pegasus/events/UserRequestHeader$Builder;",
+          "arguments": [
+            {
+              "expr": "register:v3"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/tracking/v2/event/PageInstance;->pageKey Ljava/lang/String;"
+            }
+          ]
+        },
+        {
+          "offset": 1716,
+          "target": "Lcom/linkedin/gen/avro2pegasus/events/UserRequestHeader$Builder;->build()Lcom/linkedin/gen/avro2pegasus/events/PageViewEvent;",
+          "arguments": [
+            {
+              "expr": "buildUserRequestHeader(register:v3,field:Lcom/linkedin/android/tracking/v2/event/PageInstance;->pageKey Ljava/lang/String;)",
+              "result_of": "Lcom/linkedin/android/tracking/v2/event/PegasusTrackingEventBuilder;->buildUserRequestHeader(Lcom/linkedin/android/litrackinglib/metric/Tracker; Ljava/lang/String;)Lcom/linkedin/gen/avro2pegasus/events/UserRequestHeader$Builder;"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    }
+  ]
+}

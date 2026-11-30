@@ -1,0 +1,95 @@
+{
+  "feature": "protobuf",
+  "methods": [
+    {
+      "id": "079c0a850c17a100",
+      "signature": "Lproto/sdui/Key$$ExternalSyntheticOutline0;->getText(I)Ljava/lang/String;",
+      "owner": "Lproto/sdui/Key$$ExternalSyntheticOutline0;",
+      "name": "getText",
+      "dex": "classes6.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "I",
+          "type": "int"
+        }
+      ],
+      "return_type": "java.lang.String",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [
+        "https://www.linkedin-ei.cn",
+        "https://www.linkedin-ei.com",
+        "https://www.linkedin.cn",
+        "https://www.linkedin.com"
+      ],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "febc8574413a43b5",
+      "signature": "Lproto/sdui/State$$ExternalSyntheticOutline0;->getHost(I)Ljava/lang/String;",
+      "owner": "Lproto/sdui/State$$ExternalSyntheticOutline0;",
+      "name": "getHost",
+      "dex": "classes7.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "I",
+          "type": "int"
+        }
+      ],
+      "return_type": "java.lang.String",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [
+        "http://localhost:8080/",
+        "https://www.linkedin-ei.cn/",
+        "https://www.linkedin-ei.com/",
+        "https://www.linkedin-ei2.cn/",
+        "https://www.linkedin-ei2.com/",
+        "https://www.linkedin.cn/",
+        "https://www.linkedin.com/"
+      ],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "69ee88b7fbbf0c06",
+      "signature": "Lproto/sdui/triggers/RemoteEventTrigger;->access$700(Lproto/sdui/triggers/RemoteEventTrigger;Ljava/lang/String;)V",
+      "owner": "Lproto/sdui/triggers/RemoteEventTrigger;",
+      "name": "access$700",
+      "dex": "classes8.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lproto/sdui/triggers/RemoteEventTrigger;",
+          "type": "proto.sdui.triggers.RemoteEventTrigger"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    }
+  ]
+}

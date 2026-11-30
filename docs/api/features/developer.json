@@ -1,0 +1,112 @@
+{
+  "feature": "developer",
+  "methods": [
+    {
+      "id": "77354832503f0ad4",
+      "signature": "Lcom/linkedin/android/developer/OAuthNetworkHelper;->getToken(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/linkedin/android/developer/OAuthNetworkHelper$OAuthResponseListener;)V",
+      "owner": "Lcom/linkedin/android/developer/OAuthNetworkHelper;",
+      "name": "getToken",
+      "dex": "classes3.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        },
+        {
+          "name": "arg3",
+          "jvm_type": "Lcom/linkedin/android/developer/OAuthNetworkHelper$OAuthResponseListener;",
+          "type": "com.linkedin.android.developer.OAuthNetworkHelper$OAuthResponseListener"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [
+        "/uas/oauth2/createToken"
+      ],
+      "call_evidence": [
+        {
+          "offset": 66,
+          "target": "Lcom/linkedin/android/networking/request/RequestDelegateBuilder;->create()Lcom/linkedin/android/networking/request/RequestDelegateBuilder;",
+          "arguments": []
+        },
+        {
+          "offset": 82,
+          "target": "Lcom/linkedin/android/networking/request/RequestDelegateBuilder;->setParams(Landroidx/collection/ArrayMap;)V",
+          "arguments": [
+            {
+              "expr": "create()",
+              "result_of": "Lcom/linkedin/android/networking/request/RequestDelegateBuilder;->create()Lcom/linkedin/android/networking/request/RequestDelegateBuilder;"
+            },
+            {
+              "new": "Landroidx/collection/ArrayMap;",
+              "expr": "new:Landroidx/collection/ArrayMap;",
+              "constructor_arguments": []
+            }
+          ]
+        },
+        {
+          "offset": 122,
+          "target": "Lcom/linkedin/android/networking/interfaces/RequestFactory;->getRelativeRequest(I Ljava/lang/String; Lcom/linkedin/android/networking/interfaces/ResponseListener; Landroid/content/Context; Lcom/linkedin/android/networking/interfaces/RequestDelegate;)Lcom/linkedin/android/networking/request/AbstractRequest;",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/developer/OAuthNetworkHelper;->requestFactory Lcom/linkedin/android/networking/interfaces/RequestFactory;"
+            },
+            1,
+            "/uas/oauth2/createToken",
+            {
+              "new": "Lcom/linkedin/android/forms/FormsPEMConfig;",
+              "expr": "new:Lcom/linkedin/android/forms/FormsPEMConfig;",
+              "constructor_arguments": [
+                {
+                  "expr": "this"
+                },
+                {
+                  "expr": "parameter:arg3",
+                  "type": "com.linkedin.android.developer.OAuthNetworkHelper$OAuthResponseListener"
+                },
+                0,
+                9
+              ]
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/developer/OAuthNetworkHelper;->context Landroid/content/Context;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/networking/request/RequestDelegateBuilder;->requestDelegate Lcom/linkedin/android/networking/request/DefaultRequestDelegate;"
+            }
+          ]
+        },
+        {
+          "offset": 138,
+          "target": "Lcom/linkedin/android/networking/LinkedInNetwork;->performRequestAsync(Lcom/linkedin/android/networking/request/AbstractRequest;)V",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/networking/NetworkClient;->network Lcom/linkedin/android/networking/LinkedInNetwork;"
+            },
+            {
+              "expr": "getRelativeRequest(field:Lcom/linkedin/android/developer/OAuthNetworkHelper;->requestFactory Lcom/linkedin/android/networking/interfaces/RequestFactory;,1,/uas/oauth2/createToken,new:Lcom/linkedin/android/forms/FormsPEMConfig;,field:Lcom/linkedin/android/developer/OAuthNetworkHelper;->context Landroid/content/Context;,field:Lcom/linkedin/android/networking/request/RequestDelegateBuilder;->requestD",
+              "result_of": "Lcom/linkedin/android/networking/interfaces/RequestFactory;->getRelativeRequest(I Ljava/lang/String; Lcom/linkedin/android/networking/interfaces/ResponseListener; Landroid/content/Context; Lcom/linkedin/android/networking/interfaces/RequestDelegate;)Lcom/linkedin/android/networking/request/AbstractRequest;"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    }
+  ]
+}

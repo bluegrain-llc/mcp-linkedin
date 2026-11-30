@@ -1,0 +1,3267 @@
+{
+  "feature": "liauthlib",
+  "methods": [
+    {
+      "id": "240574e8ba5c4fa0",
+      "signature": "Lcom/linkedin/android/liauthlib/LiAuthImpl$$ExternalSyntheticLambda10;->run()V",
+      "owner": "Lcom/linkedin/android/liauthlib/LiAuthImpl$$ExternalSyntheticLambda10;",
+      "name": "run",
+      "dex": "classes4.dex",
+      "parameters": [],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [
+        "Lcom/linkedin/android/media/pages/mediaviewer/themes/MediaViewerThemePillViewData;"
+      ],
+      "http_methods_observed": [
+        "GET",
+        "POST"
+      ],
+      "protocol_literals": [
+        "/checkpoint/rm/associate",
+        "/checkpoint/rm/validate"
+      ],
+      "call_evidence": [
+        {
+          "offset": 478,
+          "target": "Lcom/linkedin/android/media/pages/mediaviewer/UpdateMediaViewerFeaturePlugin;->fetchFromDataManager(Lcom/linkedin/android/architecture/clearable/ClearableRegistry; Lcom/linkedin/android/tracking/v2/event/PageInstance; Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;)Landroidx/lifecycle/LiveData;",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/liauthlib/LiAuthImpl$$ExternalSyntheticLambda10;->f$0 Ljava/lang/Object;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/media/pages/mediaviewer/UpdateMediaViewerArgument;->clearableRegistry Lcom/linkedin/android/architecture/clearable/ClearableRegistry;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/media/pages/mediaviewer/UpdateMediaViewerArgument;->pageInstance Lcom/linkedin/android/tracking/v2/event/PageInstance;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;->NETWORK_ONLY Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;"
+            }
+          ]
+        },
+        {
+          "offset": 1996,
+          "target": "Lcom/linkedin/android/liauthlib/network/impl/AuthHttpStackWrapper;->performGET(Ljava/lang/String; Ljava/util/Map; Lcom/linkedin/android/liauthlib/network/HttpOperationListener; Lcom/linkedin/android/liauthlib/network/PemRawResponseListener;)V",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/liauthlib/LiAuthImpl;->mHttpStack Lcom/linkedin/android/liauthlib/network/impl/AuthHttpStackWrapper;"
+            },
+            {
+              "expr": "m(new:Ljava/lang/StringBuilder;,field:Lcom/linkedin/android/liauthlib/LiAuthImpl;->baseHost Ljava/lang/String;,/checkpoint/rm/validate)",
+              "result_of": "Landroidx/camera/core/impl/CameraConfig$$ExternalSyntheticLambda0;->m(Ljava/lang/StringBuilder; Ljava/lang/String; Ljava/lang/String;)Ljava/lang/String;"
+            },
+            {
+              "new": "Ljava/util/HashMap;",
+              "expr": "new:Ljava/util/HashMap;",
+              "constructor_arguments": []
+            },
+            {
+              "new": "Lcom/linkedin/android/liauthlib/LiAuthImpl$$ExternalSyntheticLambda13;",
+              "expr": "new:Lcom/linkedin/android/liauthlib/LiAuthImpl$$ExternalSyntheticLambda13;",
+              "constructor_arguments": [
+                {
+                  "expr": "field:Lcom/linkedin/android/liauthlib/LiAuthImpl$$ExternalSyntheticLambda10;->f$1 Ljava/lang/Object;"
+                }
+              ]
+            },
+            {
+              "new": "Lcom/linkedin/android/liauthlib/LiAuthImpl$$ExternalSyntheticLambda22;",
+              "expr": "new:Lcom/linkedin/android/liauthlib/LiAuthImpl$$ExternalSyntheticLambda22;",
+              "constructor_arguments": [
+                {
+                  "expr": "field:Lcom/linkedin/android/liauthlib/LiAuthImpl$$ExternalSyntheticLambda10;->f$0 Ljava/lang/Object;"
+                },
+                {
+                  "expr": "register:v4"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "offset": 2252,
+          "target": "Lcom/linkedin/android/liauthlib/network/impl/AuthHttpStackWrapper;->performPOST(Ljava/lang/String; Ljava/util/Map; I [B Lcom/linkedin/android/liauthlib/network/HttpOperationListener; Lcom/linkedin/android/liauthlib/network/PemRawResponseListener;)V",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/liauthlib/LiAuthImpl;->mHttpStack Lcom/linkedin/android/liauthlib/network/impl/AuthHttpStackWrapper;"
+            },
+            {
+              "expr": "m(new:Ljava/lang/StringBuilder;,field:Lcom/linkedin/android/liauthlib/LiAuthImpl;->baseHost Ljava/lang/String;,/checkpoint/rm/associate)",
+              "result_of": "Landroidx/camera/core/impl/CameraConfig$$ExternalSyntheticLambda0;->m(Ljava/lang/StringBuilder; Ljava/lang/String; Ljava/lang/String;)Ljava/lang/String;"
+            },
+            {
+              "new": "Ljava/util/HashMap;",
+              "expr": "new:Ljava/util/HashMap;",
+              "constructor_arguments": []
+            },
+            5000,
+            0,
+            {
+              "new": "Lcom/linkedin/android/liauthlib/LiAuthImpl$$ExternalSyntheticLambda11;",
+              "expr": "new:Lcom/linkedin/android/liauthlib/LiAuthImpl$$ExternalSyntheticLambda11;",
+              "constructor_arguments": [
+                {
+                  "expr": "field:Lcom/linkedin/android/liauthlib/LiAuthImpl$$ExternalSyntheticLambda10;->f$1 Ljava/lang/Object;"
+                }
+              ]
+            },
+            {
+              "new": "Lcom/linkedin/android/liauthlib/LiAuthImpl$$ExternalSyntheticLambda22;",
+              "expr": "new:Lcom/linkedin/android/liauthlib/LiAuthImpl$$ExternalSyntheticLambda22;",
+              "constructor_arguments": [
+                {
+                  "expr": "field:Lcom/linkedin/android/liauthlib/LiAuthImpl$$ExternalSyntheticLambda10;->f$0 Ljava/lang/Object;"
+                },
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "185372e3f19ec5db",
+      "signature": "Lcom/linkedin/android/liauthlib/LiAuthImpl$$ExternalSyntheticLambda16;->run()V",
+      "owner": "Lcom/linkedin/android/liauthlib/LiAuthImpl$$ExternalSyntheticLambda16;",
+      "name": "run",
+      "dex": "classes4.dex",
+      "parameters": [],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [
+        "POST"
+      ],
+      "protocol_literals": [
+        "/uas/authenticate"
+      ],
+      "call_evidence": [
+        {
+          "offset": 66,
+          "target": "Lcom/linkedin/android/liauthlib/LiAuthImpl$$ExternalSyntheticLambda33;-><init>(Lcom/linkedin/android/liauthlib/LiAuthImpl; Lcom/linkedin/android/liauthlib/common/LiAuthResponse; Ljava/lang/String; Landroid/content/Context; Ljava/lang/String; Ljava/lang/String; Ljava/lang/String; Lcom/linkedin/android/liauthlib/login/SoogleLoginRequestType; Ljava/lang/String; Ljava/lang/String; Ljava/util/Set; Lcom/linkedin/android/liauthlib/common/LiAuthResponse$AuthListener; Lcom/linkedin/android/growth/login/ChallengeAccountRecoveryLiveData;)V",
+          "arguments": [
+            {
+              "new": "Lcom/linkedin/android/liauthlib/LiAuthImpl$$ExternalSyntheticLambda33;",
+              "expr": "new:Lcom/linkedin/android/liauthlib/LiAuthImpl$$ExternalSyntheticLambda33;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/liauthlib/LiAuthImpl$$ExternalSyntheticLambda16;->f$0 Lcom/linkedin/android/liauthlib/LiAuthImpl;"
+            },
+            {
+              "new": "Lcom/linkedin/android/liauthlib/common/LiAuthResponse;",
+              "expr": "new:Lcom/linkedin/android/liauthlib/common/LiAuthResponse;",
+              "constructor_arguments": []
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/liauthlib/LiAuthImpl$$ExternalSyntheticLambda16;->f$2 Ljava/lang/String;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/liauthlib/LiAuthImpl$$ExternalSyntheticLambda16;->f$1 Landroid/content/Context;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/liauthlib/LiAuthImpl$$ExternalSyntheticLambda16;->f$3 Ljava/lang/String;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/liauthlib/LiAuthImpl$$ExternalSyntheticLambda16;->f$4 Ljava/lang/String;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/liauthlib/LiAuthImpl$$ExternalSyntheticLambda16;->f$5 Ljava/lang/String;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/liauthlib/LiAuthImpl$$ExternalSyntheticLambda16;->f$6 Lcom/linkedin/android/liauthlib/login/SoogleLoginRequestType;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/liauthlib/LiAuthImpl$$ExternalSyntheticLambda16;->f$7 Ljava/lang/String;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/liauthlib/LiAuthImpl$$ExternalSyntheticLambda16;->f$8 Ljava/lang/String;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/liauthlib/LiAuthImpl$$ExternalSyntheticLambda16;->f$14 Ljava/util/Set;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/liauthlib/LiAuthImpl$$ExternalSyntheticLambda16;->f$15 Lcom/linkedin/android/liauthlib/common/LiAuthResponse$AuthListener;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/liauthlib/LiAuthImpl$$ExternalSyntheticLambda16;->f$18 Lcom/linkedin/android/growth/login/ChallengeAccountRecoveryLiveData;"
+            }
+          ]
+        },
+        {
+          "offset": 774,
+          "target": "Lcom/linkedin/android/liauthlib/network/impl/AuthHttpStackWrapper;->performPOST(Ljava/lang/String; Ljava/util/Map; I [B Lcom/linkedin/android/liauthlib/network/HttpOperationListener; Lcom/linkedin/android/liauthlib/network/PemRawResponseListener;)V",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/liauthlib/LiAuthImpl;->mHttpStack Lcom/linkedin/android/liauthlib/network/impl/AuthHttpStackWrapper;"
+            },
+            {
+              "expr": "m(register:v14,/uas/authenticate)",
+              "result_of": "Landroidx/fragment/app/Fragment$$ExternalSyntheticOutline1;->m(Ljava/lang/String; Ljava/lang/String;)Ljava/lang/String;"
+            },
+            {
+              "new": "Ljava/util/HashMap;",
+              "expr": "new:Ljava/util/HashMap;",
+              "constructor_arguments": []
+            },
+            5000,
+            {
+              "expr": "getBytes(getUrlEncodedString(register:v4))",
+              "result_of": "Ljava/lang/String;->getBytes()[B"
+            },
+            {
+              "expr": "register:v0"
+            },
+            {
+              "expr": "register:v3"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "d1dcccdbea7a0857",
+      "signature": "Lcom/linkedin/android/liauthlib/LiAuthImpl$$ExternalSyntheticLambda22;->onResponse(I[BLandroidx/collection/ArrayMap;Ljava/io/IOException;)V",
+      "owner": "Lcom/linkedin/android/liauthlib/LiAuthImpl$$ExternalSyntheticLambda22;",
+      "name": "onResponse",
+      "dex": "classes4.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "I",
+          "type": "int"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "[B",
+          "type": "byte[]"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "Landroidx/collection/ArrayMap;",
+          "type": "androidx.collection.ArrayMap"
+        },
+        {
+          "name": "arg3",
+          "jvm_type": "Ljava/io/IOException;",
+          "type": "java.io.IOException"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [
+        "/checkpoint/challenges/emailVerificationChallenge/%s?displayTime=%d",
+        "/checkpoint/rm/associate",
+        "/checkpoint/rm/validate",
+        "/checkpoint/rm/validate-native-rm-cookie",
+        "/mob/sso/you",
+        "/signup/api/createAccount"
+      ],
+      "call_evidence": [
+        {
+          "offset": 32,
+          "target": "Lcom/linkedin/android/liauthlib/utils/LiAuthUtils;->tryExtractNetworkException(Ljava/io/IOException;)Lcom/linkedin/android/networking/NetworkRequestException;",
+          "arguments": [
+            {
+              "expr": "register:v28"
+            }
+          ]
+        },
+        {
+          "offset": 70,
+          "target": "Lcom/linkedin/android/growth/login/LoginPemMetadataUtil;->getResponseErrorType(I Lcom/linkedin/android/liauthlib/common/LiError$LiAuthErrorCode; Lcom/linkedin/android/networking/NetworkRequestException;)Lcom/linkedin/gen/avro2pegasus/events/common/pem/ResponseErrorTypeV2;",
+          "arguments": [
+            {
+              "expr": "register:v4"
+            },
+            {
+              "expr": "register:v2"
+            },
+            {
+              "expr": "tryExtractNetworkException(register:v28)",
+              "result_of": "Lcom/linkedin/android/liauthlib/utils/LiAuthUtils;->tryExtractNetworkException(Ljava/io/IOException;)Lcom/linkedin/android/networking/NetworkRequestException;"
+            }
+          ]
+        },
+        {
+          "offset": 128,
+          "target": "Lcom/linkedin/android/liauthlib/utils/LiAuthUtils;->tryExtractNetworkException(Ljava/io/IOException;)Lcom/linkedin/android/networking/NetworkRequestException;",
+          "arguments": [
+            {
+              "expr": "register:v28"
+            }
+          ]
+        },
+        {
+          "offset": 146,
+          "target": "Lcom/linkedin/android/growth/login/AuthLibTrackingEventListener;->firePemTracking(I Lcom/linkedin/android/liauthlib/common/LiError$LiAuthErrorCode; Ljava/util/Map; I Ljava/lang/String; Lcom/linkedin/android/networking/NetworkRequestException;)V",
+          "arguments": [
+            {
+              "expr": "register:v0"
+            },
+            9,
+            0,
+            {
+              "expr": "register:v27"
+            },
+            {
+              "expr": "register:v4"
+            },
+            "/mob/sso/you",
+            {
+              "expr": "tryExtractNetworkException(register:v28)",
+              "result_of": "Lcom/linkedin/android/liauthlib/utils/LiAuthUtils;->tryExtractNetworkException(Ljava/io/IOException;)Lcom/linkedin/android/networking/NetworkRequestException;"
+            }
+          ]
+        },
+        {
+          "offset": 162,
+          "target": "Lcom/linkedin/android/liauthlib/utils/LiAuthUtils;->tryExtractNetworkException(Ljava/io/IOException;)Lcom/linkedin/android/networking/NetworkRequestException;",
+          "arguments": [
+            {
+              "expr": "register:v28"
+            }
+          ]
+        },
+        {
+          "offset": 202,
+          "target": "Lcom/linkedin/android/growth/login/LoginPemMetadataUtil;->getResponseErrorType(I Lcom/linkedin/android/liauthlib/common/LiError$LiAuthErrorCode; Lcom/linkedin/android/networking/NetworkRequestException;)Lcom/linkedin/gen/avro2pegasus/events/common/pem/ResponseErrorTypeV2;",
+          "arguments": [
+            {
+              "expr": "register:v4"
+            },
+            {
+              "expr": "register:v2"
+            },
+            {
+              "expr": "tryExtractNetworkException(register:v28)",
+              "result_of": "Lcom/linkedin/android/liauthlib/utils/LiAuthUtils;->tryExtractNetworkException(Ljava/io/IOException;)Lcom/linkedin/android/networking/NetworkRequestException;"
+            }
+          ]
+        },
+        {
+          "offset": 264,
+          "target": "Lcom/linkedin/android/liauthlib/utils/LiAuthUtils;->tryExtractNetworkException(Ljava/io/IOException;)Lcom/linkedin/android/networking/NetworkRequestException;",
+          "arguments": [
+            {
+              "expr": "register:v28"
+            }
+          ]
+        },
+        {
+          "offset": 282,
+          "target": "Lcom/linkedin/android/growth/login/AuthLibTrackingEventListener;->firePemTracking(I Lcom/linkedin/android/liauthlib/common/LiError$LiAuthErrorCode; Ljava/util/Map; I Ljava/lang/String; Lcom/linkedin/android/networking/NetworkRequestException;)V",
+          "arguments": [
+            {
+              "expr": "register:v0"
+            },
+            11,
+            0,
+            {
+              "expr": "register:v27"
+            },
+            {
+              "expr": "register:v4"
+            },
+            "/checkpoint/rm/associate",
+            {
+              "expr": "tryExtractNetworkException(register:v28)",
+              "result_of": "Lcom/linkedin/android/liauthlib/utils/LiAuthUtils;->tryExtractNetworkException(Ljava/io/IOException;)Lcom/linkedin/android/networking/NetworkRequestException;"
+            }
+          ]
+        },
+        {
+          "offset": 302,
+          "target": "Lcom/linkedin/android/liauthlib/utils/LiAuthUtils;->tryExtractNetworkException(Ljava/io/IOException;)Lcom/linkedin/android/networking/NetworkRequestException;",
+          "arguments": [
+            {
+              "expr": "register:v28"
+            }
+          ]
+        },
+        {
+          "offset": 324,
+          "target": "Lcom/linkedin/android/growth/login/AuthLibTrackingEventListener;->firePemTracking(I Lcom/linkedin/android/liauthlib/common/LiError$LiAuthErrorCode; Ljava/util/Map; I Ljava/lang/String; Lcom/linkedin/android/networking/NetworkRequestException;)V",
+          "arguments": [
+            {
+              "expr": "register:v0"
+            },
+            12,
+            0,
+            {
+              "expr": "register:v27"
+            },
+            {
+              "expr": "register:v25"
+            },
+            "/checkpoint/rm/validate",
+            {
+              "expr": "tryExtractNetworkException(register:v28)",
+              "result_of": "Lcom/linkedin/android/liauthlib/utils/LiAuthUtils;->tryExtractNetworkException(Ljava/io/IOException;)Lcom/linkedin/android/networking/NetworkRequestException;"
+            }
+          ]
+        },
+        {
+          "offset": 344,
+          "target": "Lcom/linkedin/android/liauthlib/utils/LiAuthUtils;->tryExtractNetworkException(Ljava/io/IOException;)Lcom/linkedin/android/networking/NetworkRequestException;",
+          "arguments": [
+            {
+              "expr": "register:v28"
+            }
+          ]
+        },
+        {
+          "offset": 366,
+          "target": "Lcom/linkedin/android/growth/login/AuthLibTrackingEventListener;->firePemTracking(I Lcom/linkedin/android/liauthlib/common/LiError$LiAuthErrorCode; Ljava/util/Map; I Ljava/lang/String; Lcom/linkedin/android/networking/NetworkRequestException;)V",
+          "arguments": [
+            {
+              "expr": "register:v0"
+            },
+            10,
+            0,
+            {
+              "expr": "register:v27"
+            },
+            {
+              "expr": "register:v25"
+            },
+            "/checkpoint/rm/validate-native-rm-cookie",
+            {
+              "expr": "tryExtractNetworkException(register:v28)",
+              "result_of": "Lcom/linkedin/android/liauthlib/utils/LiAuthUtils;->tryExtractNetworkException(Ljava/io/IOException;)Lcom/linkedin/android/networking/NetworkRequestException;"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "222fce9751467c1c",
+      "signature": "Lcom/linkedin/android/liauthlib/LiAuthImpl$$ExternalSyntheticLambda26;->run()V",
+      "owner": "Lcom/linkedin/android/liauthlib/LiAuthImpl$$ExternalSyntheticLambda26;",
+      "name": "run",
+      "dex": "classes4.dex",
+      "parameters": [],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [
+        "POST"
+      ],
+      "protocol_literals": [
+        "/checkpoint/challenges/emailVerificationChallenge/"
+      ],
+      "call_evidence": [
+        {
+          "offset": 222,
+          "target": "Lcom/linkedin/android/liauthlib/registration/RegistrationHelper;->addRequestHeaders(Landroid/content/Context; Lcom/linkedin/android/liauthlib/network/HttpStack; Ljava/lang/String; Ljava/util/HashMap;)V",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/liauthlib/LiAuthImpl$$ExternalSyntheticLambda26;->f$3 Ljava/lang/Object;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/liauthlib/LiAuthImpl;->mHttpStack Lcom/linkedin/android/liauthlib/network/impl/AuthHttpStackWrapper;"
+            },
+            {
+              "expr": "toString(new:Ljava/lang/StringBuilder; + field:Lcom/linkedin/android/liauthlib/LiAuthImpl;->baseHost Ljava/lang/String; + toString(new:Ljava/lang/StringBuilder; + field:Lcom/linkedin/android/liauthlib/LiAuthImpl$$ExternalSyntheticLambda26;->f$1 Ljava/lang/String; + ?displayTime= + field:Lcom/linkedin/android)",
+              "result_of": "Ljava/lang/StringBuilder;->toString()Ljava/lang/String;"
+            },
+            {
+              "new": "Ljava/util/HashMap;",
+              "expr": "new:Ljava/util/HashMap;",
+              "constructor_arguments": []
+            }
+          ]
+        },
+        {
+          "offset": 296,
+          "target": "Lcom/linkedin/android/liauthlib/network/impl/AuthHttpStackWrapper;->performPOST(Ljava/lang/String; Ljava/util/Map; I [B Lcom/linkedin/android/liauthlib/network/HttpOperationListener; Lcom/linkedin/android/liauthlib/network/PemRawResponseListener;)V",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/liauthlib/LiAuthImpl;->mHttpStack Lcom/linkedin/android/liauthlib/network/impl/AuthHttpStackWrapper;"
+            },
+            {
+              "expr": "toString(new:Ljava/lang/StringBuilder; + field:Lcom/linkedin/android/liauthlib/LiAuthImpl;->baseHost Ljava/lang/String; + toString(new:Ljava/lang/StringBuilder; + field:Lcom/linkedin/android/liauthlib/LiAuthImpl$$ExternalSyntheticLambda26;->f$1 Ljava/lang/String; + ?displayTime= + field:Lcom/linkedin/android)",
+              "result_of": "Ljava/lang/StringBuilder;->toString()Ljava/lang/String;"
+            },
+            {
+              "new": "Ljava/util/HashMap;",
+              "expr": "new:Ljava/util/HashMap;",
+              "constructor_arguments": []
+            },
+            5000,
+            {
+              "expr": "getBytes(toString(new:Lorg/json/JSONObject;),UTF-8)",
+              "result_of": "Ljava/lang/String;->getBytes(Ljava/lang/String;)[B"
+            },
+            {
+              "new": "Lcom/squareup/tape2/QueueFile$Builder;",
+              "expr": "new:Lcom/squareup/tape2/QueueFile$Builder;",
+              "constructor_arguments": [
+                {
+                  "expr": "field:Lcom/linkedin/android/liauthlib/LiAuthImpl$$ExternalSyntheticLambda26;->f$5 Ljava/lang/Object;"
+                },
+                4
+              ]
+            },
+            {
+              "new": "Lcom/linkedin/android/liauthlib/LiAuthImpl$$ExternalSyntheticLambda22;",
+              "expr": "new:Lcom/linkedin/android/liauthlib/LiAuthImpl$$ExternalSyntheticLambda22;",
+              "constructor_arguments": [
+                {
+                  "expr": "field:Lcom/linkedin/android/liauthlib/LiAuthImpl$$ExternalSyntheticLambda26;->f$0 Ljava/lang/Object;"
+                },
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "offset": 308,
+          "target": "Lcom/linkedin/android/liauthlib/registration/RegistrationHelper;->badRegistrationRequestException(Lcom/linkedin/android/liauthlib/common/LiError$LiAuthErrorCode;)Lcom/linkedin/android/liauthlib/common/LiRegistrationException;",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/liauthlib/common/LiError$LiAuthErrorCode;->UNKNOWN_ERROR Lcom/linkedin/android/liauthlib/common/LiError$LiAuthErrorCode;"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "d70b27a6d3120678",
+      "signature": "Lcom/linkedin/android/liauthlib/LiAuthImpl$$ExternalSyntheticLambda34;->getRequestForPage(IILcom/linkedin/android/pegasus/gen/collection/CollectionTemplate;)Lcom/linkedin/android/datamanager/GetRequestConfig;",
+      "owner": "Lcom/linkedin/android/liauthlib/LiAuthImpl$$ExternalSyntheticLambda34;",
+      "name": "getRequestForPage",
+      "dex": "classes5.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "I",
+          "type": "int"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "I",
+          "type": "int"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "Lcom/linkedin/android/pegasus/gen/collection/CollectionTemplate;",
+          "type": "com.linkedin.android.pegasus.gen.collection.CollectionTemplate"
+        }
+      ],
+      "return_type": "com.linkedin.android.datamanager.GetRequestConfig",
+      "routes": [
+        "RELATIONSHIPS_DISCOVERY"
+      ],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [
+        "Lcom/linkedin/android/pegasus/gen/collection/CollectionTemplate;",
+        "Lcom/linkedin/android/pegasus/gen/collection/CollectionTemplateBuilder;",
+        "Lcom/linkedin/android/pegasus/gen/voyager/relationships/shared/discovery/DiscoveryCollectionMetadata;",
+        "Lcom/linkedin/android/pegasus/gen/voyager/relationships/shared/discovery/DiscoveryEntity;"
+      ],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 96,
+          "target": "Lcom/linkedin/android/datamanager/GetRequestConfigBuilder;-><init>(Lcom/linkedin/android/pegasus/gen/collection/CollectionTemplateBuilder;)V",
+          "arguments": [
+            {
+              "new": "Lcom/linkedin/android/datamanager/GetRequestConfigBuilder;",
+              "expr": "new:Lcom/linkedin/android/datamanager/GetRequestConfigBuilder;"
+            },
+            {
+              "new": "Lcom/linkedin/android/pegasus/gen/collection/CollectionTemplateBuilder;",
+              "expr": "new:Lcom/linkedin/android/pegasus/gen/collection/CollectionTemplateBuilder;",
+              "constructor_arguments": [
+                {
+                  "expr": "field:Lcom/linkedin/android/pegasus/gen/voyager/relationships/shared/discovery/DiscoveryEntity;->BUILDER Lcom/linkedin/android/pegasus/gen/voyager/relationships/shared/discovery/DiscoveryEntityBuilder;"
+                },
+                {
+                  "expr": "field:Lcom/linkedin/android/pegasus/gen/voyager/relationships/shared/discovery/DiscoveryCollectionMetadata;->BUILDER Lcom/linkedin/android/pegasus/gen/voyager/relationships/shared/discovery/DiscoveryCollectionMetadataBuilder;"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "offset": 126,
+          "target": "Lcom/linkedin/android/datamanager/GetRequestConfigBuilder;->build()Lcom/linkedin/android/datamanager/GetRequestConfig;",
+          "arguments": [
+            {
+              "new": "Lcom/linkedin/android/datamanager/GetRequestConfigBuilder;",
+              "expr": "new:Lcom/linkedin/android/datamanager/GetRequestConfigBuilder;",
+              "constructor_arguments": [
+                {
+                  "new": "Lcom/linkedin/android/pegasus/gen/collection/CollectionTemplateBuilder;",
+                  "expr": "new:Lcom/linkedin/android/pegasus/gen/collection/CollectionTemplateBuilder;",
+                  "constructor_arguments": [
+                    {
+                      "expr": "field:Lcom/linkedin/android/pegasus/gen/voyager/relationships/shared/discovery/DiscoveryEntity;->BUILDER Lcom/linkedin/android/pegasus/gen/voyager/relationships/shared/discovery/DiscoveryEntityBuilder;"
+                    },
+                    {
+                      "expr": "field:Lcom/linkedin/android/pegasus/gen/voyager/relationships/shared/discovery/DiscoveryCollectionMetadata;->BUILDER Lcom/linkedin/android/pegasus/gen/voyager/relationships/shared/discovery/DiscoveryCollectionMetadataBuilder;"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "offset": 162,
+          "target": "Lcom/linkedin/android/datamanager/GetRequestConfigBuilder;-><init>(Lcom/linkedin/android/pegasus/gen/collection/CollectionTemplateBuilder;)V",
+          "arguments": [
+            {
+              "new": "Lcom/linkedin/android/datamanager/GetRequestConfigBuilder;",
+              "expr": "new:Lcom/linkedin/android/datamanager/GetRequestConfigBuilder;"
+            },
+            {
+              "new": "Lcom/linkedin/android/pegasus/gen/collection/CollectionTemplateBuilder;",
+              "expr": "new:Lcom/linkedin/android/pegasus/gen/collection/CollectionTemplateBuilder;",
+              "constructor_arguments": [
+                {
+                  "expr": "field:Lcom/linkedin/android/pegasus/gen/voyager/relationships/shared/discovery/DiscoveryEntity;->BUILDER Lcom/linkedin/android/pegasus/gen/voyager/relationships/shared/discovery/DiscoveryEntityBuilder;"
+                },
+                {
+                  "expr": "field:Lcom/linkedin/android/pegasus/gen/voyager/relationships/shared/discovery/DiscoveryCollectionMetadata;->BUILDER Lcom/linkedin/android/pegasus/gen/voyager/relationships/shared/discovery/DiscoveryCollectionMetadataBuilder;"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "offset": 172,
+          "target": "Lcom/linkedin/android/infra/shared/Routes;->buildUponRoot()Landroid/net/Uri;",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/infra/shared/Routes;->RELATIONSHIPS_DISCOVERY Lcom/linkedin/android/infra/shared/Routes;"
+            }
+          ]
+        },
+        {
+          "offset": 308,
+          "target": "Landroid/net/Uri$Builder;->appendQueryParameter(Ljava/lang/String; Ljava/lang/String;)Landroid/net/Uri$Builder;",
+          "arguments": [
+            {
+              "expr": "register:v4"
+            },
+            {
+              "expr": "register:v2"
+            },
+            {
+              "expr": "register:v0"
+            }
+          ]
+        },
+        {
+          "offset": 318,
+          "target": "Landroid/net/Uri$Builder;->appendQueryParameter(Ljava/lang/String; Ljava/lang/String;)Landroid/net/Uri$Builder;",
+          "arguments": [
+            {
+              "expr": "register:v4"
+            },
+            "q",
+            {
+              "expr": "register:v2"
+            }
+          ]
+        },
+        {
+          "offset": 332,
+          "target": "Lcom/linkedin/android/infra/shared/Routes;->addPagingParameters(I I Landroid/net/Uri; Ljava/lang/String;)Landroid/net/Uri;",
+          "arguments": [
+            {
+              "expr": "register:v8"
+            },
+            {
+              "expr": "register:v9"
+            },
+            {
+              "expr": "build(register:v4)",
+              "result_of": "Landroid/net/Uri$Builder;->build()Landroid/net/Uri;"
+            },
+            {
+              "expr": "register:v3"
+            }
+          ]
+        },
+        {
+          "offset": 364,
+          "target": "Lcom/linkedin/android/datamanager/GetRequestConfigBuilder;->build()Lcom/linkedin/android/datamanager/GetRequestConfig;",
+          "arguments": [
+            {
+              "expr": "register:v10"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "a3290a9a67d9f0a6",
+      "signature": "Lcom/linkedin/android/liauthlib/LiAuthImpl$$ExternalSyntheticLambda34;->onResponse(I[BLandroidx/collection/ArrayMap;Ljava/io/IOException;)V",
+      "owner": "Lcom/linkedin/android/liauthlib/LiAuthImpl$$ExternalSyntheticLambda34;",
+      "name": "onResponse",
+      "dex": "classes5.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "I",
+          "type": "int"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "[B",
+          "type": "byte[]"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "Landroidx/collection/ArrayMap;",
+          "type": "androidx.collection.ArrayMap"
+        },
+        {
+          "name": "arg3",
+          "jvm_type": "Ljava/io/IOException;",
+          "type": "java.io.IOException"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [
+        "/uas/authenticate"
+      ],
+      "call_evidence": [
+        {
+          "offset": 182,
+          "target": "Lcom/linkedin/android/liauthlib/utils/LiAuthUtils;->tryExtractNetworkException(Ljava/io/IOException;)Lcom/linkedin/android/networking/NetworkRequestException;",
+          "arguments": [
+            {
+              "expr": "register:v15"
+            }
+          ]
+        },
+        {
+          "offset": 280,
+          "target": "Lcom/linkedin/android/growth/login/AuthLibTrackingEventListener;->firePemTracking(I Lcom/linkedin/android/liauthlib/common/LiError$LiAuthErrorCode; Ljava/util/Map; I Ljava/lang/String; Lcom/linkedin/android/networking/NetworkRequestException;)V",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/liauthlib/LiAuthImpl;->mTrackingEventListener Lcom/linkedin/android/growth/login/AuthLibTrackingEventListener;"
+            },
+            {
+              "expr": "register:v5"
+            },
+            {
+              "expr": "register:v6"
+            },
+            {
+              "expr": "register:v14"
+            },
+            {
+              "expr": "register:v12"
+            },
+            "/uas/authenticate",
+            {
+              "expr": "register:v10"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "29bfca1b1aa3f6c4",
+      "signature": "Lcom/linkedin/android/liauthlib/LiAuthImpl$$ExternalSyntheticLambda3;->run()V",
+      "owner": "Lcom/linkedin/android/liauthlib/LiAuthImpl$$ExternalSyntheticLambda3;",
+      "name": "run",
+      "dex": "classes4.dex",
+      "parameters": [],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [
+        "Lcom/linkedin/sdui/viewdata/action/ServerRequestActionViewData;"
+      ],
+      "http_methods_observed": [
+        "POST"
+      ],
+      "protocol_literals": [
+        "/checkpoint/pk/register",
+        "/checkpoint/rm/validate-native-rm-cookie"
+      ],
+      "call_evidence": [
+        {
+          "offset": 340,
+          "target": "Lcom/linkedin/android/networking/request/RequestDelegateBuilder;->create()Lcom/linkedin/android/networking/request/RequestDelegateBuilder;",
+          "arguments": []
+        },
+        {
+          "offset": 354,
+          "target": "Lcom/linkedin/android/networking/interfaces/RequestFactory;->getAbsoluteRequest(I Ljava/lang/String; Lcom/linkedin/android/networking/interfaces/ResponseListener; Landroid/content/Context; Lcom/linkedin/android/networking/interfaces/RequestDelegate;)Lcom/linkedin/android/networking/request/AbstractRequest;",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/liauthlib/sso/LiSSOHelper$1;->val$listener Ljava/lang/Object;"
+            },
+            0,
+            {
+              "expr": "buildUrl(field:Lcom/linkedin/android/liauthlib/LiAuthImpl$$ExternalSyntheticLambda3;->f$1 Ljava/lang/Object;)",
+              "result_of": "Lcom/linkedin/android/liauthlib/sso/LiSSOHelper$1;->buildUrl(Ljava/lang/String;)Ljava/lang/String;"
+            },
+            {
+              "new": "Lcom/linkedin/android/infra/app/BaseActivity$2;",
+              "expr": "new:Lcom/linkedin/android/infra/app/BaseActivity$2;",
+              "constructor_arguments": [
+                28,
+                {
+                  "expr": "field:Lcom/linkedin/android/liauthlib/LiAuthImpl$$ExternalSyntheticLambda3;->f$1 Ljava/lang/Object;"
+                },
+                {
+                  "new": "Lcom/linkedin/android/coach/CoachSiteNavigationTransformer$$ExternalSyntheticLambda0;",
+                  "expr": "new:Lcom/linkedin/android/coach/CoachSiteNavigationTransformer$$ExternalSyntheticLambda0;",
+                  "constructor_arguments": [
+                    {
+                      "expr": "field:Lcom/linkedin/android/typeahead/TypeaheadFragment$2;->this$0 Ljava/lang/Object;"
+                    },
+                    {
+                      "expr": "field:Lcom/linkedin/android/liauthlib/LiAuthImpl$$ExternalSyntheticLambda3;->f$1 Ljava/lang/Object;"
+                    },
+                    {
+                      "expr": "field:Lcom/linkedin/android/liauthlib/LiAuthImpl$$ExternalSyntheticLambda3;->f$2 Ljava/lang/Object;"
+                    },
+                    17
+                  ]
+                }
+              ]
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/liauthlib/sso/LiSSOHelper$1;->this$0 Ljava/lang/Object;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/networking/request/RequestDelegateBuilder;->requestDelegate Lcom/linkedin/android/networking/request/DefaultRequestDelegate;"
+            }
+          ]
+        },
+        {
+          "offset": 374,
+          "target": "Lcom/linkedin/android/networking/LinkedInNetwork;->performRequestAsync(Lcom/linkedin/android/networking/request/AbstractRequest;)V",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/networking/NetworkClient;->network Lcom/linkedin/android/networking/LinkedInNetwork;"
+            },
+            {
+              "expr": "getAbsoluteRequest(field:Lcom/linkedin/android/liauthlib/sso/LiSSOHelper$1;->val$listener Ljava/lang/Object;,0,buildUrl(field:Lcom/linkedin/android/liauthlib/LiAuthImpl$$ExternalSyntheticLambda3;->f$1 Ljava/lang/Object;),new:Lcom/linkedin/android/infra/app/BaseActivity$2;,field:Lcom/linkedin/android/liauthlib/sso/LiSSOHelper$1;->this$0 Ljava/lang/Object;,field:Lcom/linkedin/android/networking/requ",
+              "result_of": "Lcom/linkedin/android/networking/interfaces/RequestFactory;->getAbsoluteRequest(I Ljava/lang/String; Lcom/linkedin/android/networking/interfaces/ResponseListener; Landroid/content/Context; Lcom/linkedin/android/networking/interfaces/RequestDelegate;)Lcom/linkedin/android/networking/request/AbstractRequest;"
+            }
+          ]
+        },
+        {
+          "offset": 462,
+          "target": "Lcom/linkedin/android/liauthlib/registration/RegistrationHelper;->addRequestHeaders(Landroid/content/Context; Lcom/linkedin/android/liauthlib/network/HttpStack; Ljava/lang/String; Ljava/util/HashMap;)V",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/liauthlib/LiAuthImpl;->mContext Landroid/content/Context;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/liauthlib/LiAuthImpl;->mHttpStack Lcom/linkedin/android/liauthlib/network/impl/AuthHttpStackWrapper;"
+            },
+            {
+              "expr": "toString(new:Ljava/lang/StringBuilder; + field:Lcom/linkedin/android/liauthlib/LiAuthImpl;->baseHost Ljava/lang/String; + /checkpoint/pk/register)",
+              "result_of": "Ljava/lang/StringBuilder;->toString()Ljava/lang/String;"
+            },
+            {
+              "new": "Ljava/util/HashMap;",
+              "expr": "new:Ljava/util/HashMap;",
+              "constructor_arguments": []
+            }
+          ]
+        },
+        {
+          "offset": 490,
+          "target": "Lcom/linkedin/android/liauthlib/network/impl/AuthHttpStackWrapper;->performPOST(Ljava/lang/String; Ljava/util/Map; I [B Lcom/linkedin/android/liauthlib/network/HttpOperationListener;)V",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/liauthlib/LiAuthImpl;->mHttpStack Lcom/linkedin/android/liauthlib/network/impl/AuthHttpStackWrapper;"
+            },
+            {
+              "expr": "toString(new:Ljava/lang/StringBuilder; + field:Lcom/linkedin/android/liauthlib/LiAuthImpl;->baseHost Ljava/lang/String; + /checkpoint/pk/register)",
+              "result_of": "Ljava/lang/StringBuilder;->toString()Ljava/lang/String;"
+            },
+            {
+              "new": "Ljava/util/HashMap;",
+              "expr": "new:Ljava/util/HashMap;",
+              "constructor_arguments": []
+            },
+            5000,
+            {
+              "expr": "getBytes(field:Lcom/linkedin/android/liauthlib/LiAuthImpl$$ExternalSyntheticLambda3;->f$1 Ljava/lang/Object;)",
+              "result_of": "Ljava/lang/String;->getBytes()[B"
+            },
+            {
+              "new": "Lcom/linkedin/android/liauthlib/login/LoginHelper$$ExternalSyntheticLambda0;",
+              "expr": "new:Lcom/linkedin/android/liauthlib/login/LoginHelper$$ExternalSyntheticLambda0;",
+              "constructor_arguments": [
+                {
+                  "expr": "field:Lcom/linkedin/android/liauthlib/LiAuthImpl$$ExternalSyntheticLambda3;->f$2 Ljava/lang/Object;"
+                },
+                17
+              ]
+            }
+          ]
+        },
+        {
+          "offset": 558,
+          "target": "Lcom/linkedin/android/infra/sdui/state/ServerRequestActionHandler;->cancelActionLoadSpanIfNeeded(Lcom/linkedin/sdui/viewdata/action/ServerRequestActionViewData; Lcom/linkedin/android/infra/sdui/action/ActionContext;)V",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/liauthlib/LiAuthImpl$$ExternalSyntheticLambda3;->f$0 Ljava/lang/Object;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/liauthlib/LiAuthImpl$$ExternalSyntheticLambda3;->f$1 Ljava/lang/Object;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/liauthlib/LiAuthImpl$$ExternalSyntheticLambda3;->f$2 Ljava/lang/Object;"
+            }
+          ]
+        },
+        {
+          "offset": 654,
+          "target": "Lproto/sdui/actions/core/ServerRequest;->getRequestId()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "register:v3"
+            }
+          ]
+        },
+        {
+          "offset": 696,
+          "target": "Lcom/linkedin/android/infra/sdui/state/ServerRequestActionHandler;->cancelActionLoadSpanIfNeeded(Lcom/linkedin/sdui/viewdata/action/ServerRequestActionViewData; Lcom/linkedin/android/infra/sdui/action/ActionContext;)V",
+          "arguments": [
+            {
+              "expr": "register:v14"
+            },
+            {
+              "expr": "register:v13"
+            },
+            {
+              "expr": "register:v0"
+            }
+          ]
+        },
+        {
+          "offset": 712,
+          "target": "Lproto/sdui/actions/core/ServerRequest;->getRequestedArguments()Lproto/sdui/actions/requests/RequestedArguments;",
+          "arguments": [
+            {
+              "expr": "register:v3"
+            }
+          ]
+        },
+        {
+          "offset": 724,
+          "target": "Lproto/sdui/actions/requests/RequestedArguments;->getRequestMetadata()Lproto/sdui/common/RequestMetadata;",
+          "arguments": [
+            {
+              "expr": "register:v12"
+            }
+          ]
+        },
+        {
+          "offset": 784,
+          "target": "Lproto/sdui/actions/core/ServerRequest;->getOfflineQueueConfig()Lproto/sdui/actions/core/OfflineQueueConfig;",
+          "arguments": [
+            {
+              "expr": "register:v3"
+            }
+          ]
+        },
+        {
+          "offset": 836,
+          "target": "Lcom/linkedin/android/infra/sdui/action/SduiViewModelContext;->buildSduiRequestInfo()Lcom/linkedin/android/infra/sdui/SduiRequestInfo;",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/infra/sdui/action/ActionContext;->sduiViewModel Lcom/linkedin/android/infra/sdui/action/SduiViewModelContext;"
+            }
+          ]
+        },
+        {
+          "offset": 860,
+          "target": "Lproto/sdui/actions/core/ServerRequest;->getOfflineQueueConfig()Lproto/sdui/actions/core/OfflineQueueConfig;",
+          "arguments": [
+            {
+              "expr": "register:v3"
+            }
+          ]
+        },
+        {
+          "offset": 922,
+          "target": "Lproto/sdui/ActionRequest;->newBuilder()Lproto/sdui/ActionRequest$Builder;",
+          "arguments": []
+        },
+        {
+          "offset": 930,
+          "target": "Lproto/sdui/actions/core/ServerRequest;->getRequestId()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "register:v22"
+            }
+          ]
+        },
+        {
+          "offset": 938,
+          "target": "Lproto/sdui/ActionRequest$Builder;->setRequestId$1(Ljava/lang/String;)V",
+          "arguments": [
+            {
+              "expr": "newBuilder()",
+              "result_of": "Lproto/sdui/ActionRequest;->newBuilder()Lproto/sdui/ActionRequest$Builder;"
+            },
+            {
+              "expr": "getRequestId(register:v22)",
+              "result_of": "Lproto/sdui/actions/core/ServerRequest;->getRequestId()Ljava/lang/String;"
+            }
+          ]
+        },
+        {
+          "offset": 952,
+          "target": "Lproto/sdui/actions/core/ServerRequest;->getRequestedArguments()Lproto/sdui/actions/requests/RequestedArguments;",
+          "arguments": [
+            {
+              "expr": "register:v22"
+            }
+          ]
+        },
+        {
+          "offset": 988,
+          "target": "Lcom/linkedin/android/infra/sdui/network/ClientArgumentsUtil;->getClientArguments(Lproto/sdui/actions/requests/RequestedArguments; Lcom/linkedin/android/infra/sdui/network/StateHandler; Ljava/lang/String; Ljava/util/Map; Ljava/util/Set;)Lproto/sdui/ClientArguments;",
+          "arguments": [
+            {
+              "expr": "getRequestedArguments(register:v22)",
+              "result_of": "Lproto/sdui/actions/core/ServerRequest;->getRequestedArguments()Lproto/sdui/actions/requests/RequestedArguments;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/infra/sdui/repo/SduiRepository;->stateHandler Lcom/linkedin/android/infra/sdui/network/StateHandler;"
+            },
+            {
+              "expr": "register:v15"
+            },
+            0,
+            {
+              "expr": "field:Lkotlin/collections/EmptySet;->INSTANCE Lkotlin/collections/EmptySet;"
+            }
+          ]
+        },
+        {
+          "offset": 1000,
+          "target": "Lproto/sdui/ActionRequest$Builder;->setClientArguments$1(Lproto/sdui/ClientArguments;)V",
+          "arguments": [
+            {
+              "expr": "register:v10"
+            },
+            {
+              "expr": "register:v1"
+            }
+          ]
+        },
+        {
+          "offset": 1006,
+          "target": "Lcom/linkedin/android/infra/sdui/repo/SduiRepository;->frontEndContext(Lcom/linkedin/android/infra/sdui/SduiRequestInfo;)Lproto/frontendinfra/RequestContext;",
+          "arguments": [
+            {
+              "expr": "register:v4"
+            },
+            {
+              "expr": "register:v6"
+            }
+          ]
+        },
+        {
+          "offset": 1014,
+          "target": "Lproto/sdui/ActionRequest$Builder;->setFrontendContext$1(Lproto/frontendinfra/RequestContext;)V",
+          "arguments": [
+            {
+              "expr": "register:v10"
+            },
+            {
+              "expr": "frontEndContext(register:v4,register:v6)",
+              "result_of": "Lcom/linkedin/android/infra/sdui/repo/SduiRepository;->frontEndContext(Lcom/linkedin/android/infra/sdui/SduiRequestInfo;)Lproto/frontendinfra/RequestContext;"
+            }
+          ]
+        },
+        {
+          "offset": 1086,
+          "target": "Lproto/sdui/ActionRequest;->getFrontendContext()Lproto/frontendinfra/RequestContext;",
+          "arguments": [
+            {
+              "expr": "build(register:v10)",
+              "result_of": "Lcom/google/protobuf/GeneratedMessageLite$Builder;->build()Lcom/google/protobuf/GeneratedMessageLite;"
+            }
+          ]
+        },
+        {
+          "offset": 1208,
+          "target": "Lproto/frontendinfra/RequestContext;->access$100(Lproto/frontendinfra/RequestContext; Lproto/frontendinfra/ClientInfo;)V",
+          "arguments": [
+            {
+              "expr": "field:Lcom/google/protobuf/GeneratedMessageLite$Builder;->instance Lcom/google/protobuf/GeneratedMessageLite;"
+            },
+            {
+              "expr": "build(newBuilder())",
+              "result_of": "Lcom/google/protobuf/GeneratedMessageLite$Builder;->build()Lcom/google/protobuf/GeneratedMessageLite;"
+            }
+          ]
+        },
+        {
+          "offset": 1240,
+          "target": "Lproto/sdui/ActionRequest;->access$400(Lproto/sdui/ActionRequest; Lproto/frontendinfra/RequestContext;)V",
+          "arguments": [
+            {
+              "expr": "field:Lcom/google/protobuf/GeneratedMessageLite$Builder;->instance Lcom/google/protobuf/GeneratedMessageLite;"
+            },
+            {
+              "expr": "build(toBuilder(getFrontendContext(build(register:v10))))",
+              "result_of": "Lcom/google/protobuf/GeneratedMessageLite$Builder;->build()Lcom/google/protobuf/GeneratedMessageLite;"
+            }
+          ]
+        },
+        {
+          "offset": 1272,
+          "target": "Lproto/sdui/actions/offline/PendingAction;->access$100(Lproto/sdui/actions/offline/PendingAction; Lproto/sdui/ActionRequest;)V",
+          "arguments": [
+            {
+              "expr": "field:Lcom/google/protobuf/GeneratedMessageLite$Builder;->instance Lcom/google/protobuf/GeneratedMessageLite;"
+            },
+            {
+              "expr": "build(toBuilder(build(register:v10)))",
+              "result_of": "Lcom/google/protobuf/GeneratedMessageLite$Builder;->build()Lcom/google/protobuf/GeneratedMessageLite;"
+            }
+          ]
+        },
+        {
+          "offset": 1426,
+          "target": "Lproto/sdui/ActionRequest;->getRequestId()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "build(register:v10)",
+              "result_of": "Lcom/google/protobuf/GeneratedMessageLite$Builder;->build()Lcom/google/protobuf/GeneratedMessageLite;"
+            }
+          ]
+        },
+        {
+          "offset": 1760,
+          "target": "Lproto/sdui/actions/offline/PendingAction;->getActionRequest()Lproto/sdui/ActionRequest;",
+          "arguments": [
+            {
+              "expr": "register:v1"
+            }
+          ]
+        },
+        {
+          "offset": 1768,
+          "target": "Lproto/sdui/ActionRequest;->getRequestId()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "getActionRequest(register:v1)",
+              "result_of": "Lproto/sdui/actions/offline/PendingAction;->getActionRequest()Lproto/sdui/ActionRequest;"
+            }
+          ]
+        },
+        {
+          "offset": 1892,
+          "target": "Lproto/sdui/ActionRequest;->getRequestId()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "register:v26"
+            }
+          ]
+        },
+        {
+          "offset": 2106,
+          "target": "Lcom/linkedin/android/infra/sdui/action/SduiViewModelContext;->getAction(Lproto/sdui/actions/core/ServerRequest; Z Lproto/sdui/common/RequestMetadata; Lcom/linkedin/android/litrackingcompose/ui/ViewNameHierarchyNode; Ljava/lang/String; Ljava/lang/String; Ljava/lang/String; Ljava/util/Map;)Lkotlinx/coroutines/flow/Flow;",
+          "arguments": [
+            {
+              "expr": "register:v15"
+            },
+            {
+              "expr": "register:v1"
+            },
+            {
+              "expr": "register:v17"
+            },
+            {
+              "expr": "register:v18"
+            },
+            {
+              "expr": "register:v41"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/infra/sdui/action/ActionContext;->trackingActionType Ljava/lang/String;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/infra/sdui/action/ActionContext;->actionListExecutionId Ljava/lang/String;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/infra/sdui/action/ActionContext;->actionExecutionId Ljava/lang/String;"
+            },
+            {
+              "expr": "register:v23"
+            }
+          ]
+        },
+        {
+          "offset": 2130,
+          "target": "Lcom/linkedin/android/infra/sdui/state/ServerRequestActionHandler$executeServerRequest$$inlined$map$1;-><init>(Lkotlinx/coroutines/flow/Flow; Lproto/sdui/actions/offline/PendingAction; Lcom/linkedin/sdui/viewdata/action/ServerRequestActionViewData; Lcom/linkedin/android/infra/sdui/state/ServerRequestActionHandler; J Lcom/linkedin/android/infra/sdui/action/ActionContext;)V",
+          "arguments": [
+            {
+              "new": "Lcom/linkedin/android/infra/sdui/state/ServerRequestActionHandler$executeServerRequest$$inlined$map$1;",
+              "expr": "new:Lcom/linkedin/android/infra/sdui/state/ServerRequestActionHandler$executeServerRequest$$inlined$map$1;"
+            },
+            {
+              "expr": "getAction(register:v15,register:v1,register:v17,register:v18,register:v41,field:Lcom/linkedin/android/infra/sdui/action/ActionContext;->trackingActionType Ljava/lang/String;,field:Lcom/linkedin/android/infra/sdui/action/ActionContext;->actionListExecutionId Ljava/lang/String;,field:Lcom/linkedin/android/infra/sdui/action/ActionContext;->actionExecutionId Ljava/lang/String;,register:v23)",
+              "result_of": "Lcom/linkedin/android/infra/sdui/action/SduiViewModelContext;->getAction(Lproto/sdui/actions/core/ServerRequest; Z Lproto/sdui/common/RequestMetadata; Lcom/linkedin/android/litrackingcompose/ui/ViewNameHierarchyNode; Ljava/lang/String; Ljava/lang/String; Ljava/lang/String; Ljava/util/Map;)Lkotlinx/coroutines/flow/Flow;"
+            },
+            {
+              "expr": "register:v12"
+            },
+            {
+              "expr": "register:v13"
+            },
+            {
+              "expr": "register:v27"
+            },
+            {
+              "expr": "register:v24"
+            },
+            {
+              "expr": "register:v1"
+            },
+            {
+              "expr": "register:v0"
+            }
+          ]
+        },
+        {
+          "offset": 4502,
+          "target": "Lcom/google/android/play/core/integrity/StandardIntegrityManager$PrepareIntegrityTokenRequest;->builder()Lcom/google/android/play/core/integrity/i;",
+          "arguments": []
+        },
+        {
+          "offset": 4554,
+          "target": "Lcom/google/android/play/core/integrity/be;->prepareIntegrityToken(Lcom/google/android/play/core/integrity/StandardIntegrityManager$PrepareIntegrityTokenRequest;)Lcom/google/android/gms/tasks/Task;",
+          "arguments": [
+            {
+              "expr": "createStandard(field:Lcom/linkedin/android/growth/app/DeviceRecallManagerImpl;->context Landroid/content/Context;)",
+              "result_of": "Lcom/google/android/play/core/integrity/IntegrityManagerFactory;->createStandard(Landroid/content/Context;)Lcom/google/android/play/core/integrity/StandardIntegrityManager;"
+            },
+            {
+              "expr": "build(builder())",
+              "result_of": "Lcom/google/android/play/core/integrity/i;->build()Lcom/google/android/play/core/integrity/k;"
+            }
+          ]
+        },
+        {
+          "offset": 4890,
+          "target": "Lcom/linkedin/android/liauthlib/network/impl/AuthHttpStackWrapper;->performPOST(Ljava/lang/String; Ljava/util/Map; I [B Lcom/linkedin/android/liauthlib/network/HttpOperationListener; Lcom/linkedin/android/liauthlib/network/PemRawResponseListener;)V",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/liauthlib/LiAuthImpl;->mHttpStack Lcom/linkedin/android/liauthlib/network/impl/AuthHttpStackWrapper;"
+            },
+            {
+              "expr": "m(new:Ljava/lang/StringBuilder;,field:Lcom/linkedin/android/liauthlib/LiAuthImpl;->baseHost Ljava/lang/String;,/checkpoint/rm/validate-native-rm-cookie)",
+              "result_of": "Landroidx/camera/core/impl/CameraConfig$$ExternalSyntheticLambda0;->m(Ljava/lang/StringBuilder; Ljava/lang/String; Ljava/lang/String;)Ljava/lang/String;"
+            },
+            {
+              "new": "Ljava/util/HashMap;",
+              "expr": "new:Ljava/util/HashMap;",
+              "constructor_arguments": []
+            },
+            5000,
+            {
+              "expr": "register:v8"
+            },
+            {
+              "expr": "register:v9"
+            },
+            {
+              "expr": "register:v10"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "c09be77341dd2cd4",
+      "signature": "Lcom/linkedin/android/liauthlib/LiAuthImpl$$ExternalSyntheticLambda5;->run()V",
+      "owner": "Lcom/linkedin/android/liauthlib/LiAuthImpl$$ExternalSyntheticLambda5;",
+      "name": "run",
+      "dex": "classes4.dex",
+      "parameters": [],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [
+        "POST"
+      ],
+      "protocol_literals": [
+        "/checkpoint/pk/initiateLogin",
+        "/checkpoint/pk/initiateRegister"
+      ],
+      "call_evidence": [
+        {
+          "offset": 108,
+          "target": "Lcom/linkedin/android/liauthlib/network/impl/AuthHttpStackWrapper;->performPOST(Ljava/lang/String; Ljava/util/Map; I [B Lcom/linkedin/android/liauthlib/network/HttpOperationListener;)V",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/liauthlib/LiAuthImpl;->mHttpStack Lcom/linkedin/android/liauthlib/network/impl/AuthHttpStackWrapper;"
+            },
+            {
+              "expr": "m(field:Lcom/linkedin/android/liauthlib/LiAuthImpl;->baseHost Ljava/lang/String;,/checkpoint/pk/initiateLogin)",
+              "result_of": "Landroidx/fragment/app/Fragment$$ExternalSyntheticOutline1;->m(Ljava/lang/String; Ljava/lang/String;)Ljava/lang/String;"
+            },
+            {
+              "new": "Ljava/util/HashMap;",
+              "expr": "new:Ljava/util/HashMap;",
+              "constructor_arguments": []
+            },
+            10000,
+            {
+              "expr": "getBytes(toString(new:Lorg/json/JSONObject;),register:v2)",
+              "result_of": "Ljava/lang/String;->getBytes(Ljava/lang/String;)[B"
+            },
+            {
+              "new": "Lcom/linkedin/android/liauthlib/login/LoginHelper$$ExternalSyntheticLambda0;",
+              "expr": "new:Lcom/linkedin/android/liauthlib/login/LoginHelper$$ExternalSyntheticLambda0;",
+              "constructor_arguments": [
+                {
+                  "expr": "register:v3"
+                },
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "offset": 172,
+          "target": "Lcom/linkedin/android/liauthlib/registration/RegistrationHelper;->addRequestHeaders(Landroid/content/Context; Lcom/linkedin/android/liauthlib/network/HttpStack; Ljava/lang/String; Ljava/util/HashMap;)V",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/liauthlib/LiAuthImpl;->mContext Landroid/content/Context;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/liauthlib/LiAuthImpl;->mHttpStack Lcom/linkedin/android/liauthlib/network/impl/AuthHttpStackWrapper;"
+            },
+            {
+              "expr": "toString(new:Ljava/lang/StringBuilder; + field:Lcom/linkedin/android/liauthlib/LiAuthImpl;->baseHost Ljava/lang/String; + /checkpoint/pk/initiateRegister)",
+              "result_of": "Ljava/lang/StringBuilder;->toString()Ljava/lang/String;"
+            },
+            {
+              "new": "Ljava/util/HashMap;",
+              "expr": "new:Ljava/util/HashMap;",
+              "constructor_arguments": []
+            }
+          ]
+        },
+        {
+          "offset": 232,
+          "target": "Lcom/linkedin/android/liauthlib/network/impl/AuthHttpStackWrapper;->performPOST(Ljava/lang/String; Ljava/util/Map; I [B Lcom/linkedin/android/liauthlib/network/HttpOperationListener;)V",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/liauthlib/LiAuthImpl;->mHttpStack Lcom/linkedin/android/liauthlib/network/impl/AuthHttpStackWrapper;"
+            },
+            {
+              "expr": "toString(new:Ljava/lang/StringBuilder; + field:Lcom/linkedin/android/liauthlib/LiAuthImpl;->baseHost Ljava/lang/String; + /checkpoint/pk/initiateRegister)",
+              "result_of": "Ljava/lang/StringBuilder;->toString()Ljava/lang/String;"
+            },
+            {
+              "new": "Ljava/util/HashMap;",
+              "expr": "new:Ljava/util/HashMap;",
+              "constructor_arguments": []
+            },
+            5000,
+            {
+              "expr": "getBytes(toString(new:Lorg/json/JSONObject;),register:v2)",
+              "result_of": "Ljava/lang/String;->getBytes(Ljava/lang/String;)[B"
+            },
+            {
+              "new": "Lcom/linkedin/android/liauthlib/login/LoginHelper$$ExternalSyntheticLambda0;",
+              "expr": "new:Lcom/linkedin/android/liauthlib/login/LoginHelper$$ExternalSyntheticLambda0;",
+              "constructor_arguments": [
+                {
+                  "expr": "register:v3"
+                },
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "6bbc90bcf1d76659",
+      "signature": "Lcom/linkedin/android/liauthlib/LiAuthImpl$$ExternalSyntheticLambda7;->getDataManagerRequest()Lcom/linkedin/android/datamanager/DataRequest$Builder;",
+      "owner": "Lcom/linkedin/android/liauthlib/LiAuthImpl$$ExternalSyntheticLambda7;",
+      "name": "getDataManagerRequest",
+      "dex": "classes5.dex",
+      "parameters": [],
+      "return_type": "com.linkedin.android.datamanager.DataRequest$Builder",
+      "routes": [],
+      "query_ids": [
+        "voyagerJobsDashJobPostingDetailSections.65c973ecf268b881b304305978de9fed"
+      ],
+      "variables": [
+        {
+          "name": "cardSectionTypes",
+          "binding": {
+            "expr": "field:Lcom/linkedin/android/liauthlib/LiAuthImpl$$ExternalSyntheticLambda7;->f$1 Ljava/lang/Object;"
+          },
+          "requiredness": "not established",
+          "offset": 94
+        },
+        {
+          "name": "jobPostingUrn",
+          "binding": {
+            "expr": "toString(field:Lcom/linkedin/android/liauthlib/LiAuthImpl$$ExternalSyntheticLambda7;->f$3 Ljava/lang/Object;)",
+            "result_of": "Lcom/linkedin/android/pegasus/gen/common/Urn;->toString()Ljava/lang/String;"
+          },
+          "requiredness": "not established",
+          "offset": 104
+        },
+        {
+          "name": "includeJobState",
+          "binding": {
+            "expr": "field:Ljava/lang/Boolean;->TRUE Ljava/lang/Boolean;"
+          },
+          "requiredness": "not established",
+          "offset": 114
+        },
+        {
+          "name": "jobUrl",
+          "binding": {
+            "expr": "register:v3"
+          },
+          "requiredness": "not established",
+          "offset": 128
+        },
+        {
+          "name": "trackingId",
+          "binding": {
+            "expr": "register:v4"
+          },
+          "requiredness": "not established",
+          "offset": 144
+        }
+      ],
+      "response_fields": [
+        "jobsDashJobPostingDetailSectionsByCardSectionTypes"
+      ],
+      "model_types": [
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/jobs/JobPostingDetailSection;",
+        "Lcom/linkedin/android/pegasus/gen/collection/CollectionTemplate;",
+        "Lcom/linkedin/android/pegasus/gen/collection/CollectionTemplateBuilder;"
+      ],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 94,
+          "target": "Lcom/linkedin/graphql/client/Query;->setVariable(Ljava/lang/Object; Ljava/lang/String;)V",
+          "arguments": [
+            {
+              "expr": "m(field:Lcom/linkedin/android/careers/jobdetail/JobDetailSectionRepositoryImpl;->careersGraphQLClient Lcom/linkedin/android/careers/graphql/CareersGraphQLClient;,voyagerJobsDashJobPostingDetailSections.65c973ecf268b881b304305978de9fed,JobPostingDetailSectionsByCardSectionTypesV2)",
+              "result_of": "Lcom/google/gson/ToNumberPolicy$EnumUnboxingLocalUtility;->m(Lcom/linkedin/android/careers/graphql/CareersGraphQLClient; Ljava/lang/String; Ljava/lang/String;)Lcom/linkedin/graphql/client/Query;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/liauthlib/LiAuthImpl$$ExternalSyntheticLambda7;->f$1 Ljava/lang/Object;"
+            },
+            "cardSectionTypes"
+          ]
+        },
+        {
+          "offset": 104,
+          "target": "Lcom/linkedin/graphql/client/Query;->setVariable(Ljava/lang/Object; Ljava/lang/String;)V",
+          "arguments": [
+            {
+              "expr": "m(field:Lcom/linkedin/android/careers/jobdetail/JobDetailSectionRepositoryImpl;->careersGraphQLClient Lcom/linkedin/android/careers/graphql/CareersGraphQLClient;,voyagerJobsDashJobPostingDetailSections.65c973ecf268b881b304305978de9fed,JobPostingDetailSectionsByCardSectionTypesV2)",
+              "result_of": "Lcom/google/gson/ToNumberPolicy$EnumUnboxingLocalUtility;->m(Lcom/linkedin/android/careers/graphql/CareersGraphQLClient; Ljava/lang/String; Ljava/lang/String;)Lcom/linkedin/graphql/client/Query;"
+            },
+            {
+              "expr": "toString(field:Lcom/linkedin/android/liauthlib/LiAuthImpl$$ExternalSyntheticLambda7;->f$3 Ljava/lang/Object;)",
+              "result_of": "Lcom/linkedin/android/pegasus/gen/common/Urn;->toString()Ljava/lang/String;"
+            },
+            "jobPostingUrn"
+          ]
+        },
+        {
+          "offset": 114,
+          "target": "Lcom/linkedin/graphql/client/Query;->setVariable(Ljava/lang/Object; Ljava/lang/String;)V",
+          "arguments": [
+            {
+              "expr": "m(field:Lcom/linkedin/android/careers/jobdetail/JobDetailSectionRepositoryImpl;->careersGraphQLClient Lcom/linkedin/android/careers/graphql/CareersGraphQLClient;,voyagerJobsDashJobPostingDetailSections.65c973ecf268b881b304305978de9fed,JobPostingDetailSectionsByCardSectionTypesV2)",
+              "result_of": "Lcom/google/gson/ToNumberPolicy$EnumUnboxingLocalUtility;->m(Lcom/linkedin/android/careers/graphql/CareersGraphQLClient; Ljava/lang/String; Ljava/lang/String;)Lcom/linkedin/graphql/client/Query;"
+            },
+            {
+              "expr": "field:Ljava/lang/Boolean;->TRUE Ljava/lang/Boolean;"
+            },
+            "includeJobState"
+          ]
+        },
+        {
+          "offset": 128,
+          "target": "Lcom/linkedin/graphql/client/Query;->setVariable(Ljava/lang/Object; Ljava/lang/String;)V",
+          "arguments": [
+            {
+              "expr": "register:v7"
+            },
+            {
+              "expr": "register:v3"
+            },
+            "jobUrl"
+          ]
+        },
+        {
+          "offset": 144,
+          "target": "Lcom/linkedin/graphql/client/Query;->setVariable(Ljava/lang/Object; Ljava/lang/String;)V",
+          "arguments": [
+            {
+              "expr": "register:v7"
+            },
+            {
+              "expr": "register:v4"
+            },
+            "trackingId"
+          ]
+        },
+        {
+          "offset": 150,
+          "target": "Lcom/linkedin/android/infra/graphql/BaseGraphQLClient;->generateRequestBuilder(Lcom/linkedin/graphql/client/Query;)Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;",
+          "arguments": [
+            {
+              "expr": "register:v5"
+            },
+            {
+              "expr": "register:v7"
+            }
+          ]
+        },
+        {
+          "offset": 184,
+          "target": "Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;->withToplevelField(Ljava/lang/String; Lcom/linkedin/data/lite/DataTemplateBuilder;)V",
+          "arguments": [
+            {
+              "expr": "generateRequestBuilder(register:v5,register:v7)",
+              "result_of": "Lcom/linkedin/android/infra/graphql/BaseGraphQLClient;->generateRequestBuilder(Lcom/linkedin/graphql/client/Query;)Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;"
+            },
+            "jobsDashJobPostingDetailSectionsByCardSectionTypes",
+            {
+              "new": "Lcom/linkedin/android/pegasus/gen/collection/CollectionTemplateBuilder;",
+              "expr": "new:Lcom/linkedin/android/pegasus/gen/collection/CollectionTemplateBuilder;",
+              "constructor_arguments": [
+                {
+                  "expr": "field:Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/jobs/JobPostingDetailSection;->BUILDER Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/jobs/JobPostingDetailSectionBuilder;"
+                },
+                {
+                  "expr": "field:Lcom/linkedin/restli/common/EmptyRecord;->BUILDER Lcom/linkedin/restli/common/EmptyRecordBuilder;"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "offset": 216,
+          "target": "Lcom/linkedin/android/infra/metrics/PemReporterUtil;->attachToGraphQLRequestBuilder(Lcom/linkedin/android/datamanager/DataRequest$Builder; Lcom/linkedin/android/pem/PemTracker; Ljava/util/Set; Lcom/linkedin/android/tracking/v2/event/PageInstance;)V",
+          "arguments": [
+            {
+              "expr": "generateRequestBuilder(register:v5,register:v7)",
+              "result_of": "Lcom/linkedin/android/infra/graphql/BaseGraphQLClient;->generateRequestBuilder(Lcom/linkedin/graphql/client/Query;)Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/careers/jobdetail/JobDetailSectionRepositoryImpl;->pemTracker Lcom/linkedin/android/pem/PemTracker;"
+            },
+            {
+              "expr": "appendAdditionalPemProduct(field:Lcom/linkedin/android/careers/jobdetail/JobDetailPemMetadata;->JOB_DETAIL_SECTIONS_BY_TYPE_FETCH Lcom/linkedin/android/health/pem/PemAvailabilityTrackingMetadata;)",
+              "result_of": "Lcom/linkedin/android/infra/metrics/PemMetadataUtil;->appendAdditionalPemProduct(Lcom/linkedin/android/health/pem/PemAvailabilityTrackingMetadata;)Ljava/util/Set;"
+            },
+            {
+              "expr": "register:v9"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "0059db254b2c1d54",
+      "signature": "Lcom/linkedin/android/liauthlib/LiAuthImpl$2;->onReceive(Landroid/content/Context;Landroid/content/Intent;)V",
+      "owner": "Lcom/linkedin/android/liauthlib/LiAuthImpl$2;",
+      "name": "onReceive",
+      "dex": "classes4.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Landroid/content/Context;",
+          "type": "android.content.Context"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Landroid/content/Intent;",
+          "type": "android.content.Intent"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [
+        "/psettings/policy/accept",
+        "https://www.linkedin.com/legal/privacy-policy"
+      ],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "eef6b51de314ed18",
+      "signature": "Lcom/linkedin/android/liauthlib/LiAuthImpl;-><clinit>()V",
+      "owner": "Lcom/linkedin/android/liauthlib/LiAuthImpl;",
+      "name": "<clinit>",
+      "dex": "classes4.dex",
+      "parameters": [],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [
+        "https://www.linkedin-ei.cn",
+        "https://www.linkedin-ei.com",
+        "https://www.linkedin.cn",
+        "https://www.linkedin.com"
+      ],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "6998e68fd84ad975",
+      "signature": "Lcom/linkedin/android/liauthlib/LiAuthImpl;-><init>(Landroid/content/Context;Lcom/linkedin/android/networking/interfaces/InternationalizationApi;ZLjava/util/concurrent/Executor;Lcom/linkedin/android/growth/login/AuthLibTrackingEventListener;Lcom/linkedin/android/infra/network/Auth$LiAuthLixCallback;)V",
+      "owner": "Lcom/linkedin/android/liauthlib/LiAuthImpl;",
+      "name": "<init>",
+      "dex": "classes4.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Landroid/content/Context;",
+          "type": "android.content.Context"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Lcom/linkedin/android/networking/interfaces/InternationalizationApi;",
+          "type": "com.linkedin.android.networking.interfaces.InternationalizationApi"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "Z",
+          "type": "boolean"
+        },
+        {
+          "name": "arg3",
+          "jvm_type": "Ljava/util/concurrent/Executor;",
+          "type": "java.util.concurrent.Executor"
+        },
+        {
+          "name": "arg4",
+          "jvm_type": "Lcom/linkedin/android/growth/login/AuthLibTrackingEventListener;",
+          "type": "com.linkedin.android.growth.login.AuthLibTrackingEventListener"
+        },
+        {
+          "name": "arg5",
+          "jvm_type": "Lcom/linkedin/android/infra/network/Auth$LiAuthLixCallback;",
+          "type": "com.linkedin.android.infra.network.Auth$LiAuthLixCallback"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [
+        "https://www.linkedin.com"
+      ],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "98eac3d5cd5e2cb5",
+      "signature": "Lcom/linkedin/android/liauthlib/LiAuthImpl;->fetchProfileData(Ljava/lang/String;Landroid/content/Context;Ljava/lang/String;Lcom/linkedin/android/infra/viewpool/ViewPoolHeater$$ExternalSyntheticLambda0;)V",
+      "owner": "Lcom/linkedin/android/liauthlib/LiAuthImpl;",
+      "name": "fetchProfileData",
+      "dex": "classes4.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Landroid/content/Context;",
+          "type": "android.content.Context"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        },
+        {
+          "name": "arg3",
+          "jvm_type": "Lcom/linkedin/android/infra/viewpool/ViewPoolHeater$$ExternalSyntheticLambda0;",
+          "type": "com.linkedin.android.infra.viewpool.ViewPoolHeater$$ExternalSyntheticLambda0"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [
+        "GET"
+      ],
+      "protocol_literals": [
+        "/mob/sso/you"
+      ],
+      "call_evidence": [
+        {
+          "offset": 40,
+          "target": "Lcom/linkedin/android/liauthlib/network/impl/AuthHttpStackWrapper;->performGET(Ljava/lang/String; Ljava/util/Map; Lcom/linkedin/android/liauthlib/network/HttpOperationListener;)V",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/liauthlib/LiAuthImpl;->mHttpStack Lcom/linkedin/android/liauthlib/network/impl/AuthHttpStackWrapper;"
+            },
+            {
+              "expr": "m(parameter:arg0,/mob/sso/you)",
+              "result_of": "Landroidx/fragment/app/Fragment$$ExternalSyntheticOutline1;->m(Ljava/lang/String; Ljava/lang/String;)Ljava/lang/String;"
+            },
+            0,
+            {
+              "new": "Lcom/linkedin/android/mynetwork/heathrow/HeathrowCardToastFactory$$ExternalSyntheticLambda0;",
+              "expr": "new:Lcom/linkedin/android/mynetwork/heathrow/HeathrowCardToastFactory$$ExternalSyntheticLambda0;",
+              "constructor_arguments": [
+                26,
+                {
+                  "expr": "this"
+                },
+                {
+                  "expr": "parameter:arg1",
+                  "type": "android.content.Context"
+                },
+                {
+                  "expr": "parameter:arg3",
+                  "type": "com.linkedin.android.infra.viewpool.ViewPoolHeater$$ExternalSyntheticLambda0"
+                },
+                {
+                  "expr": "parameter:arg2",
+                  "type": "java.lang.String"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "5d2ba391d6c44224",
+      "signature": "Lcom/linkedin/android/liauthlib/LiAuthImpl;->getLoginCookies(Ljava/lang/String;Lcom/linkedin/android/liauthlib/network/HttpOperationListener;)V",
+      "owner": "Lcom/linkedin/android/liauthlib/LiAuthImpl;",
+      "name": "getLoginCookies",
+      "dex": "classes4.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Lcom/linkedin/android/liauthlib/network/HttpOperationListener;",
+          "type": "com.linkedin.android.liauthlib.network.HttpOperationListener"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [
+        "POST"
+      ],
+      "protocol_literals": [
+        "/uas/issueLoginCookie"
+      ],
+      "call_evidence": [
+        {
+          "offset": 126,
+          "target": "Lcom/linkedin/android/liauthlib/network/impl/AuthHttpStackWrapper;->performPOST(Ljava/lang/String; Ljava/util/Map; I [B Lcom/linkedin/android/liauthlib/network/HttpOperationListener;)V",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/liauthlib/LiAuthImpl;->mHttpStack Lcom/linkedin/android/liauthlib/network/impl/AuthHttpStackWrapper;"
+            },
+            {
+              "expr": "m(new:Ljava/lang/StringBuilder;,field:Lcom/linkedin/android/liauthlib/LiAuthImpl;->baseHost Ljava/lang/String;,/uas/issueLoginCookie)",
+              "result_of": "Landroidx/camera/core/impl/CameraConfig$$ExternalSyntheticLambda0;->m(Ljava/lang/StringBuilder; Ljava/lang/String; Ljava/lang/String;)Ljava/lang/String;"
+            },
+            {
+              "new": "Ljava/util/HashMap;",
+              "expr": "new:Ljava/util/HashMap;",
+              "constructor_arguments": []
+            },
+            5000,
+            {
+              "expr": "register:v4"
+            },
+            {
+              "expr": "register:v8"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "02944d35475b6b57",
+      "signature": "Lcom/linkedin/android/liauthlib/LiAuthImpl;->logoutInternal(Landroid/content/Context;Lcom/linkedin/android/liauthlib/common/LiAuthResponse$AuthListener;ZLcom/linkedin/android/liauthlib/LiAuth$LogoutReason;)V",
+      "owner": "Lcom/linkedin/android/liauthlib/LiAuthImpl;",
+      "name": "logoutInternal",
+      "dex": "classes4.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Landroid/content/Context;",
+          "type": "android.content.Context"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Lcom/linkedin/android/liauthlib/common/LiAuthResponse$AuthListener;",
+          "type": "com.linkedin.android.liauthlib.common.LiAuthResponse$AuthListener"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "Z",
+          "type": "boolean"
+        },
+        {
+          "name": "arg3",
+          "jvm_type": "Lcom/linkedin/android/liauthlib/LiAuth$LogoutReason;",
+          "type": "com.linkedin.android.liauthlib.LiAuth$LogoutReason"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [
+        "POST"
+      ],
+      "protocol_literals": [
+        "/uas/directLogout"
+      ],
+      "call_evidence": [
+        {
+          "offset": 246,
+          "target": "Lcom/linkedin/android/liauthlib/network/impl/AuthHttpStackWrapper;->performPOST(Ljava/lang/String; Ljava/util/Map; I [B Lcom/linkedin/android/liauthlib/network/HttpOperationListener;)V",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/liauthlib/LiAuthImpl;->mHttpStack Lcom/linkedin/android/liauthlib/network/impl/AuthHttpStackWrapper;"
+            },
+            {
+              "expr": "m(new:Ljava/lang/StringBuilder;,field:Lcom/linkedin/android/liauthlib/LiAuthImpl;->baseHost Ljava/lang/String;,/uas/directLogout)",
+              "result_of": "Landroidx/camera/core/impl/CameraConfig$$ExternalSyntheticLambda0;->m(Ljava/lang/StringBuilder; Ljava/lang/String; Ljava/lang/String;)Ljava/lang/String;"
+            },
+            {
+              "new": "Ljava/util/HashMap;",
+              "expr": "new:Ljava/util/HashMap;",
+              "constructor_arguments": []
+            },
+            5000,
+            {
+              "expr": "register:v12"
+            },
+            {
+              "new": "Lcom/linkedin/android/infra/viewpool/ViewPoolHeater$$ExternalSyntheticLambda0;",
+              "expr": "new:Lcom/linkedin/android/infra/viewpool/ViewPoolHeater$$ExternalSyntheticLambda0;",
+              "constructor_arguments": [
+                13,
+                {
+                  "expr": "register:v14"
+                },
+                {
+                  "expr": "register:v16"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "652f616897dc5500",
+      "signature": "Lcom/linkedin/android/liauthlib/LiAuthImpl;->setCustomHostname(Landroid/content/Context;Ljava/lang/String;)V",
+      "owner": "Lcom/linkedin/android/liauthlib/LiAuthImpl;",
+      "name": "setCustomHostname",
+      "dex": "classes4.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Landroid/content/Context;",
+          "type": "android.content.Context"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [
+        "https://www.linkedin-ei.com",
+        "https://www.linkedin.com"
+      ],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "990329bb2c982582",
+      "signature": "Lcom/linkedin/android/liauthlib/LiAuthImpl;->setHost(Landroid/content/Context;)V",
+      "owner": "Lcom/linkedin/android/liauthlib/LiAuthImpl;",
+      "name": "setHost",
+      "dex": "classes4.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Landroid/content/Context;",
+          "type": "android.content.Context"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [
+        "https://www.linkedin-ei.com",
+        "https://www.linkedin.com"
+      ],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "0363e46df9a3e47c",
+      "signature": "Lcom/linkedin/android/liauthlib/LiAuthProvider;->getInstance(Landroid/content/Context;Lcom/linkedin/android/infra/network/I18NManager;ZLcom/linkedin/android/growth/login/AuthLibTrackingEventListener;Ljava/util/concurrent/Executor;Lcom/linkedin/android/infra/network/Auth$LiAuthLixCallback;)Lcom/linkedin/android/liauthlib/LiAuthImpl;",
+      "owner": "Lcom/linkedin/android/liauthlib/LiAuthProvider;",
+      "name": "getInstance",
+      "dex": "classes4.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Landroid/content/Context;",
+          "type": "android.content.Context"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Lcom/linkedin/android/infra/network/I18NManager;",
+          "type": "com.linkedin.android.infra.network.I18NManager"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "Z",
+          "type": "boolean"
+        },
+        {
+          "name": "arg3",
+          "jvm_type": "Lcom/linkedin/android/growth/login/AuthLibTrackingEventListener;",
+          "type": "com.linkedin.android.growth.login.AuthLibTrackingEventListener"
+        },
+        {
+          "name": "arg4",
+          "jvm_type": "Ljava/util/concurrent/Executor;",
+          "type": "java.util.concurrent.Executor"
+        },
+        {
+          "name": "arg5",
+          "jvm_type": "Lcom/linkedin/android/infra/network/Auth$LiAuthLixCallback;",
+          "type": "com.linkedin.android.infra.network.Auth$LiAuthLixCallback"
+        }
+      ],
+      "return_type": "com.linkedin.android.liauthlib.LiAuthImpl",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "c827d50c56258e18",
+      "signature": "Lcom/linkedin/android/liauthlib/LiAuthWebActivity$1;->shouldOverrideUrlLoading(Landroid/webkit/WebView;Ljava/lang/String;)Z",
+      "owner": "Lcom/linkedin/android/liauthlib/LiAuthWebActivity$1;",
+      "name": "shouldOverrideUrlLoading",
+      "dex": "classes4.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Landroid/webkit/WebView;",
+          "type": "android.webkit.WebView"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        }
+      ],
+      "return_type": "boolean",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [
+        "/auth/authorize",
+        "/checkpoint/challenge/iframe?vcd=",
+        "/checkpoint/lg/login"
+      ],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "0ab4da852eda4844",
+      "signature": "Lcom/linkedin/android/liauthlib/LiAuthWebActivity$2;->onPermissionRequest(Landroid/webkit/PermissionRequest;)V",
+      "owner": "Lcom/linkedin/android/liauthlib/LiAuthWebActivity$2;",
+      "name": "onPermissionRequest",
+      "dex": "classes4.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Landroid/webkit/PermissionRequest;",
+          "type": "android.webkit.PermissionRequest"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [
+        "https://inquiry.withpersona.com/",
+        "https://withpersona.com/"
+      ],
+      "call_evidence": [
+        {
+          "offset": 34,
+          "target": "Landroid/webkit/WebChromeClient;->onPermissionRequest(Landroid/webkit/PermissionRequest;)V",
+          "arguments": [
+            {
+              "expr": "register:v7"
+            },
+            {
+              "expr": "register:v8"
+            }
+          ]
+        },
+        {
+          "offset": 42,
+          "target": "Landroid/webkit/PermissionRequest;->getResources()[Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "register:v8"
+            }
+          ]
+        },
+        {
+          "offset": 104,
+          "target": "Landroid/webkit/PermissionRequest;->deny()V",
+          "arguments": [
+            {
+              "expr": "register:v8"
+            }
+          ]
+        },
+        {
+          "offset": 112,
+          "target": "Landroid/webkit/PermissionRequest;->getResources()[Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "register:v8"
+            }
+          ]
+        },
+        {
+          "offset": 240,
+          "target": "Landroid/webkit/PermissionRequest;->deny()V",
+          "arguments": [
+            {
+              "expr": "register:v8"
+            }
+          ]
+        },
+        {
+          "offset": 248,
+          "target": "Landroid/webkit/PermissionRequest;->getResources()[Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "register:v8"
+            }
+          ]
+        },
+        {
+          "offset": 304,
+          "target": "Landroid/webkit/PermissionRequest;->deny()V",
+          "arguments": [
+            {
+              "expr": "register:v8"
+            }
+          ]
+        },
+        {
+          "offset": 312,
+          "target": "Landroid/webkit/PermissionRequest;->getResources()[Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "register:v8"
+            }
+          ]
+        },
+        {
+          "offset": 374,
+          "target": "Landroid/webkit/PermissionRequest;->deny()V",
+          "arguments": [
+            {
+              "expr": "register:v8"
+            }
+          ]
+        },
+        {
+          "offset": 390,
+          "target": "Landroid/webkit/PermissionRequest;->getOrigin()Landroid/net/Uri;",
+          "arguments": [
+            {
+              "expr": "register:v8"
+            }
+          ]
+        },
+        {
+          "offset": 422,
+          "target": "Landroid/webkit/PermissionRequest;->getOrigin()Landroid/net/Uri;",
+          "arguments": [
+            {
+              "expr": "register:v8"
+            }
+          ]
+        },
+        {
+          "offset": 456,
+          "target": "Landroid/webkit/PermissionRequest;->deny()V",
+          "arguments": [
+            {
+              "expr": "register:v8"
+            }
+          ]
+        },
+        {
+          "offset": 480,
+          "target": "Landroid/webkit/PermissionRequest;->getResources()[Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "register:v8"
+            }
+          ]
+        },
+        {
+          "offset": 488,
+          "target": "Landroid/webkit/PermissionRequest;->grant([Ljava/lang/String;)V",
+          "arguments": [
+            {
+              "expr": "register:v8"
+            },
+            {
+              "expr": "getResources(register:v8)",
+              "result_of": "Landroid/webkit/PermissionRequest;->getResources()[Ljava/lang/String;"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "94e39d88482b7091",
+      "signature": "Lcom/linkedin/android/liauthlib/LiAuthWebActivity;->access$500(Lcom/linkedin/android/liauthlib/LiAuthWebActivity;Ljava/lang/String;)Z",
+      "owner": "Lcom/linkedin/android/liauthlib/LiAuthWebActivity;",
+      "name": "access$500",
+      "dex": "classes4.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/liauthlib/LiAuthWebActivity;",
+          "type": "com.linkedin.android.liauthlib.LiAuthWebActivity"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        }
+      ],
+      "return_type": "boolean",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 166,
+          "target": "Landroid/net/Uri$Builder;->appendQueryParameter(Ljava/lang/String; Ljava/lang/String;)Landroid/net/Uri$Builder;",
+          "arguments": [
+            {
+              "new": "Landroid/net/Uri$Builder;",
+              "expr": "new:Landroid/net/Uri$Builder;.scheme(https).authority(play.google.com).path(store/apps/details)",
+              "constructor_arguments": []
+            },
+            "id",
+            {
+              "expr": "register:v6"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "344aeb0d177343c9",
+      "signature": "Lcom/linkedin/android/liauthlib/network/NetworkUtils;->performRequestWithCSRFToken(Lcom/linkedin/android/liauthlib/network/HttpStack;Ljava/lang/String;Ljava/lang/Runnable;Lcom/linkedin/android/liauthlib/common/LiCSRFResponse$CSRFListener;)V",
+      "owner": "Lcom/linkedin/android/liauthlib/network/NetworkUtils;",
+      "name": "performRequestWithCSRFToken",
+      "dex": "classes4.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/liauthlib/network/HttpStack;",
+          "type": "com.linkedin.android.liauthlib.network.HttpStack"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "Ljava/lang/Runnable;",
+          "type": "java.lang.Runnable"
+        },
+        {
+          "name": "arg3",
+          "jvm_type": "Lcom/linkedin/android/liauthlib/common/LiCSRFResponse$CSRFListener;",
+          "type": "com.linkedin.android.liauthlib.common.LiCSRFResponse$CSRFListener"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [
+        "GET"
+      ],
+      "protocol_literals": [
+        "/uas/authenticate"
+      ],
+      "call_evidence": [
+        {
+          "offset": 80,
+          "target": "Lcom/linkedin/android/liauthlib/network/HttpStack;->performGET(Ljava/lang/String; Ljava/util/Map; Lcom/linkedin/android/liauthlib/network/HttpOperationListener;)V",
+          "arguments": [
+            {
+              "expr": "register:v2"
+            },
+            {
+              "expr": "m(register:v3,/uas/authenticate)",
+              "result_of": "Landroidx/fragment/app/Fragment$$ExternalSyntheticOutline1;->m(Ljava/lang/String; Ljava/lang/String;)Ljava/lang/String;"
+            },
+            0,
+            {
+              "new": "Lcom/linkedin/android/infra/app/BaseActivity$2;",
+              "expr": "new:Lcom/linkedin/android/infra/app/BaseActivity$2;",
+              "constructor_arguments": [
+                25,
+                {
+                  "expr": "register:v4"
+                },
+                {
+                  "expr": "register:v5"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "8f0df1080895a995",
+      "signature": "Lcom/linkedin/android/liauthlib/network/impl/AuthHttpStackWrapper;->addDefaultHeaders(Ljava/util/Map;)Ljava/util/Map;",
+      "owner": "Lcom/linkedin/android/liauthlib/network/impl/AuthHttpStackWrapper;",
+      "name": "addDefaultHeaders",
+      "dex": "classes4.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Ljava/util/Map;",
+          "type": "java.util.Map"
+        }
+      ],
+      "return_type": "java.util.Map",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "f22abe0e0e9b88e8",
+      "signature": "Lcom/linkedin/android/liauthlib/network/impl/AuthHttpStackWrapper;->performGET(Ljava/lang/String;Ljava/util/Map;Lcom/linkedin/android/liauthlib/network/HttpOperationListener;)V",
+      "owner": "Lcom/linkedin/android/liauthlib/network/impl/AuthHttpStackWrapper;",
+      "name": "performGET",
+      "dex": "classes4.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Ljava/util/Map;",
+          "type": "java.util.Map"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "Lcom/linkedin/android/liauthlib/network/HttpOperationListener;",
+          "type": "com.linkedin.android.liauthlib.network.HttpOperationListener"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [
+        "GET"
+      ],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 12,
+          "target": "Lcom/linkedin/android/liauthlib/network/HttpStack;->performGET(Ljava/lang/String; Ljava/util/Map; Lcom/linkedin/android/liauthlib/network/HttpOperationListener;)V",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/liauthlib/network/impl/AuthHttpStackWrapper;->mWrappedStack Lcom/linkedin/android/liauthlib/network/HttpStack;"
+            },
+            {
+              "expr": "parameter:arg0",
+              "type": "java.lang.String"
+            },
+            {
+              "expr": "addDefaultHeaders(this,parameter:arg1)",
+              "result_of": "Lcom/linkedin/android/liauthlib/network/impl/AuthHttpStackWrapper;->addDefaultHeaders(Ljava/util/Map;)Ljava/util/Map;"
+            },
+            {
+              "expr": "parameter:arg2",
+              "type": "com.linkedin.android.liauthlib.network.HttpOperationListener"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "35fe543efeebaa1b",
+      "signature": "Lcom/linkedin/android/liauthlib/network/impl/AuthHttpStackWrapper;->performGET(Ljava/lang/String;Ljava/util/Map;Lcom/linkedin/android/liauthlib/network/HttpOperationListener;Lcom/linkedin/android/liauthlib/network/PemRawResponseListener;)V",
+      "owner": "Lcom/linkedin/android/liauthlib/network/impl/AuthHttpStackWrapper;",
+      "name": "performGET",
+      "dex": "classes4.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Ljava/util/Map;",
+          "type": "java.util.Map"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "Lcom/linkedin/android/liauthlib/network/HttpOperationListener;",
+          "type": "com.linkedin.android.liauthlib.network.HttpOperationListener"
+        },
+        {
+          "name": "arg3",
+          "jvm_type": "Lcom/linkedin/android/liauthlib/network/PemRawResponseListener;",
+          "type": "com.linkedin.android.liauthlib.network.PemRawResponseListener"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [
+        "GET"
+      ],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 12,
+          "target": "Lcom/linkedin/android/liauthlib/network/HttpStack;->performGET(Ljava/lang/String; Ljava/util/Map; Lcom/linkedin/android/liauthlib/network/HttpOperationListener; Lcom/linkedin/android/liauthlib/network/PemRawResponseListener;)V",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/liauthlib/network/impl/AuthHttpStackWrapper;->mWrappedStack Lcom/linkedin/android/liauthlib/network/HttpStack;"
+            },
+            {
+              "expr": "parameter:arg0",
+              "type": "java.lang.String"
+            },
+            {
+              "expr": "addDefaultHeaders(this,parameter:arg1)",
+              "result_of": "Lcom/linkedin/android/liauthlib/network/impl/AuthHttpStackWrapper;->addDefaultHeaders(Ljava/util/Map;)Ljava/util/Map;"
+            },
+            {
+              "expr": "parameter:arg2",
+              "type": "com.linkedin.android.liauthlib.network.HttpOperationListener"
+            },
+            {
+              "expr": "parameter:arg3",
+              "type": "com.linkedin.android.liauthlib.network.PemRawResponseListener"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "93df5cfd081ae368",
+      "signature": "Lcom/linkedin/android/liauthlib/network/impl/AuthHttpStackWrapper;->performPOST(Ljava/lang/String;Ljava/util/Map;I[BLcom/linkedin/android/liauthlib/network/HttpOperationListener;)V",
+      "owner": "Lcom/linkedin/android/liauthlib/network/impl/AuthHttpStackWrapper;",
+      "name": "performPOST",
+      "dex": "classes4.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Ljava/util/Map;",
+          "type": "java.util.Map"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "I",
+          "type": "int"
+        },
+        {
+          "name": "arg3",
+          "jvm_type": "[B",
+          "type": "byte[]"
+        },
+        {
+          "name": "arg4",
+          "jvm_type": "Lcom/linkedin/android/liauthlib/network/HttpOperationListener;",
+          "type": "com.linkedin.android.liauthlib.network.HttpOperationListener"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [
+        "POST"
+      ],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 14,
+          "target": "Lcom/linkedin/android/liauthlib/network/HttpStack;->performPOST(Ljava/lang/String; Ljava/util/Map; I [B Lcom/linkedin/android/liauthlib/network/HttpOperationListener;)V",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/liauthlib/network/impl/AuthHttpStackWrapper;->mWrappedStack Lcom/linkedin/android/liauthlib/network/HttpStack;"
+            },
+            {
+              "expr": "parameter:arg0",
+              "type": "java.lang.String"
+            },
+            {
+              "expr": "addDefaultHeaders(this,parameter:arg1)",
+              "result_of": "Lcom/linkedin/android/liauthlib/network/impl/AuthHttpStackWrapper;->addDefaultHeaders(Ljava/util/Map;)Ljava/util/Map;"
+            },
+            {
+              "expr": "parameter:arg2",
+              "type": "int"
+            },
+            {
+              "expr": "parameter:arg3",
+              "type": "byte[]"
+            },
+            {
+              "expr": "parameter:arg4",
+              "type": "com.linkedin.android.liauthlib.network.HttpOperationListener"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "131214275bf0eb36",
+      "signature": "Lcom/linkedin/android/liauthlib/network/impl/AuthHttpStackWrapper;->performPOST(Ljava/lang/String;Ljava/util/Map;I[BLcom/linkedin/android/liauthlib/network/HttpOperationListener;Lcom/linkedin/android/liauthlib/network/PemRawResponseListener;)V",
+      "owner": "Lcom/linkedin/android/liauthlib/network/impl/AuthHttpStackWrapper;",
+      "name": "performPOST",
+      "dex": "classes4.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Ljava/util/Map;",
+          "type": "java.util.Map"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "I",
+          "type": "int"
+        },
+        {
+          "name": "arg3",
+          "jvm_type": "[B",
+          "type": "byte[]"
+        },
+        {
+          "name": "arg4",
+          "jvm_type": "Lcom/linkedin/android/liauthlib/network/HttpOperationListener;",
+          "type": "com.linkedin.android.liauthlib.network.HttpOperationListener"
+        },
+        {
+          "name": "arg5",
+          "jvm_type": "Lcom/linkedin/android/liauthlib/network/PemRawResponseListener;",
+          "type": "com.linkedin.android.liauthlib.network.PemRawResponseListener"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [
+        "POST"
+      ],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 18,
+          "target": "Lcom/linkedin/android/liauthlib/network/HttpStack;->performPOST(Ljava/lang/String; Ljava/util/Map; I [B Lcom/linkedin/android/liauthlib/network/HttpOperationListener; Lcom/linkedin/android/liauthlib/network/PemRawResponseListener;)V",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/liauthlib/network/impl/AuthHttpStackWrapper;->mWrappedStack Lcom/linkedin/android/liauthlib/network/HttpStack;"
+            },
+            {
+              "expr": "parameter:arg0",
+              "type": "java.lang.String"
+            },
+            {
+              "expr": "addDefaultHeaders(this,parameter:arg1)",
+              "result_of": "Lcom/linkedin/android/liauthlib/network/impl/AuthHttpStackWrapper;->addDefaultHeaders(Ljava/util/Map;)Ljava/util/Map;"
+            },
+            5000,
+            {
+              "expr": "parameter:arg3",
+              "type": "byte[]"
+            },
+            {
+              "expr": "parameter:arg4",
+              "type": "com.linkedin.android.liauthlib.network.HttpOperationListener"
+            },
+            {
+              "expr": "parameter:arg5",
+              "type": "com.linkedin.android.liauthlib.network.PemRawResponseListener"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "fb85eb666624b36a",
+      "signature": "Lcom/linkedin/android/liauthlib/postlogin/PostLoginChallengeHeaderListener;->onPostLoginChallengeHeaderReceived(Ljava/lang/String;)V",
+      "owner": "Lcom/linkedin/android/liauthlib/postlogin/PostLoginChallengeHeaderListener;",
+      "name": "onPostLoginChallengeHeaderReceived",
+      "dex": "classes4.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "4031f3d91fbabab9",
+      "signature": "Lcom/linkedin/android/liauthlib/postlogin/PostLoginChallengeWebViewActivity;->access$dismiss(Lcom/linkedin/android/liauthlib/postlogin/PostLoginChallengeWebViewActivity;)V",
+      "owner": "Lcom/linkedin/android/liauthlib/postlogin/PostLoginChallengeWebViewActivity;",
+      "name": "access$dismiss",
+      "dex": "classes4.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/liauthlib/postlogin/PostLoginChallengeWebViewActivity;",
+          "type": "com.linkedin.android.liauthlib.postlogin.PostLoginChallengeWebViewActivity"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "2559cd8c6d8bfcf5",
+      "signature": "Lcom/linkedin/android/liauthlib/postlogin/PostLoginChallengeWebViewActivity;->onCreate(Landroid/os/Bundle;)V",
+      "owner": "Lcom/linkedin/android/liauthlib/postlogin/PostLoginChallengeWebViewActivity;",
+      "name": "onCreate",
+      "dex": "classes4.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Landroid/os/Bundle;",
+          "type": "android.os.Bundle"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "8391d624c922ba37",
+      "signature": "Lcom/linkedin/android/liauthlib/postlogin/PostLoginChallengeWebViewActivity;->onPause()V",
+      "owner": "Lcom/linkedin/android/liauthlib/postlogin/PostLoginChallengeWebViewActivity;",
+      "name": "onPause",
+      "dex": "classes4.dex",
+      "parameters": [],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "8d94fce5e914389b",
+      "signature": "Lcom/linkedin/android/liauthlib/registration/RegistrationHelper;->addRequestHeaders(Landroid/content/Context;Lcom/linkedin/android/liauthlib/network/HttpStack;Ljava/lang/String;Ljava/util/HashMap;)V",
+      "owner": "Lcom/linkedin/android/liauthlib/registration/RegistrationHelper;",
+      "name": "addRequestHeaders",
+      "dex": "classes4.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Landroid/content/Context;",
+          "type": "android.content.Context"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Lcom/linkedin/android/liauthlib/network/HttpStack;",
+          "type": "com.linkedin.android.liauthlib.network.HttpStack"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        },
+        {
+          "name": "arg3",
+          "jvm_type": "Ljava/util/HashMap;",
+          "type": "java.util.HashMap"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "373f1b330bc3f2b4",
+      "signature": "Lcom/linkedin/android/liauthlib/registration/RegistrationHelper;->createAccount(Landroid/content/Context;Lcom/linkedin/android/liauthlib/network/HttpStack;Lcom/linkedin/android/liauthlib/registration/RegistrationInfo;ZLcom/linkedin/android/growth/registration/RegistrationLiveData;Lcom/linkedin/android/liauthlib/LiAuthImpl$$ExternalSyntheticLambda22;)V",
+      "owner": "Lcom/linkedin/android/liauthlib/registration/RegistrationHelper;",
+      "name": "createAccount",
+      "dex": "classes4.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Landroid/content/Context;",
+          "type": "android.content.Context"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Lcom/linkedin/android/liauthlib/network/HttpStack;",
+          "type": "com.linkedin.android.liauthlib.network.HttpStack"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "Lcom/linkedin/android/liauthlib/registration/RegistrationInfo;",
+          "type": "com.linkedin.android.liauthlib.registration.RegistrationInfo"
+        },
+        {
+          "name": "arg3",
+          "jvm_type": "Z",
+          "type": "boolean"
+        },
+        {
+          "name": "arg4",
+          "jvm_type": "Lcom/linkedin/android/growth/registration/RegistrationLiveData;",
+          "type": "com.linkedin.android.growth.registration.RegistrationLiveData"
+        },
+        {
+          "name": "arg5",
+          "jvm_type": "Lcom/linkedin/android/liauthlib/LiAuthImpl$$ExternalSyntheticLambda22;",
+          "type": "com.linkedin.android.liauthlib.LiAuthImpl$$ExternalSyntheticLambda22"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [
+        "POST"
+      ],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 518,
+          "target": "Lcom/linkedin/android/liauthlib/registration/RegistrationHelper;->addRequestHeaders(Landroid/content/Context; Lcom/linkedin/android/liauthlib/network/HttpStack; Ljava/lang/String; Ljava/util/HashMap;)V",
+          "arguments": [
+            {
+              "expr": "register:v13"
+            },
+            {
+              "expr": "register:v14"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/liauthlib/registration/RegistrationInfo;->mCreateAccountUrl Ljava/lang/String;"
+            },
+            {
+              "new": "Ljava/util/HashMap;",
+              "expr": "new:Ljava/util/HashMap;",
+              "constructor_arguments": []
+            }
+          ]
+        },
+        {
+          "offset": 572,
+          "target": "Lcom/linkedin/android/liauthlib/network/HttpStack;->performPOST(Ljava/lang/String; Ljava/util/Map; I [B Lcom/linkedin/android/liauthlib/network/HttpOperationListener; Lcom/linkedin/android/liauthlib/network/PemRawResponseListener;)V",
+          "arguments": [
+            {
+              "expr": "register:v14"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/liauthlib/registration/RegistrationInfo;->mCreateAccountUrl Ljava/lang/String;"
+            },
+            {
+              "new": "Ljava/util/HashMap;",
+              "expr": "new:Ljava/util/HashMap;",
+              "constructor_arguments": []
+            },
+            5000,
+            {
+              "expr": "getBytes(toString(register:v0),UTF-8)",
+              "result_of": "Ljava/lang/String;->getBytes(Ljava/lang/String;)[B"
+            },
+            {
+              "new": "Lokhttp3/internal/connection/Exchange;",
+              "expr": "new:Lokhttp3/internal/connection/Exchange;",
+              "constructor_arguments": [
+                {
+                  "expr": "register:v13"
+                },
+                {
+                  "expr": "register:v14"
+                },
+                {
+                  "expr": "register:v15"
+                },
+                {
+                  "expr": "register:v16"
+                },
+                {
+                  "expr": "register:v17"
+                },
+                {
+                  "expr": "register:v18"
+                }
+              ]
+            },
+            {
+              "expr": "register:v18"
+            }
+          ]
+        },
+        {
+          "offset": 584,
+          "target": "Lcom/linkedin/android/liauthlib/registration/RegistrationHelper;->badRegistrationRequestException(Lcom/linkedin/android/liauthlib/common/LiError$LiAuthErrorCode;)Lcom/linkedin/android/liauthlib/common/LiRegistrationException;",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/liauthlib/common/LiError$LiAuthErrorCode;->UNKNOWN_ERROR Lcom/linkedin/android/liauthlib/common/LiError$LiAuthErrorCode;"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "8e9750ea3ccd5d9d",
+      "signature": "Lcom/linkedin/android/liauthlib/sso/LiSSOHelper$1;->access$000(Lcom/linkedin/android/networking/interfaces/RawResponse;)Ljava/lang/String;",
+      "owner": "Lcom/linkedin/android/liauthlib/sso/LiSSOHelper$1;",
+      "name": "access$000",
+      "dex": "classes4.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/networking/interfaces/RawResponse;",
+          "type": "com.linkedin.android.networking.interfaces.RawResponse"
+        }
+      ],
+      "return_type": "java.lang.String",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "e66540ada115d997",
+      "signature": "Lcom/linkedin/android/liauthlib/sso/LiSSOHelper$1;->buildUrl(Ljava/lang/String;)Ljava/lang/String;",
+      "owner": "Lcom/linkedin/android/liauthlib/sso/LiSSOHelper$1;",
+      "name": "buildUrl",
+      "dex": "classes4.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        }
+      ],
+      "return_type": "java.lang.String",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [
+        "https://lix.corp.linkedin.com/api/external/tests?q=list&fields=testkey,fabric,variants&testkeyLike="
+      ],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "d1a15d7248257570",
+      "signature": "Lcom/linkedin/android/liauthlib/thirdparty/LiThirdPartyAuthorizeActivity$1;->onClick(Landroid/view/View;)V",
+      "owner": "Lcom/linkedin/android/liauthlib/thirdparty/LiThirdPartyAuthorizeActivity$1;",
+      "name": "onClick",
+      "dex": "classes4.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Landroid/view/View;",
+          "type": "android.view.View"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [
+        "https://www.linkedin.com/legal/mobile/sony",
+        "https://www.linkedin.com/legal/pop/pop-privacy-policy"
+      ],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "62e12ab0466fef6e",
+      "signature": "Lcom/linkedin/android/liauthlib/thirdparty/LiThirdPartyAuthorizer$1;->run()V",
+      "owner": "Lcom/linkedin/android/liauthlib/thirdparty/LiThirdPartyAuthorizer$1;",
+      "name": "run",
+      "dex": "classes4.dex",
+      "parameters": [],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [
+        "POST"
+      ],
+      "protocol_literals": [
+        "/uas/mobilesdk/authorize"
+      ],
+      "call_evidence": [
+        {
+          "offset": 812,
+          "target": "Lcom/linkedin/android/liauthlib/network/impl/AuthHttpStackWrapper;->performPOST(Ljava/lang/String; Ljava/util/Map; I [B Lcom/linkedin/android/liauthlib/network/HttpOperationListener;)V",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/liauthlib/LiAuthImpl;->mHttpStack Lcom/linkedin/android/liauthlib/network/impl/AuthHttpStackWrapper;"
+            },
+            {
+              "expr": "m(new:Ljava/lang/StringBuilder;,field:Lcom/linkedin/android/liauthlib/LiAuthImpl;->baseHost Ljava/lang/String;,/uas/mobilesdk/authorize)",
+              "result_of": "Landroidx/camera/core/impl/CameraConfig$$ExternalSyntheticLambda0;->m(Ljava/lang/StringBuilder; Ljava/lang/String; Ljava/lang/String;)Ljava/lang/String;"
+            },
+            {
+              "new": "Ljava/util/HashMap;",
+              "expr": "new:Ljava/util/HashMap;",
+              "constructor_arguments": []
+            },
+            5000,
+            {
+              "expr": "getBytes(register:v8)",
+              "result_of": "Ljava/lang/String;->getBytes()[B"
+            },
+            {
+              "new": "Lcom/google/mlkit/vision/text/internal/zzr;",
+              "expr": "new:Lcom/google/mlkit/vision/text/internal/zzr;",
+              "constructor_arguments": [
+                {
+                  "expr": "register:v16"
+                },
+                28
+              ]
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "de9b0a5d27d903a6",
+      "signature": "Lcom/linkedin/android/liauthlib/thirdparty/LiThirdPartyWebViewAuthorizeActivity;->onCreate(Landroid/os/Bundle;)V",
+      "owner": "Lcom/linkedin/android/liauthlib/thirdparty/LiThirdPartyWebViewAuthorizeActivity;",
+      "name": "onCreate",
+      "dex": "classes4.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Landroid/os/Bundle;",
+          "type": "android.os.Bundle"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [
+        "/oauth/mobilesdk/authorization",
+        "https://www.linkedin.com"
+      ],
+      "call_evidence": [
+        {
+          "offset": 576,
+          "target": "Landroid/net/Uri$Builder;->appendQueryParameter(Ljava/lang/String; Ljava/lang/String;)Landroid/net/Uri$Builder;",
+          "arguments": [
+            {
+              "expr": "buildUpon(parse(toString(new:Ljava/lang/StringBuilder; + getString(getApplicationContext(register:v5),auth_selected_host,https://www.linkedin.com) + /oauth/mobilesdk/authorization)))",
+              "result_of": "Landroid/net/Uri;->buildUpon()Landroid/net/Uri$Builder;"
+            },
+            "response_type",
+            "code"
+          ]
+        },
+        {
+          "offset": 594,
+          "target": "Landroid/net/Uri$Builder;->appendQueryParameter(Ljava/lang/String; Ljava/lang/String;)Landroid/net/Uri$Builder;",
+          "arguments": [
+            {
+              "expr": "buildUpon(parse(toString(new:Ljava/lang/StringBuilder; + getString(getApplicationContext(register:v5),auth_selected_host,https://www.linkedin.com) + /oauth/mobilesdk/authorization))).appendQueryParameter(response_type,code)",
+              "result_of": "Landroid/net/Uri;->buildUpon()Landroid/net/Uri$Builder;"
+            },
+            "packageName",
+            {
+              "expr": "field:Lcom/linkedin/android/liauthlib/thirdparty/LiThirdPartyWebViewAuthorizeActivity;->mPackageName Ljava/lang/String;"
+            }
+          ]
+        },
+        {
+          "offset": 612,
+          "target": "Landroid/net/Uri$Builder;->appendQueryParameter(Ljava/lang/String; Ljava/lang/String;)Landroid/net/Uri$Builder;",
+          "arguments": [
+            {
+              "expr": "buildUpon(parse(toString(new:Ljava/lang/StringBuilder; + getString(getApplicationContext(register:v5),auth_selected_host,https://www.linkedin.com) + /oauth/mobilesdk/authorization))).appendQueryParameter(response_type,code).appendQueryParameter(packageName,field:Lcom/linkedin/android/liauthlib/thirdparty/LiThirdPartyWebViewAuthorizeActivity;->mPackageName Ljava/lang/String;)",
+              "result_of": "Landroid/net/Uri;->buildUpon()Landroid/net/Uri$Builder;"
+            },
+            "packageHash",
+            {
+              "expr": "field:Lcom/linkedin/android/liauthlib/thirdparty/LiThirdPartyWebViewAuthorizeActivity;->mPackageHash Ljava/lang/String;"
+            }
+          ]
+        },
+        {
+          "offset": 630,
+          "target": "Landroid/net/Uri$Builder;->appendQueryParameter(Ljava/lang/String; Ljava/lang/String;)Landroid/net/Uri$Builder;",
+          "arguments": [
+            {
+              "expr": "buildUpon(parse(toString(new:Ljava/lang/StringBuilder; + getString(getApplicationContext(register:v5),auth_selected_host,https://www.linkedin.com) + /oauth/mobilesdk/authorization))).appendQueryParameter(response_type,code).appendQueryParameter(packageName,field:Lcom/linkedin/android/liauthlib/third.appendQueryParameter(packageHash,field:Lcom/linkedin/android/liauthlib/thirdparty/LiThirdPartyWebVi",
+              "result_of": "Landroid/net/Uri;->buildUpon()Landroid/net/Uri$Builder;"
+            },
+            "scope",
+            {
+              "expr": "field:Lcom/linkedin/android/liauthlib/thirdparty/LiThirdPartyWebViewAuthorizeActivity;->mScope Ljava/lang/String;"
+            }
+          ]
+        },
+        {
+          "offset": 648,
+          "target": "Landroid/net/Uri$Builder;->appendQueryParameter(Ljava/lang/String; Ljava/lang/String;)Landroid/net/Uri$Builder;",
+          "arguments": [
+            {
+              "expr": "buildUpon(parse(toString(new:Ljava/lang/StringBuilder; + getString(getApplicationContext(register:v5),auth_selected_host,https://www.linkedin.com) + /oauth/mobilesdk/authorization))).appendQueryParameter(response_type,code).appendQueryParameter(packageName,field:Lcom/linkedin/android/liauthlib/third.appendQueryParameter(scope,field:Lcom/linkedin/android/liauthlib/thirdparty/LiThirdPartyWebViewAuth",
+              "result_of": "Landroid/net/Uri;->buildUpon()Landroid/net/Uri$Builder;"
+            },
+            "redirect_uri",
+            {
+              "expr": "field:Lcom/linkedin/android/liauthlib/thirdparty/LiThirdPartyWebViewAuthorizeActivity;->mRedirectUri Ljava/lang/String;"
+            }
+          ]
+        },
+        {
+          "offset": 664,
+          "target": "Landroid/net/Uri$Builder;->appendQueryParameter(Ljava/lang/String; Ljava/lang/String;)Landroid/net/Uri$Builder;",
+          "arguments": [
+            {
+              "expr": "buildUpon(parse(toString(new:Ljava/lang/StringBuilder; + getString(getApplicationContext(register:v5),auth_selected_host,https://www.linkedin.com) + /oauth/mobilesdk/authorization))).appendQueryParameter(response_type,code).appendQueryParameter(packageName,field:Lcom/linkedin/android/liauthlib/third.appendQueryParameter(redirect_uri,field:Lcom/linkedin/android/liauthlib/thirdparty/LiThirdPartyWebV",
+              "result_of": "Landroid/net/Uri;->buildUpon()Landroid/net/Uri$Builder;"
+            },
+            "code_challenge",
+            {
+              "expr": "field:Lcom/linkedin/android/liauthlib/thirdparty/LiThirdPartyWebViewAuthorizeActivity;->mCodeChallenge Ljava/lang/String;"
+            }
+          ]
+        },
+        {
+          "offset": 680,
+          "target": "Landroid/net/Uri$Builder;->appendQueryParameter(Ljava/lang/String; Ljava/lang/String;)Landroid/net/Uri$Builder;",
+          "arguments": [
+            {
+              "expr": "buildUpon(parse(toString(new:Ljava/lang/StringBuilder; + getString(getApplicationContext(register:v5),auth_selected_host,https://www.linkedin.com) + /oauth/mobilesdk/authorization))).appendQueryParameter(response_type,code).appendQueryParameter(packageName,field:Lcom/linkedin/android/liauthlib/third.appendQueryParameter(code_challenge,field:Lcom/linkedin/android/liauthlib/thirdparty/LiThirdPartyWe",
+              "result_of": "Landroid/net/Uri;->buildUpon()Landroid/net/Uri$Builder;"
+            },
+            "code_challenge_method",
+            {
+              "expr": "field:Lcom/linkedin/android/liauthlib/thirdparty/LiThirdPartyWebViewAuthorizeActivity;->mCodeChallengeMethod Ljava/lang/String;"
+            }
+          ]
+        },
+        {
+          "offset": 698,
+          "target": "Landroid/net/Uri$Builder;->appendQueryParameter(Ljava/lang/String; Ljava/lang/String;)Landroid/net/Uri$Builder;",
+          "arguments": [
+            {
+              "expr": "buildUpon(parse(toString(new:Ljava/lang/StringBuilder; + getString(getApplicationContext(register:v5),auth_selected_host,https://www.linkedin.com) + /oauth/mobilesdk/authorization))).appendQueryParameter(response_type,code).appendQueryParameter(packageName,field:Lcom/linkedin/android/liauthlib/third.appendQueryParameter(code_challenge_method,field:Lcom/linkedin/android/liauthlib/thirdparty/LiThird",
+              "result_of": "Landroid/net/Uri;->buildUpon()Landroid/net/Uri$Builder;"
+            },
+            "state",
+            {
+              "expr": "field:Lcom/linkedin/android/liauthlib/thirdparty/LiThirdPartyWebViewAuthorizeActivity;->mState Ljava/lang/String;"
+            }
+          ]
+        },
+        {
+          "offset": 718,
+          "target": "Landroid/net/Uri$Builder;->appendQueryParameter(Ljava/lang/String; Ljava/lang/String;)Landroid/net/Uri$Builder;",
+          "arguments": [
+            {
+              "expr": "buildUpon(parse(toString(new:Ljava/lang/StringBuilder; + getString(getApplicationContext(register:v5),auth_selected_host,https://www.linkedin.com) + /oauth/mobilesdk/authorization))).appendQueryParameter(response_type,code).appendQueryParameter(packageName,field:Lcom/linkedin/android/liauthlib/third.appendQueryParameter(state,field:Lcom/linkedin/android/liauthlib/thirdparty/LiThirdPartyWebViewAuth",
+              "result_of": "Landroid/net/Uri;->buildUpon()Landroid/net/Uri$Builder;"
+            },
+            "_l",
+            {
+              "expr": "getCurrentLocale(register:v5)",
+              "result_of": "Lcom/linkedin/android/liauthlib/thirdparty/LiThirdPartyWebViewAuthorizeActivity;->getCurrentLocale()Ljava/lang/String;"
+            }
+          ]
+        },
+        {
+          "offset": 810,
+          "target": "Landroid/net/Uri$Builder;->appendQueryParameter(Ljava/lang/String; Ljava/lang/String;)Landroid/net/Uri$Builder;",
+          "arguments": [
+            {
+              "expr": "register:v0"
+            },
+            {
+              "expr": "register:v2"
+            },
+            {
+              "expr": "register:v3"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "2fe9f3b38af8d0c5",
+      "signature": "Lcom/linkedin/android/liauthlib/utils/LoginHelperUtil;->getRequestHeaders(Landroid/content/Context;Lcom/linkedin/android/liauthlib/network/HttpStack;Ljava/lang/String;)Ljava/util/HashMap;",
+      "owner": "Lcom/linkedin/android/liauthlib/utils/LoginHelperUtil;",
+      "name": "getRequestHeaders",
+      "dex": "classes4.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Landroid/content/Context;",
+          "type": "android.content.Context"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Lcom/linkedin/android/liauthlib/network/HttpStack;",
+          "type": "com.linkedin.android.liauthlib.network.HttpStack"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        }
+      ],
+      "return_type": "java.util.HashMap",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    }
+  ]
+}

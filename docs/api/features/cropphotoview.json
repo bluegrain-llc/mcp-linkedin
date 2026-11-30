@@ -1,0 +1,29 @@
+{
+  "feature": "cropphotoview",
+  "methods": [
+    {
+      "id": "365a3908b4232961",
+      "signature": "Lcom/linkedin/android/cropphotoview/LiPhotoView;->setScaleType(Landroid/widget/ImageView$ScaleType;)V",
+      "owner": "Lcom/linkedin/android/cropphotoview/LiPhotoView;",
+      "name": "setScaleType",
+      "dex": "classes3.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Landroid/widget/ImageView$ScaleType;",
+          "type": "android.widget.ImageView$ScaleType"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    }
+  ]
+}

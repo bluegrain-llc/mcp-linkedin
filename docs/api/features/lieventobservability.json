@@ -1,0 +1,301 @@
+{
+  "feature": "lieventobservability",
+  "methods": [
+    {
+      "id": "efc64b687e4b3819",
+      "signature": "Lcom/linkedin/lieventobservability/EventTelemetry$$ExternalSyntheticLambda0;->invoke()Ljava/lang/Object;",
+      "owner": "Lcom/linkedin/lieventobservability/EventTelemetry$$ExternalSyntheticLambda0;",
+      "name": "invoke",
+      "dex": "classes7.dex",
+      "parameters": [],
+      "return_type": "java.lang.Object",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 202,
+          "target": "Landroidx/work/PeriodicWorkRequest$Builder;-><init>(Ljava/lang/Class; J J Ljava/util/concurrent/TimeUnit;)V",
+          "arguments": [
+            {
+              "new": "Landroidx/work/PeriodicWorkRequest$Builder;",
+              "expr": "new:Landroidx/work/PeriodicWorkRequest$Builder;"
+            },
+            {
+              "expr": "class:Lcom/linkedin/lieventobservability/sync/TelemetryFlushTickerWorker;"
+            },
+            15,
+            {
+              "expr": "register:v4"
+            },
+            1,
+            {
+              "expr": "register:v6"
+            },
+            {
+              "expr": "field:Ljava/util/concurrent/TimeUnit;->MINUTES Ljava/util/concurrent/TimeUnit;"
+            }
+          ]
+        },
+        {
+          "offset": 212,
+          "target": "Landroidx/work/WorkRequest$Builder;->addTag(Ljava/lang/String;)Landroidx/work/WorkRequest$Builder;",
+          "arguments": [
+            {
+              "new": "Landroidx/work/PeriodicWorkRequest$Builder;",
+              "expr": "new:Landroidx/work/PeriodicWorkRequest$Builder;",
+              "constructor_arguments": [
+                {
+                  "expr": "class:Lcom/linkedin/lieventobservability/sync/TelemetryFlushTickerWorker;"
+                },
+                15,
+                {
+                  "expr": "register:v4"
+                },
+                1,
+                {
+                  "expr": "register:v6"
+                },
+                {
+                  "expr": "field:Ljava/util/concurrent/TimeUnit;->MINUTES Ljava/util/concurrent/TimeUnit;"
+                }
+              ]
+            },
+            "telemetry_observe_periodic_sync"
+          ]
+        },
+        {
+          "offset": 260,
+          "target": "Landroidx/work/WorkRequest$Builder;->setInputData(Landroidx/work/Data;)Landroidx/work/WorkRequest$Builder;",
+          "arguments": [
+            {
+              "expr": "addTag(new:Landroidx/work/PeriodicWorkRequest$Builder;,telemetry_observe_periodic_sync)",
+              "result_of": "Landroidx/work/WorkRequest$Builder;->addTag(Ljava/lang/String;)Landroidx/work/WorkRequest$Builder;"
+            },
+            {
+              "expr": "build(new:Landroidx/work/Data$Builder;)",
+              "result_of": "Landroidx/work/Data$Builder;->build()Landroidx/work/Data;"
+            }
+          ]
+        },
+        {
+          "offset": 272,
+          "target": "Landroidx/work/WorkRequest$Builder;->setConstraints(Landroidx/work/Constraints;)Landroidx/work/WorkRequest$Builder;",
+          "arguments": [
+            {
+              "expr": "setInputData(addTag(new:Landroidx/work/PeriodicWorkRequest$Builder;,telemetry_observe_periodic_sync),build(new:Landroidx/work/Data$Builder;))",
+              "result_of": "Landroidx/work/WorkRequest$Builder;->setInputData(Landroidx/work/Data;)Landroidx/work/WorkRequest$Builder;"
+            },
+            {
+              "expr": "build(new:Landroidx/work/Constraints$Builder;)",
+              "result_of": "Landroidx/work/Constraints$Builder;->build()Landroidx/work/Constraints;"
+            }
+          ]
+        },
+        {
+          "offset": 284,
+          "target": "Landroidx/work/WorkRequest$Builder;->build()Landroidx/work/WorkRequest;",
+          "arguments": [
+            {
+              "expr": "setConstraints(setInputData(addTag(new:Landroidx/work/PeriodicWorkRequest$Builder;,telemetry_observe_periodic_sync),build(new:Landroidx/work/Data$Builder;)),build(new:Landroidx/work/Constraints$Builder;))",
+              "result_of": "Landroidx/work/WorkRequest$Builder;->setConstraints(Landroidx/work/Constraints;)Landroidx/work/WorkRequest$Builder;"
+            }
+          ]
+        },
+        {
+          "offset": 308,
+          "target": "Landroidx/work/impl/WorkManagerImpl;->enqueueUniquePeriodicWork(Ljava/lang/String; Landroidx/work/ExistingPeriodicWorkPolicy; Landroidx/work/PeriodicWorkRequest;)Landroidx/work/Operation;",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/lieventobservability/sync/TelemetryTransportJobsManager;->workManager Landroidx/work/impl/WorkManagerImpl;"
+            },
+            "event_metrics_send_one_batch_events_periodic",
+            {
+              "expr": "field:Landroidx/work/ExistingPeriodicWorkPolicy;->CANCEL_AND_REENQUEUE Landroidx/work/ExistingPeriodicWorkPolicy;"
+            },
+            {
+              "expr": "build(setConstraints(setInputData(addTag(new:Landroidx/work/PeriodicWorkRequest$Builder;,telemetry_observe_periodic_sync),build(new:Landroidx/work/Data$Builder;)),build(new:Landroidx/work/Constraints$Builder;)))",
+              "result_of": "Landroidx/work/WorkRequest$Builder;->build()Landroidx/work/WorkRequest;"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "f379dcdea2a80603",
+      "signature": "Lcom/linkedin/lieventobservability/sync/TelemetryObserveNetworkSender;->executeRequestToTrackObserve(Lcom/linkedin/android/litrackinggrpc/generated/proto/com/linkedin/tracking/TrackObserveRequest;)I",
+      "owner": "Lcom/linkedin/lieventobservability/sync/TelemetryObserveNetworkSender;",
+      "name": "executeRequestToTrackObserve",
+      "dex": "classes7.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/litrackinggrpc/generated/proto/com/linkedin/tracking/TrackObserveRequest;",
+          "type": "com.linkedin.android.litrackinggrpc.generated.proto.com.linkedin.tracking.TrackObserveRequest"
+        }
+      ],
+      "return_type": "int",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 50,
+          "target": "Lcom/linkedin/android/networking/request/LinkedInRequestBodyFactory;->create(Ljava/lang/String; Z [B)Lcom/linkedin/android/networking/request/LinkedInRequestBodyFactory$ByteArrayRequestBody;",
+          "arguments": [
+            "application/x-protobuf",
+            1,
+            {
+              "expr": "toByteArray(parameter:arg0)",
+              "result_of": "Lcom/google/protobuf/AbstractMessageLite;->toByteArray()[B"
+            }
+          ]
+        },
+        {
+          "offset": 102,
+          "target": "Lcom/linkedin/android/networking/request/RequestDelegateBuilder;->create()Lcom/linkedin/android/networking/request/RequestDelegateBuilder;",
+          "arguments": []
+        },
+        {
+          "offset": 130,
+          "target": "Lcom/linkedin/android/networking/request/AbstractRequest;-><init>(I Ljava/lang/String; Lcom/linkedin/android/networking/interfaces/ResponseListener; Lcom/linkedin/android/networking/interfaces/RequestDelegate; Lcom/linkedin/android/networking/interfaces/PerfEventListener; Lcom/linkedin/android/networking/interfaces/RequestBody;)V",
+          "arguments": [
+            {
+              "new": "Lcom/linkedin/android/semaphore/util/NetworkManagerUtil$1;",
+              "expr": "new:Lcom/linkedin/android/semaphore/util/NetworkManagerUtil$1;"
+            },
+            1,
+            {
+              "expr": "field:Lcom/linkedin/lieventobservability/sync/TelemetryObserveNetworkSender;->serverUrl Ljava/lang/String;"
+            },
+            {
+              "new": "Lorg/chromium/net/impl/zzes;",
+              "expr": "new:Lorg/chromium/net/impl/zzes;",
+              "constructor_arguments": [
+                {
+                  "new": "Ljava/util/concurrent/atomic/AtomicInteger;",
+                  "expr": "new:Ljava/util/concurrent/atomic/AtomicInteger;",
+                  "constructor_arguments": [
+                    -1
+                  ]
+                },
+                {
+                  "new": "Ljava/util/concurrent/CountDownLatch;",
+                  "expr": "new:Ljava/util/concurrent/CountDownLatch;",
+                  "constructor_arguments": [
+                    1
+                  ]
+                },
+                0,
+                3
+              ]
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/networking/request/RequestDelegateBuilder;->requestDelegate Lcom/linkedin/android/networking/request/DefaultRequestDelegate;"
+            },
+            0,
+            {
+              "expr": "create(application/x-protobuf,1,toByteArray(parameter:arg0))",
+              "result_of": "Lcom/linkedin/android/networking/request/LinkedInRequestBodyFactory;->create(Ljava/lang/String; Z [B)Lcom/linkedin/android/networking/request/LinkedInRequestBodyFactory$ByteArrayRequestBody;"
+            }
+          ]
+        },
+        {
+          "offset": 160,
+          "target": "Lcom/linkedin/android/networking/LinkedInNetwork;->performRequestAsync(Lcom/linkedin/android/networking/request/AbstractRequest;)V",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/networking/NetworkClient;->network Lcom/linkedin/android/networking/LinkedInNetwork;"
+            },
+            {
+              "new": "Lcom/linkedin/android/semaphore/util/NetworkManagerUtil$1;",
+              "expr": "new:Lcom/linkedin/android/semaphore/util/NetworkManagerUtil$1;",
+              "constructor_arguments": [
+                1,
+                {
+                  "expr": "field:Lcom/linkedin/lieventobservability/sync/TelemetryObserveNetworkSender;->serverUrl Ljava/lang/String;"
+                },
+                {
+                  "new": "Lorg/chromium/net/impl/zzes;",
+                  "expr": "new:Lorg/chromium/net/impl/zzes;",
+                  "constructor_arguments": [
+                    {
+                      "new": "Ljava/util/concurrent/atomic/AtomicInteger;",
+                      "expr": "new:Ljava/util/concurrent/atomic/AtomicInteger;",
+                      "constructor_arguments": [
+                        -1
+                      ]
+                    },
+                    {
+                      "new": "Ljava/util/concurrent/CountDownLatch;",
+                      "expr": "new:Ljava/util/concurrent/CountDownLatch;",
+                      "constructor_arguments": [
+                        1
+                      ]
+                    },
+                    0,
+                    3
+                  ]
+                },
+                {
+                  "expr": "field:Lcom/linkedin/android/networking/request/RequestDelegateBuilder;->requestDelegate Lcom/linkedin/android/networking/request/DefaultRequestDelegate;"
+                },
+                0,
+                {
+                  "expr": "create(application/x-protobuf,1,toByteArray(parameter:arg0))",
+                  "result_of": "Lcom/linkedin/android/networking/request/LinkedInRequestBodyFactory;->create(Ljava/lang/String; Z [B)Lcom/linkedin/android/networking/request/LinkedInRequestBodyFactory$ByteArrayRequestBody;"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "d10a17493b7cced8",
+      "signature": "Lcom/linkedin/lieventobservability/sync/TelemetryObserveRunner;->drainBatches()V",
+      "owner": "Lcom/linkedin/lieventobservability/sync/TelemetryObserveRunner;",
+      "name": "drainBatches",
+      "dex": "classes7.dex",
+      "parameters": [],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "7542035b8250a017",
+      "signature": "Lcom/linkedin/lieventobservability/sync/TelemetryObserveWorker;->drainMetrics()Landroidx/work/ListenableWorker$Result;",
+      "owner": "Lcom/linkedin/lieventobservability/sync/TelemetryObserveWorker;",
+      "name": "drainMetrics",
+      "dex": "classes7.dex",
+      "parameters": [],
+      "return_type": "androidx.work.ListenableWorker$Result",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    }
+  ]
+}

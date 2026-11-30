@@ -1,0 +1,34 @@
+{
+  "feature": "spyglass",
+  "methods": [
+    {
+      "id": "df7e6c65731c80a7",
+      "signature": "Lcom/linkedin/android/spyglass/ui/MentionsEditText;->copy(II)V",
+      "owner": "Lcom/linkedin/android/spyglass/ui/MentionsEditText;",
+      "name": "copy",
+      "dex": "classes6.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "I",
+          "type": "int"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "I",
+          "type": "int"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    }
+  ]
+}

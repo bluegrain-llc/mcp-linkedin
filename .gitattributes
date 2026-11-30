@@ -1,0 +1,8 @@
+*.gz binary
+docs/api/features/** linguist-generated=true
+docs/api/inventory/** linguist-generated=true
+docs/api/operations.json linguist-generated=true
+docs/api/routes.json linguist-generated=true
+docs/api/header-observations.json linguist-generated=true
+docs/api/grpc-routes.json linguist-generated=true
+research/*.json linguist-generated=true

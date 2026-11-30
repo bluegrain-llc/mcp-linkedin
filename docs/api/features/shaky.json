@@ -1,0 +1,44 @@
+{
+  "feature": "shaky",
+  "methods": [
+    {
+      "id": "5383d081a1458af6",
+      "signature": "Lcom/linkedin/android/shaky/EmailShakeDelegate;->createEmailIntent([Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/ArrayList;)Landroid/content/Intent;",
+      "owner": "Lcom/linkedin/android/shaky/EmailShakeDelegate;",
+      "name": "createEmailIntent",
+      "dex": "classes4.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "[Ljava/lang/String;",
+          "type": "java.lang.String[]"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        },
+        {
+          "name": "arg3",
+          "jvm_type": "Ljava/util/ArrayList;",
+          "type": "java.util.ArrayList"
+        }
+      ],
+      "return_type": "android.content.Intent",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    }
+  ]
+}

@@ -1,0 +1,1576 @@
+{
+  "feature": "assessments",
+  "methods": [
+    {
+      "id": "e7703fda7cebd350",
+      "signature": "Lcom/linkedin/android/assessments/AssessmentsDataResourceFactory$$ExternalSyntheticLambda0;->getDataManagerRequest()Lcom/linkedin/android/datamanager/DataRequest$Builder;",
+      "owner": "Lcom/linkedin/android/assessments/AssessmentsDataResourceFactory$$ExternalSyntheticLambda0;",
+      "name": "getDataManagerRequest",
+      "dex": "classes.dex",
+      "parameters": [],
+      "return_type": "com.linkedin.android.datamanager.DataRequest$Builder",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 26,
+          "target": "Lcom/linkedin/android/careers/shared/DataManagerRequestProvider;->getDataManagerRequest()Lcom/linkedin/android/datamanager/DataRequest$Builder;",
+          "arguments": [
+            {
+              "expr": "register:v3"
+            }
+          ]
+        },
+        {
+          "offset": 56,
+          "target": "Lcom/linkedin/android/infra/metrics/PemReporterUtil;->attachToRequestBuilder(Lcom/linkedin/android/datamanager/DataRequest$Builder; Lcom/linkedin/android/pem/PemTracker; Ljava/util/Set; Lcom/linkedin/android/tracking/v2/event/PageInstance; Ljava/util/List;)V",
+          "arguments": [
+            {
+              "expr": "getDataManagerRequest(register:v3)",
+              "result_of": "Lcom/linkedin/android/careers/shared/DataManagerRequestProvider;->getDataManagerRequest()Lcom/linkedin/android/datamanager/DataRequest$Builder;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/forms/FormsPEMConfig;->formLocationComponentCityList Ljava/lang/Object;"
+            },
+            {
+              "expr": "singleton(register:v2)",
+              "result_of": "Ljava/util/Collections;->singleton(Ljava/lang/Object;)Ljava/util/Set;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/careers/shared/requestconfig/AbstractRequestConfig;->pageInstance Lcom/linkedin/android/tracking/v2/event/PageInstance;"
+            },
+            0
+          ]
+        },
+        {
+          "offset": 64,
+          "target": "Lcom/linkedin/android/careers/shared/DataManagerRequestProvider;->getDataManagerRequest()Lcom/linkedin/android/datamanager/DataRequest$Builder;",
+          "arguments": [
+            0
+          ]
+        },
+        {
+          "offset": 92,
+          "target": "Lcom/linkedin/android/infra/metrics/PemReporterUtil;->attachToGraphQLRequestBuilder(Lcom/linkedin/android/datamanager/DataRequest$Builder; Lcom/linkedin/android/pem/PemTracker; Ljava/util/Set; Lcom/linkedin/android/tracking/v2/event/PageInstance;)V",
+          "arguments": [
+            {
+              "expr": "getDataManagerRequest(0)",
+              "result_of": "Lcom/linkedin/android/careers/shared/DataManagerRequestProvider;->getDataManagerRequest()Lcom/linkedin/android/datamanager/DataRequest$Builder;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/forms/FormsPEMConfig;->formLocationComponentCityList Ljava/lang/Object;"
+            },
+            {
+              "expr": "singleton(singleton(register:v2))",
+              "result_of": "Ljava/util/Collections;->singleton(Ljava/lang/Object;)Ljava/util/Set;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/careers/shared/requestconfig/AbstractRequestConfig;->pageInstance Lcom/linkedin/android/tracking/v2/event/PageInstance;"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "28893c5390ed1266",
+      "signature": "Lcom/linkedin/android/assessments/AssessmentsRoutes;-><clinit>()V",
+      "owner": "Lcom/linkedin/android/assessments/AssessmentsRoutes;",
+      "name": "<clinit>",
+      "dex": "classes3.dex",
+      "parameters": [],
+      "return_type": "void",
+      "routes": [
+        "ASSESSMENTS_BY_CATEGORY",
+        "PROFILE",
+        "RECOMMENDED_ASSESSMENTS"
+      ],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 4,
+          "target": "Lcom/linkedin/android/infra/shared/Routes;->buildUponRoot()Landroid/net/Uri;",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/infra/shared/Routes;->PROFILE Lcom/linkedin/android/infra/shared/Routes;"
+            }
+          ]
+        },
+        {
+          "offset": 14,
+          "target": "Lcom/linkedin/android/infra/shared/Routes;->buildUponRoot()Landroid/net/Uri;",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/infra/shared/Routes;->RECOMMENDED_ASSESSMENTS Lcom/linkedin/android/infra/shared/Routes;"
+            }
+          ]
+        },
+        {
+          "offset": 24,
+          "target": "Lcom/linkedin/android/infra/shared/Routes;->buildUponRoot()Landroid/net/Uri;",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/infra/shared/Routes;->ASSESSMENTS_BY_CATEGORY Lcom/linkedin/android/infra/shared/Routes;"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "e965a0cfd918cbc0",
+      "signature": "Lcom/linkedin/android/assessments/AssessmentsUrlMappingImpl;->neptuneJobsPreferencesApplicationPreferences()Landroid/content/Intent;",
+      "owner": "Lcom/linkedin/android/assessments/AssessmentsUrlMappingImpl;",
+      "name": "neptuneJobsPreferencesApplicationPreferences",
+      "dex": "classes6.dex",
+      "parameters": [],
+      "return_type": "android.content.Intent",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [
+        "https://www.linkedin.com/jobs/application-settings?hideTitle=true"
+      ],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "d782be473483755c",
+      "signature": "Lcom/linkedin/android/assessments/AssessmentsUrlMappingImpl;->neptuneSkillAssessmentsIntro()Landroid/content/Intent;",
+      "owner": "Lcom/linkedin/android/assessments/AssessmentsUrlMappingImpl;",
+      "name": "neptuneSkillAssessmentsIntro",
+      "dex": "classes6.dex",
+      "parameters": [],
+      "return_type": "android.content.Intent",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [
+        "https://www.linkedin.com/help/linkedin/answer/a1690529"
+      ],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "5064a94ee4ee3741",
+      "signature": "Lcom/linkedin/android/assessments/screeningquestion/PostApplyScreeningQuestionsFeature$$ExternalSyntheticLambda1;->onChanged(Ljava/lang/Object;)V",
+      "owner": "Lcom/linkedin/android/assessments/screeningquestion/PostApplyScreeningQuestionsFeature$$ExternalSyntheticLambda1;",
+      "name": "onChanged",
+      "dex": "classes.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Ljava/lang/Object;",
+          "type": "java.lang.Object"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [
+        "Lcom/linkedin/android/assessments/screeningquestion/PostApplyScreeningQuestionsFeature;"
+      ],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 354,
+          "target": "Lcom/linkedin/android/infra/paging/DataManagerBackedPagedResource$Builder;-><init>(Lcom/linkedin/android/infra/data/FlagshipDataManager; Lcom/linkedin/android/infra/paging/PagedConfig; Lcom/linkedin/android/infra/paging/RequestProviderBase; I)V",
+          "arguments": [
+            {
+              "new": "Lcom/linkedin/android/infra/paging/DataManagerBackedPagedResource$Builder;",
+              "expr": "new:Lcom/linkedin/android/infra/paging/DataManagerBackedPagedResource$Builder;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/careers/joblist/JobListRepository;->dataManager Lcom/linkedin/android/infra/data/FlagshipDataManager;"
+            },
+            {
+              "expr": "build(new:Lcom/linkedin/android/infra/paging/PagedConfig$Builder;)",
+              "result_of": "Lcom/linkedin/android/infra/paging/PagedConfig$Builder;->build()Lcom/linkedin/android/infra/paging/PagedConfig;"
+            },
+            {
+              "new": "Landroidx/camera/view/PreviewView$1$$ExternalSyntheticLambda2;",
+              "expr": "new:Landroidx/camera/view/PreviewView$1$$ExternalSyntheticLambda2;",
+              "constructor_arguments": [
+                {
+                  "expr": "field:Lcom/linkedin/android/assessments/screeningquestion/PostApplyScreeningQuestionsFeature;->jobListRepository Lcom/linkedin/android/careers/joblist/JobListRepository;"
+                },
+                {
+                  "expr": "createFromTuple(fs_normalized_jobPosting,getId(field:Lcom/linkedin/android/assessments/screeningquestion/PostApplyScreeningQuestionsFeature;->dashJobUrn Lcom/linkedin/android/pegasus/gen/common/Urn;))",
+                  "result_of": "Lcom/linkedin/android/pegasus/gen/common/Urn;->createFromTuple(Ljava/lang/String; [Ljava/lang/Object;)Lcom/linkedin/android/pegasus/gen/common/Urn;"
+                },
+                {
+                  "expr": "getPageInstance(register:v6)",
+                  "result_of": "Lcom/linkedin/android/infra/feature/Feature;->getPageInstance()Lcom/linkedin/android/tracking/v2/event/PageInstance;"
+                },
+                26
+              ]
+            },
+            0
+          ]
+        },
+        {
+          "offset": 394,
+          "target": "Lcom/linkedin/android/infra/paging/DataManagerBackedPagedResource$Builder;->setFirstPage(Lcom/linkedin/android/datamanager/resources/DataManagerRequestType; Ljava/lang/String;)V",
+          "arguments": [
+            {
+              "new": "Lcom/linkedin/android/infra/paging/DataManagerBackedPagedResource$Builder;",
+              "expr": "new:Lcom/linkedin/android/infra/paging/DataManagerBackedPagedResource$Builder;",
+              "constructor_arguments": [
+                {
+                  "expr": "field:Lcom/linkedin/android/careers/joblist/JobListRepository;->dataManager Lcom/linkedin/android/infra/data/FlagshipDataManager;"
+                },
+                {
+                  "expr": "build(new:Lcom/linkedin/android/infra/paging/PagedConfig$Builder;)",
+                  "result_of": "Lcom/linkedin/android/infra/paging/PagedConfig$Builder;->build()Lcom/linkedin/android/infra/paging/PagedConfig;"
+                },
+                {
+                  "new": "Landroidx/camera/view/PreviewView$1$$ExternalSyntheticLambda2;",
+                  "expr": "new:Landroidx/camera/view/PreviewView$1$$ExternalSyntheticLambda2;",
+                  "constructor_arguments": [
+                    {
+                      "expr": "field:Lcom/linkedin/android/assessments/screeningquestion/PostApplyScreeningQuestionsFeature;->jobListRepository Lcom/linkedin/android/careers/joblist/JobListRepository;"
+                    },
+                    {
+                      "expr": "createFromTuple(fs_normalized_jobPosting,getId(field:Lcom/linkedin/android/assessments/screeningquestion/PostApplyScreeningQuestionsFeature;->dashJobUrn Lcom/linkedin/android/pegasus/gen/common/Urn;))",
+                      "result_of": "Lcom/linkedin/android/pegasus/gen/common/Urn;->createFromTuple(Ljava/lang/String; [Ljava/lang/Object;)Lcom/linkedin/android/pegasus/gen/common/Urn;"
+                    },
+                    {
+                      "expr": "getPageInstance(register:v6)",
+                      "result_of": "Lcom/linkedin/android/infra/feature/Feature;->getPageInstance()Lcom/linkedin/android/tracking/v2/event/PageInstance;"
+                    },
+                    26
+                  ]
+                },
+                0
+              ]
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;->NETWORK_ONLY Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;"
+            },
+            0
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "ad3764e2b39a6b7e",
+      "signature": "Lcom/linkedin/android/assessments/screeningquestion/PostApplyScreeningQuestionsFeature;-><init>(Lcom/linkedin/android/forms/FormsSavedState;Lcom/linkedin/android/infra/tracking/PageInstanceRegistry;Ljava/lang/String;Lcom/linkedin/android/assessments/screeningquestion/PostApplyScreeningQuestionsRepository;Lcom/linkedin/android/careers/joblist/JobListRepository;Lcom/linkedin/android/careers/shared/requestconfig/RequestConfigProvider;Landroid/os/Bundle;Lcom/linkedin/android/assessments/screeningquestion/PostApplyScreeningQuestionsTransformer;Lcom/linkedin/android/careers/nba/NextBestActionPreScreeningQuestionsTransformer;)V",
+      "owner": "Lcom/linkedin/android/assessments/screeningquestion/PostApplyScreeningQuestionsFeature;",
+      "name": "<init>",
+      "dex": "classes2.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/forms/FormsSavedState;",
+          "type": "com.linkedin.android.forms.FormsSavedState"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Lcom/linkedin/android/infra/tracking/PageInstanceRegistry;",
+          "type": "com.linkedin.android.infra.tracking.PageInstanceRegistry"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        },
+        {
+          "name": "arg3",
+          "jvm_type": "Lcom/linkedin/android/assessments/screeningquestion/PostApplyScreeningQuestionsRepository;",
+          "type": "com.linkedin.android.assessments.screeningquestion.PostApplyScreeningQuestionsRepository"
+        },
+        {
+          "name": "arg4",
+          "jvm_type": "Lcom/linkedin/android/careers/joblist/JobListRepository;",
+          "type": "com.linkedin.android.careers.joblist.JobListRepository"
+        },
+        {
+          "name": "arg5",
+          "jvm_type": "Lcom/linkedin/android/careers/shared/requestconfig/RequestConfigProvider;",
+          "type": "com.linkedin.android.careers.shared.requestconfig.RequestConfigProvider"
+        },
+        {
+          "name": "arg6",
+          "jvm_type": "Landroid/os/Bundle;",
+          "type": "android.os.Bundle"
+        },
+        {
+          "name": "arg7",
+          "jvm_type": "Lcom/linkedin/android/assessments/screeningquestion/PostApplyScreeningQuestionsTransformer;",
+          "type": "com.linkedin.android.assessments.screeningquestion.PostApplyScreeningQuestionsTransformer"
+        },
+        {
+          "name": "arg8",
+          "jvm_type": "Lcom/linkedin/android/careers/nba/NextBestActionPreScreeningQuestionsTransformer;",
+          "type": "com.linkedin.android.careers.nba.NextBestActionPreScreeningQuestionsTransformer"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 82,
+          "target": "Lcom/linkedin/android/careers/shared/requestconfig/RequestConfigProvider;->getDefaultRequestConfig(Lcom/linkedin/android/tracking/v2/event/PageInstance;)Lcom/linkedin/android/careers/shared/requestconfig/RequestConfig;",
+          "arguments": [
+            {
+              "expr": "register:v7"
+            },
+            {
+              "expr": "getPageInstance(register:v1)",
+              "result_of": "Lcom/linkedin/android/infra/feature/Feature;->getPageInstance()Lcom/linkedin/android/tracking/v2/event/PageInstance;"
+            }
+          ]
+        },
+        {
+          "offset": 110,
+          "target": "Lcom/linkedin/android/careers/shared/DataResourceLiveDataFactory;->get(Lcom/linkedin/android/careers/shared/requestconfig/RequestConfig; Lcom/linkedin/android/careers/shared/DataManagerRequestProvider; Ljava/util/HashSet;)Landroidx/lifecycle/LiveData;",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/assessments/screeningquestion/PostApplyScreeningQuestionsRepository;->dataResourceLiveDataFactory Lcom/linkedin/android/careers/shared/DataResourceLiveDataFactory;"
+            },
+            {
+              "expr": "register:v4"
+            },
+            {
+              "new": "Lcom/linkedin/android/careers/jobcard/coach/CoachJobCardTransformerImpl$$ExternalSyntheticLambda0;",
+              "expr": "new:Lcom/linkedin/android/careers/jobcard/coach/CoachJobCardTransformerImpl$$ExternalSyntheticLambda0;",
+              "constructor_arguments": [
+                7,
+                {
+                  "expr": "register:v5"
+                },
+                {
+                  "expr": "register:v3"
+                }
+              ]
+            },
+            {
+              "expr": "register:v2"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "56b437901f676854",
+      "signature": "Lcom/linkedin/android/assessments/screeningquestion/PreScreeningQuestionsPresenter;->getLearnMoreAndApplicationSettings()Landroid/text/SpannableStringBuilder;",
+      "owner": "Lcom/linkedin/android/assessments/screeningquestion/PreScreeningQuestionsPresenter;",
+      "name": "getLearnMoreAndApplicationSettings",
+      "dex": "classes6.dex",
+      "parameters": [],
+      "return_type": "android.text.SpannableStringBuilder",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [
+        "https://www.linkedin.com/help/linkedin/answer/118661"
+      ],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "d7490e8bfcb06fef",
+      "signature": "Lcom/linkedin/android/assessments/screeningquestion/ScreeningQuestionCsqConfigFeature$createFlowBasedDelegate$$inlined$flatMapLatest$2;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;",
+      "owner": "Lcom/linkedin/android/assessments/screeningquestion/ScreeningQuestionCsqConfigFeature$createFlowBasedDelegate$$inlined$flatMapLatest$2;",
+      "name": "invokeSuspend",
+      "dex": "classes.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Ljava/lang/Object;",
+          "type": "java.lang.Object"
+        }
+      ],
+      "return_type": "java.lang.Object",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [
+        "Lcom/linkedin/android/assessments/screeningquestion/ScreeningQuestionItemViewData;"
+      ],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 146,
+          "target": "Lcom/linkedin/android/careers/shared/requestconfig/RequestConfig;-><init>(Lcom/linkedin/android/tracking/v2/event/PageInstance; Lcom/linkedin/android/rumclient/RumSessionProvider; Lcom/linkedin/android/datamanager/resources/DataManagerRequestType; Z Z Lcom/linkedin/android/architecture/clearable/ClearableRegistry;)V",
+          "arguments": [
+            {
+              "new": "Lcom/linkedin/android/careers/shared/requestconfig/RequestConfig;",
+              "expr": "new:Lcom/linkedin/android/careers/shared/requestconfig/RequestConfig;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/assessments/screeningquestion/ScreeningQuestionCsqConfigFeature$createFlowBasedDelegate$$inlined$flatMapLatest$2;->$pageInstance$inlined Lcom/linkedin/android/tracking/v2/event/PageInstance;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/careers/shared/requestconfig/RequestConfigProvider;->rumSessionProvider Lcom/linkedin/android/rumclient/RumSessionProvider;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;->IF_CACHE_FAILS_THEN_NETWORK Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;"
+            },
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "offset": 180,
+          "target": "Lcom/linkedin/android/forms/FormsPEMConfig;->get(Lcom/linkedin/android/careers/shared/requestconfig/RequestConfig; Lcom/linkedin/android/careers/shared/DataManagerRequestProvider; Lcom/linkedin/android/health/pem/PemAvailabilityTrackingMetadata;)Landroidx/lifecycle/LiveData;",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/assessments/screeningquestion/ScreeningQuestionRepository;->dataResourceLiveDataFactory Lcom/linkedin/android/forms/FormsPEMConfig;"
+            },
+            {
+              "new": "Lcom/linkedin/android/careers/shared/requestconfig/RequestConfig;",
+              "expr": "new:Lcom/linkedin/android/careers/shared/requestconfig/RequestConfig;",
+              "constructor_arguments": [
+                {
+                  "expr": "field:Lcom/linkedin/android/assessments/screeningquestion/ScreeningQuestionCsqConfigFeature$createFlowBasedDelegate$$inlined$flatMapLatest$2;->$pageInstance$inlined Lcom/linkedin/android/tracking/v2/event/PageInstance;"
+                },
+                {
+                  "expr": "field:Lcom/linkedin/android/careers/shared/requestconfig/RequestConfigProvider;->rumSessionProvider Lcom/linkedin/android/rumclient/RumSessionProvider;"
+                },
+                {
+                  "expr": "field:Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;->IF_CACHE_FAILS_THEN_NETWORK Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;"
+                },
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "new": "Lcom/linkedin/android/assessments/screeningquestion/ScreeningQuestionRepository$$ExternalSyntheticLambda5;",
+              "expr": "new:Lcom/linkedin/android/assessments/screeningquestion/ScreeningQuestionRepository$$ExternalSyntheticLambda5;",
+              "constructor_arguments": [
+                {
+                  "expr": "field:Lcom/linkedin/android/assessments/screeningquestion/ScreeningQuestionCsqConfigFeature;->screeningQuestionRepository Lcom/linkedin/android/assessments/screeningquestion/ScreeningQuestionRepository;"
+                },
+                {
+                  "expr": "register:v8"
+                },
+                {
+                  "expr": "register:v4"
+                }
+              ]
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/assessments/screeningquestion/ScreeningQuestionPemMetaData;->PRODUCT_SQ_TEMPLATES Lcom/linkedin/android/health/pem/PemAvailabilityTrackingMetadata;"
+            }
+          ]
+        },
+        {
+          "offset": 376,
+          "target": "Lcom/linkedin/android/careers/shared/requestconfig/RequestConfigProvider;->getNetworkOnlyLazyRequestConfig(Lcom/linkedin/android/tracking/v2/event/PageInstance;)Lcom/linkedin/android/careers/shared/requestconfig/RequestConfig;",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/assessments/screeningquestion/ScreeningQuestionCsqConfigFeature;->requestConfigProvider Lcom/linkedin/android/careers/shared/requestconfig/RequestConfigProvider;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/assessments/screeningquestion/ScreeningQuestionCsqConfigFeature$createFlowBasedDelegate$$inlined$flatMapLatest$2;->$pageInstance$inlined Lcom/linkedin/android/tracking/v2/event/PageInstance;"
+            }
+          ]
+        },
+        {
+          "offset": 412,
+          "target": "Lcom/linkedin/android/forms/FormsPEMConfig;->get(Lcom/linkedin/android/careers/shared/requestconfig/RequestConfig; Lcom/linkedin/android/careers/shared/DataManagerRequestProvider; Lcom/linkedin/android/health/pem/PemAvailabilityTrackingMetadata;)Landroidx/lifecycle/LiveData;",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/assessments/screeningquestion/ScreeningQuestionRepository;->dataResourceLiveDataFactory Lcom/linkedin/android/forms/FormsPEMConfig;"
+            },
+            {
+              "expr": "getNetworkOnlyLazyRequestConfig(field:Lcom/linkedin/android/assessments/screeningquestion/ScreeningQuestionCsqConfigFeature;->requestConfigProvider Lcom/linkedin/android/careers/shared/requestconfig/RequestConfigProvider;,field:Lcom/linkedin/android/assessments/screeningquestion/ScreeningQuestionCsqConfigFeature$createFlowBasedDelegate$$inlined$flatMapLatest$2;->$pageInstance$inlined Lcom/linkedin",
+              "result_of": "Lcom/linkedin/android/careers/shared/requestconfig/RequestConfigProvider;->getNetworkOnlyLazyRequestConfig(Lcom/linkedin/android/tracking/v2/event/PageInstance;)Lcom/linkedin/android/careers/shared/requestconfig/RequestConfig;"
+            },
+            {
+              "new": "Lcom/linkedin/android/assessments/screeningquestion/ScreeningQuestionRepository$$ExternalSyntheticLambda2;",
+              "expr": "new:Lcom/linkedin/android/assessments/screeningquestion/ScreeningQuestionRepository$$ExternalSyntheticLambda2;",
+              "constructor_arguments": [
+                {
+                  "expr": "field:Lcom/linkedin/android/assessments/screeningquestion/ScreeningQuestionCsqConfigFeature;->screeningQuestionRepository Lcom/linkedin/android/assessments/screeningquestion/ScreeningQuestionRepository;"
+                },
+                {
+                  "expr": "register:v6"
+                },
+                {
+                  "expr": "register:v4"
+                }
+              ]
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/assessments/screeningquestion/ScreeningQuestionPemMetaData;->PRODUCT_CSQ_RECOMMENDATION Lcom/linkedin/android/health/pem/PemAvailabilityTrackingMetadata;"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "255474b66f62d77e",
+      "signature": "Lcom/linkedin/android/assessments/screeningquestion/ScreeningQuestionCsqConfigFragment;->onCreate(Landroid/os/Bundle;)V",
+      "owner": "Lcom/linkedin/android/assessments/screeningquestion/ScreeningQuestionCsqConfigFragment;",
+      "name": "onCreate",
+      "dex": "classes.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Landroid/os/Bundle;",
+          "type": "android.os.Bundle"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "2e07ea3f52477ee2",
+      "signature": "Lcom/linkedin/android/assessments/screeningquestion/ScreeningQuestionCsqConfigPresenter$getCsqDescriptionSpan$1;->onClick(Landroid/view/View;)V",
+      "owner": "Lcom/linkedin/android/assessments/screeningquestion/ScreeningQuestionCsqConfigPresenter$getCsqDescriptionSpan$1;",
+      "name": "onClick",
+      "dex": "classes2.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Landroid/view/View;",
+          "type": "android.view.View"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [
+        "https://www.linkedin.com/help/linkedin/answer/130874"
+      ],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "03ad80c879fc88ac",
+      "signature": "Lcom/linkedin/android/assessments/screeningquestion/ScreeningQuestionCsqConfigPresenter$getOffensiveContentSpan$1;->onClick(Landroid/view/View;)V",
+      "owner": "Lcom/linkedin/android/assessments/screeningquestion/ScreeningQuestionCsqConfigPresenter$getOffensiveContentSpan$1;",
+      "name": "onClick",
+      "dex": "classes2.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Landroid/view/View;",
+          "type": "android.view.View"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [
+        "https://www.linkedin.com/legal/professional-community-policies"
+      ],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "c1f1044579d18276",
+      "signature": "Lcom/linkedin/android/assessments/screeningquestion/ScreeningQuestionFeature;->submitQuestionsAndSettings()Lcom/linkedin/android/assessments/shared/aggregator/ResourceStatusAggregator;",
+      "owner": "Lcom/linkedin/android/assessments/screeningquestion/ScreeningQuestionFeature;",
+      "name": "submitQuestionsAndSettings",
+      "dex": "classes2.dex",
+      "parameters": [],
+      "return_type": "com.linkedin.android.assessments.shared.aggregator.ResourceStatusAggregator",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [
+        "Lcom/linkedin/android/assessments/screeningquestion/ScreeningQuestionFeature;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/assessments/CandidateRejectionTemplate$Builder;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/assessments/CandidateRejectionTemplate;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/assessments/CandidateRejectionTemplateType;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/jobs/assessments/TalentAssessmentsSetting$Builder;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/jobs/assessments/TalentAssessmentsSetting;",
+        "Lcom/linkedin/android/pegasus/gen/collection/CollectionTemplate;"
+      ],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 570,
+          "target": "Lcom/linkedin/android/careers/shared/requestconfig/RequestConfig;-><init>(Lcom/linkedin/android/tracking/v2/event/PageInstance; Lcom/linkedin/android/rumclient/RumSessionProvider; Z)V",
+          "arguments": [
+            {
+              "new": "Lcom/linkedin/android/careers/shared/requestconfig/RequestConfig;",
+              "expr": "new:Lcom/linkedin/android/careers/shared/requestconfig/RequestConfig;"
+            },
+            {
+              "expr": "getPageInstance(register:v1)",
+              "result_of": "Lcom/linkedin/android/infra/feature/Feature;->getPageInstance()Lcom/linkedin/android/tracking/v2/event/PageInstance;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/careers/shared/requestconfig/RequestConfigProvider;->rumSessionProvider Lcom/linkedin/android/rumclient/RumSessionProvider;"
+            },
+            {
+              "expr": "register:v6"
+            }
+          ]
+        },
+        {
+          "offset": 666,
+          "target": "Lcom/linkedin/android/forms/FormsPEMConfig;->getPreGraphQL(Lcom/linkedin/android/careers/shared/requestconfig/RequestConfig; Lcom/linkedin/android/careers/shared/DataManagerRequestProvider; Lcom/linkedin/android/health/pem/PemAvailabilityTrackingMetadata;)Landroidx/lifecycle/LiveData;",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/assessments/screeningquestion/ScreeningQuestionRepository;->dataResourceLiveDataFactory Lcom/linkedin/android/forms/FormsPEMConfig;"
+            },
+            {
+              "new": "Lcom/linkedin/android/careers/shared/requestconfig/RequestConfig;",
+              "expr": "new:Lcom/linkedin/android/careers/shared/requestconfig/RequestConfig;",
+              "constructor_arguments": [
+                {
+                  "expr": "getPageInstance(register:v1)",
+                  "result_of": "Lcom/linkedin/android/infra/feature/Feature;->getPageInstance()Lcom/linkedin/android/tracking/v2/event/PageInstance;"
+                },
+                {
+                  "expr": "field:Lcom/linkedin/android/careers/shared/requestconfig/RequestConfigProvider;->rumSessionProvider Lcom/linkedin/android/rumclient/RumSessionProvider;"
+                },
+                {
+                  "expr": "register:v6"
+                }
+              ]
+            },
+            {
+              "new": "Lcom/linkedin/android/careers/jobcard/coach/CoachJobCardTransformerImpl$$ExternalSyntheticLambda0;",
+              "expr": "new:Lcom/linkedin/android/careers/jobcard/coach/CoachJobCardTransformerImpl$$ExternalSyntheticLambda0;",
+              "constructor_arguments": [
+                9,
+                {
+                  "new": "Lcom/linkedin/android/pegasus/gen/collection/CollectionTemplate;",
+                  "expr": "new:Lcom/linkedin/android/pegasus/gen/collection/CollectionTemplate;",
+                  "constructor_arguments": [
+                    {
+                      "expr": "register:v15"
+                    },
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "expr": "toString(register:v3)",
+                  "result_of": "Lcom/linkedin/android/pegasus/gen/common/Urn;->toString()Ljava/lang/String;"
+                }
+              ]
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/assessments/screeningquestion/ScreeningQuestionPemMetaData;->PRODUCT_CREATE_SQ Lcom/linkedin/android/health/pem/PemAvailabilityTrackingMetadata;"
+            }
+          ]
+        },
+        {
+          "offset": 834,
+          "target": "Lcom/linkedin/android/careers/shared/requestconfig/RequestConfigProvider;->getNetworkOnlyLazyRequestConfig(Lcom/linkedin/android/tracking/v2/event/PageInstance;)Lcom/linkedin/android/careers/shared/requestconfig/RequestConfig;",
+          "arguments": [
+            {
+              "expr": "register:v7"
+            },
+            {
+              "expr": "getPageInstance(register:v1)",
+              "result_of": "Lcom/linkedin/android/infra/feature/Feature;->getPageInstance()Lcom/linkedin/android/tracking/v2/event/PageInstance;"
+            }
+          ]
+        },
+        {
+          "offset": 1352,
+          "target": "Lcom/linkedin/android/forms/FormsPEMConfig;->getPreGraphQL(Lcom/linkedin/android/careers/shared/requestconfig/RequestConfig; Lcom/linkedin/android/careers/shared/DataManagerRequestProvider; Lcom/linkedin/android/health/pem/PemAvailabilityTrackingMetadata;)Landroidx/lifecycle/LiveData;",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/assessments/screeningquestion/ScreeningQuestionRepository;->dataResourceLiveDataFactory Lcom/linkedin/android/forms/FormsPEMConfig;"
+            },
+            {
+              "expr": "register:v7"
+            },
+            {
+              "new": "Lcom/linkedin/android/careers/jobcard/coach/CoachJobCardTransformerImpl$$ExternalSyntheticLambda0;",
+              "expr": "new:Lcom/linkedin/android/careers/jobcard/coach/CoachJobCardTransformerImpl$$ExternalSyntheticLambda0;",
+              "constructor_arguments": [
+                {
+                  "expr": "register:v5"
+                },
+                {
+                  "expr": "register:v2"
+                },
+                {
+                  "expr": "register:v0"
+                }
+              ]
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/assessments/screeningquestion/ScreeningQuestionPemMetaData;->PRODUCT_UPDATE_ASSESSMENT_SETTINGS Lcom/linkedin/android/health/pem/PemAvailabilityTrackingMetadata;"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "a424bb3386b1eda0",
+      "signature": "Lcom/linkedin/android/assessments/screeningquestion/ScreeningQuestionRepository$$ExternalSyntheticLambda2;->getDataManagerRequest()Lcom/linkedin/android/datamanager/DataRequest$Builder;",
+      "owner": "Lcom/linkedin/android/assessments/screeningquestion/ScreeningQuestionRepository$$ExternalSyntheticLambda2;",
+      "name": "getDataManagerRequest",
+      "dex": "classes2.dex",
+      "parameters": [],
+      "return_type": "com.linkedin.android.datamanager.DataRequest$Builder",
+      "routes": [],
+      "query_ids": [
+        "voyagerJobsDashAssessmentsTalentQuestionRecommendations.8e7cccef751d6c803fc216075d26a506",
+        "voyagerJobsDashAssessmentsTalentQuestions.5a3146520dd81f3f8bf5a9f6d46d147c"
+      ],
+      "variables": [
+        {
+          "name": "recommendationQuery",
+          "binding": {
+            "expr": "register:v2"
+          },
+          "requiredness": "not established",
+          "offset": 50
+        },
+        {
+          "name": "jobPosting",
+          "binding": {
+            "new": "Lcom/linkedin/android/pegasus/gen/collection/CollectionTemplateBuilder;",
+            "expr": "new:Lcom/linkedin/android/pegasus/gen/collection/CollectionTemplateBuilder;",
+            "constructor_arguments": [
+              {
+                "expr": "field:Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/jobs/assessments/TalentQuestionRecommendation;->BUILDER Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/jobs/assessments/TalentQuestionRecommendationBuilder;"
+              },
+              {
+                "expr": "field:Lcom/linkedin/restli/common/EmptyRecord;->BUILDER Lcom/linkedin/restli/common/EmptyRecordBuilder;"
+              }
+            ]
+          },
+          "requiredness": "not established",
+          "offset": 126
+        }
+      ],
+      "response_fields": [
+        "jobsDashAssessmentsTalentQuestionRecommendationsByRecommendationQuery",
+        "jobsDashAssessmentsTalentQuestionsByJobPosting"
+      ],
+      "model_types": [
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/jobs/assessments/TalentQuestion;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/jobs/assessments/TalentQuestionRecommendation;",
+        "Lcom/linkedin/android/pegasus/gen/collection/CollectionTemplate;",
+        "Lcom/linkedin/android/pegasus/gen/collection/CollectionTemplateBuilder;"
+      ],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 50,
+          "target": "Lcom/linkedin/graphql/client/Query;->setVariable(Ljava/lang/Object; Ljava/lang/String;)V",
+          "arguments": [
+            {
+              "expr": "m(field:Lcom/linkedin/android/assessments/screeningquestion/ScreeningQuestionRepository;->careersGraphQLClient Lcom/linkedin/android/careers/graphql/CareersGraphQLClient;,voyagerJobsDashAssessmentsTalentQuestionRecommendations.8e7cccef751d6c803fc216075d26a506,TalentQuestionRecommendationsByRecommendationQuery)",
+              "result_of": "Lcom/google/gson/ToNumberPolicy$EnumUnboxingLocalUtility;->m(Lcom/linkedin/android/careers/graphql/CareersGraphQLClient; Ljava/lang/String; Ljava/lang/String;)Lcom/linkedin/graphql/client/Query;"
+            },
+            {
+              "expr": "register:v2"
+            },
+            "recommendationQuery"
+          ]
+        },
+        {
+          "offset": 56,
+          "target": "Lcom/linkedin/android/infra/graphql/BaseGraphQLClient;->generateRequestBuilder(Lcom/linkedin/graphql/client/Query;)Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/assessments/screeningquestion/ScreeningQuestionRepository;->careersGraphQLClient Lcom/linkedin/android/careers/graphql/CareersGraphQLClient;"
+            },
+            {
+              "expr": "m(field:Lcom/linkedin/android/assessments/screeningquestion/ScreeningQuestionRepository;->careersGraphQLClient Lcom/linkedin/android/careers/graphql/CareersGraphQLClient;,voyagerJobsDashAssessmentsTalentQuestionRecommendations.8e7cccef751d6c803fc216075d26a506,TalentQuestionRecommendationsByRecommendationQuery)",
+              "result_of": "Lcom/google/gson/ToNumberPolicy$EnumUnboxingLocalUtility;->m(Lcom/linkedin/android/careers/graphql/CareersGraphQLClient; Ljava/lang/String; Ljava/lang/String;)Lcom/linkedin/graphql/client/Query;"
+            }
+          ]
+        },
+        {
+          "offset": 90,
+          "target": "Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;->withToplevelField(Ljava/lang/String; Lcom/linkedin/data/lite/DataTemplateBuilder;)V",
+          "arguments": [
+            {
+              "expr": "generateRequestBuilder(field:Lcom/linkedin/android/assessments/screeningquestion/ScreeningQuestionRepository;->careersGraphQLClient Lcom/linkedin/android/careers/graphql/CareersGraphQLClient;,m(field:Lcom/linkedin/android/assessments/screeningquestion/ScreeningQuestionRepository;->careersGraphQLClient Lcom/linkedin/android/careers/graphql/CareersGraphQLClient;,voyagerJobsDashAssessmentsTalentQuest",
+              "result_of": "Lcom/linkedin/android/infra/graphql/BaseGraphQLClient;->generateRequestBuilder(Lcom/linkedin/graphql/client/Query;)Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;"
+            },
+            "jobsDashAssessmentsTalentQuestionRecommendationsByRecommendationQuery",
+            {
+              "new": "Lcom/linkedin/android/pegasus/gen/collection/CollectionTemplateBuilder;",
+              "expr": "new:Lcom/linkedin/android/pegasus/gen/collection/CollectionTemplateBuilder;",
+              "constructor_arguments": [
+                {
+                  "expr": "field:Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/jobs/assessments/TalentQuestionRecommendation;->BUILDER Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/jobs/assessments/TalentQuestionRecommendationBuilder;"
+                },
+                {
+                  "expr": "field:Lcom/linkedin/restli/common/EmptyRecord;->BUILDER Lcom/linkedin/restli/common/EmptyRecordBuilder;"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "offset": 126,
+          "target": "Lcom/linkedin/graphql/client/Query;->setVariable(Ljava/lang/Object; Ljava/lang/String;)V",
+          "arguments": [
+            {
+              "expr": "m(field:Lcom/linkedin/android/assessments/screeningquestion/ScreeningQuestionRepository;->careersGraphQLClient Lcom/linkedin/android/careers/graphql/CareersGraphQLClient;,voyagerJobsDashAssessmentsTalentQuestions.5a3146520dd81f3f8bf5a9f6d46d147c,JobsAssessmentsTalentQuestionsByJobPosting)",
+              "result_of": "Lcom/google/gson/ToNumberPolicy$EnumUnboxingLocalUtility;->m(Lcom/linkedin/android/careers/graphql/CareersGraphQLClient; Ljava/lang/String; Ljava/lang/String;)Lcom/linkedin/graphql/client/Query;"
+            },
+            {
+              "new": "Lcom/linkedin/android/pegasus/gen/collection/CollectionTemplateBuilder;",
+              "expr": "new:Lcom/linkedin/android/pegasus/gen/collection/CollectionTemplateBuilder;",
+              "constructor_arguments": [
+                {
+                  "expr": "field:Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/jobs/assessments/TalentQuestionRecommendation;->BUILDER Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/jobs/assessments/TalentQuestionRecommendationBuilder;"
+                },
+                {
+                  "expr": "field:Lcom/linkedin/restli/common/EmptyRecord;->BUILDER Lcom/linkedin/restli/common/EmptyRecordBuilder;"
+                }
+              ]
+            },
+            "jobPosting"
+          ]
+        },
+        {
+          "offset": 132,
+          "target": "Lcom/linkedin/android/infra/graphql/BaseGraphQLClient;->generateRequestBuilder(Lcom/linkedin/graphql/client/Query;)Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/assessments/screeningquestion/ScreeningQuestionRepository;->careersGraphQLClient Lcom/linkedin/android/careers/graphql/CareersGraphQLClient;"
+            },
+            {
+              "expr": "m(field:Lcom/linkedin/android/assessments/screeningquestion/ScreeningQuestionRepository;->careersGraphQLClient Lcom/linkedin/android/careers/graphql/CareersGraphQLClient;,voyagerJobsDashAssessmentsTalentQuestions.5a3146520dd81f3f8bf5a9f6d46d147c,JobsAssessmentsTalentQuestionsByJobPosting)",
+              "result_of": "Lcom/google/gson/ToNumberPolicy$EnumUnboxingLocalUtility;->m(Lcom/linkedin/android/careers/graphql/CareersGraphQLClient; Ljava/lang/String; Ljava/lang/String;)Lcom/linkedin/graphql/client/Query;"
+            }
+          ]
+        },
+        {
+          "offset": 166,
+          "target": "Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;->withToplevelField(Ljava/lang/String; Lcom/linkedin/data/lite/DataTemplateBuilder;)V",
+          "arguments": [
+            {
+              "expr": "generateRequestBuilder(field:Lcom/linkedin/android/assessments/screeningquestion/ScreeningQuestionRepository;->careersGraphQLClient Lcom/linkedin/android/careers/graphql/CareersGraphQLClient;,m(field:Lcom/linkedin/android/assessments/screeningquestion/ScreeningQuestionRepository;->careersGraphQLClient Lcom/linkedin/android/careers/graphql/CareersGraphQLClient;,voyagerJobsDashAssessmentsTalentQuest",
+              "result_of": "Lcom/linkedin/android/infra/graphql/BaseGraphQLClient;->generateRequestBuilder(Lcom/linkedin/graphql/client/Query;)Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;"
+            },
+            "jobsDashAssessmentsTalentQuestionsByJobPosting",
+            {
+              "new": "Lcom/linkedin/android/pegasus/gen/collection/CollectionTemplateBuilder;",
+              "expr": "new:Lcom/linkedin/android/pegasus/gen/collection/CollectionTemplateBuilder;",
+              "constructor_arguments": [
+                {
+                  "expr": "field:Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/jobs/assessments/TalentQuestion;->BUILDER Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/jobs/assessments/TalentQuestionBuilder;"
+                },
+                {
+                  "expr": "field:Lcom/linkedin/restli/common/EmptyRecord;->BUILDER Lcom/linkedin/restli/common/EmptyRecordBuilder;"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "c9a0032b6f2709ee",
+      "signature": "Lcom/linkedin/android/assessments/screeningquestion/ScreeningQuestionRepository$$ExternalSyntheticLambda5;->getDataManagerRequest()Lcom/linkedin/android/datamanager/DataRequest$Builder;",
+      "owner": "Lcom/linkedin/android/assessments/screeningquestion/ScreeningQuestionRepository$$ExternalSyntheticLambda5;",
+      "name": "getDataManagerRequest",
+      "dex": "classes2.dex",
+      "parameters": [],
+      "return_type": "com.linkedin.android.datamanager.DataRequest$Builder",
+      "routes": [],
+      "query_ids": [
+        "voyagerJobsDashAssessmentsTalentAssessmentsSettings.016c7d216fa822bd2ea815fe9596aef0",
+        "voyagerJobsDashAssessmentsTalentQuestionRecommendations.1b5b9d0a5ceda67bcd04496a7420ed93",
+        "voyagerJobsDashAssessmentsTalentQuestionTemplates.6fe86a72c239c48aceab4aa2d18c3430",
+        "voyagerJobsDashAssessmentsTalentQuestionTemplates.c3d55d866cec6bd9eb7420ae83777a65"
+      ],
+      "variables": [
+        {
+          "name": "talentQuestionTemplateUrn",
+          "binding": {
+            "expr": "toString(m(field:Lcom/linkedin/android/assessments/screeningquestion/ScreeningQuestionRepository;->careersGraphQLClient Lcom/linkedin/android/careers/graphql/CareersGraphQLClient;,voyagerJobsDashAssessmentsTalentQuestionTemplates.6fe86a72c239c48aceab4aa2d18c3430,JobsAssessmentsTalentQuestionTemplatesByJobPos)",
+            "result_of": "Lcom/linkedin/android/pegasus/gen/common/Urn;->toString()Ljava/lang/String;"
+          },
+          "requiredness": "not established",
+          "offset": 226
+        }
+      ],
+      "response_fields": [
+        "jobsDashAssessmentsTalentAssessmentsSettingsByJobPosting",
+        "jobsDashAssessmentsTalentQuestionRecommendationsByJobPosting",
+        "jobsDashAssessmentsTalentQuestionTemplatesById",
+        "jobsDashAssessmentsTalentQuestionTemplatesByJobPosting"
+      ],
+      "model_types": [
+        "Lcom/linkedin/android/assessments/screeningquestion/ScreeningQuestionRepository$$ExternalSyntheticLambda5;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/jobs/assessments/TalentAssessmentsSetting;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/jobs/assessments/TalentQuestionRecommendation;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/jobs/assessments/TalentQuestionTemplate;",
+        "Lcom/linkedin/android/pegasus/gen/collection/CollectionTemplate;",
+        "Lcom/linkedin/android/pegasus/gen/collection/CollectionTemplateBuilder;"
+      ],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 58,
+          "target": "Lcom/linkedin/graphql/client/Query;->setVariable(Ljava/lang/Object; Ljava/lang/String;)V",
+          "arguments": [
+            {
+              "expr": "m(field:Lcom/linkedin/android/assessments/screeningquestion/ScreeningQuestionRepository;->careersGraphQLClient Lcom/linkedin/android/careers/graphql/CareersGraphQLClient;,voyagerJobsDashAssessmentsTalentAssessmentsSettings.016c7d216fa822bd2ea815fe9596aef0,AssessmentsTalentAssessmentsSettingsByJobPosting)",
+              "result_of": "Lcom/google/gson/ToNumberPolicy$EnumUnboxingLocalUtility;->m(Lcom/linkedin/android/careers/graphql/CareersGraphQLClient; Ljava/lang/String; Ljava/lang/String;)Lcom/linkedin/graphql/client/Query;"
+            },
+            {
+              "expr": "toString(register:v3)",
+              "result_of": "Lcom/linkedin/android/pegasus/gen/common/Urn;->toString()Ljava/lang/String;"
+            },
+            {
+              "expr": "register:v1"
+            }
+          ]
+        },
+        {
+          "offset": 64,
+          "target": "Lcom/linkedin/android/infra/graphql/BaseGraphQLClient;->generateRequestBuilder(Lcom/linkedin/graphql/client/Query;)Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/assessments/screeningquestion/ScreeningQuestionRepository;->careersGraphQLClient Lcom/linkedin/android/careers/graphql/CareersGraphQLClient;"
+            },
+            {
+              "expr": "m(field:Lcom/linkedin/android/assessments/screeningquestion/ScreeningQuestionRepository;->careersGraphQLClient Lcom/linkedin/android/careers/graphql/CareersGraphQLClient;,voyagerJobsDashAssessmentsTalentAssessmentsSettings.016c7d216fa822bd2ea815fe9596aef0,AssessmentsTalentAssessmentsSettingsByJobPosting)",
+              "result_of": "Lcom/google/gson/ToNumberPolicy$EnumUnboxingLocalUtility;->m(Lcom/linkedin/android/careers/graphql/CareersGraphQLClient; Ljava/lang/String; Ljava/lang/String;)Lcom/linkedin/graphql/client/Query;"
+            }
+          ]
+        },
+        {
+          "offset": 98,
+          "target": "Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;->withToplevelField(Ljava/lang/String; Lcom/linkedin/data/lite/DataTemplateBuilder;)V",
+          "arguments": [
+            {
+              "expr": "generateRequestBuilder(field:Lcom/linkedin/android/assessments/screeningquestion/ScreeningQuestionRepository;->careersGraphQLClient Lcom/linkedin/android/careers/graphql/CareersGraphQLClient;,m(field:Lcom/linkedin/android/assessments/screeningquestion/ScreeningQuestionRepository;->careersGraphQLClient Lcom/linkedin/android/careers/graphql/CareersGraphQLClient;,voyagerJobsDashAssessmentsTalentAsses",
+              "result_of": "Lcom/linkedin/android/infra/graphql/BaseGraphQLClient;->generateRequestBuilder(Lcom/linkedin/graphql/client/Query;)Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;"
+            },
+            "jobsDashAssessmentsTalentAssessmentsSettingsByJobPosting",
+            {
+              "new": "Lcom/linkedin/android/pegasus/gen/collection/CollectionTemplateBuilder;",
+              "expr": "new:Lcom/linkedin/android/pegasus/gen/collection/CollectionTemplateBuilder;",
+              "constructor_arguments": [
+                {
+                  "expr": "field:Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/jobs/assessments/TalentAssessmentsSetting;->BUILDER Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/jobs/assessments/TalentAssessmentsSettingBuilder;"
+                },
+                {
+                  "expr": "field:Lcom/linkedin/restli/common/EmptyRecord;->BUILDER Lcom/linkedin/restli/common/EmptyRecordBuilder;"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "offset": 138,
+          "target": "Lcom/linkedin/graphql/client/Query;->setVariable(Ljava/lang/Object; Ljava/lang/String;)V",
+          "arguments": [
+            {
+              "expr": "m(field:Lcom/linkedin/android/assessments/screeningquestion/ScreeningQuestionRepository;->careersGraphQLClient Lcom/linkedin/android/careers/graphql/CareersGraphQLClient;,voyagerJobsDashAssessmentsTalentQuestionTemplates.6fe86a72c239c48aceab4aa2d18c3430,JobsAssessmentsTalentQuestionTemplatesByJobPosting)",
+              "result_of": "Lcom/google/gson/ToNumberPolicy$EnumUnboxingLocalUtility;->m(Lcom/linkedin/android/careers/graphql/CareersGraphQLClient; Ljava/lang/String; Ljava/lang/String;)Lcom/linkedin/graphql/client/Query;"
+            },
+            {
+              "expr": "toString(m(field:Lcom/linkedin/android/assessments/screeningquestion/ScreeningQuestionRepository;->careersGraphQLClient Lcom/linkedin/android/careers/graphql/CareersGraphQLClient;,voyagerJobsDashAssessmentsTalentAssessmentsSettings.016c7d216fa822bd2ea815fe9596aef0,AssessmentsTalentAssessmentsSettingsByJobPos)",
+              "result_of": "Lcom/linkedin/android/pegasus/gen/common/Urn;->toString()Ljava/lang/String;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/restli/common/EmptyRecord;->BUILDER Lcom/linkedin/restli/common/EmptyRecordBuilder;"
+            }
+          ]
+        },
+        {
+          "offset": 144,
+          "target": "Lcom/linkedin/android/infra/graphql/BaseGraphQLClient;->generateRequestBuilder(Lcom/linkedin/graphql/client/Query;)Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/assessments/screeningquestion/ScreeningQuestionRepository;->careersGraphQLClient Lcom/linkedin/android/careers/graphql/CareersGraphQLClient;"
+            },
+            {
+              "expr": "m(field:Lcom/linkedin/android/assessments/screeningquestion/ScreeningQuestionRepository;->careersGraphQLClient Lcom/linkedin/android/careers/graphql/CareersGraphQLClient;,voyagerJobsDashAssessmentsTalentQuestionTemplates.6fe86a72c239c48aceab4aa2d18c3430,JobsAssessmentsTalentQuestionTemplatesByJobPosting)",
+              "result_of": "Lcom/google/gson/ToNumberPolicy$EnumUnboxingLocalUtility;->m(Lcom/linkedin/android/careers/graphql/CareersGraphQLClient; Ljava/lang/String; Ljava/lang/String;)Lcom/linkedin/graphql/client/Query;"
+            }
+          ]
+        },
+        {
+          "offset": 178,
+          "target": "Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;->withToplevelField(Ljava/lang/String; Lcom/linkedin/data/lite/DataTemplateBuilder;)V",
+          "arguments": [
+            {
+              "expr": "generateRequestBuilder(field:Lcom/linkedin/android/assessments/screeningquestion/ScreeningQuestionRepository;->careersGraphQLClient Lcom/linkedin/android/careers/graphql/CareersGraphQLClient;,m(field:Lcom/linkedin/android/assessments/screeningquestion/ScreeningQuestionRepository;->careersGraphQLClient Lcom/linkedin/android/careers/graphql/CareersGraphQLClient;,voyagerJobsDashAssessmentsTalentQuest",
+              "result_of": "Lcom/linkedin/android/infra/graphql/BaseGraphQLClient;->generateRequestBuilder(Lcom/linkedin/graphql/client/Query;)Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;"
+            },
+            "jobsDashAssessmentsTalentQuestionTemplatesByJobPosting",
+            {
+              "new": "Lcom/linkedin/android/pegasus/gen/collection/CollectionTemplateBuilder;",
+              "expr": "new:Lcom/linkedin/android/pegasus/gen/collection/CollectionTemplateBuilder;",
+              "constructor_arguments": [
+                {
+                  "expr": "field:Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/jobs/assessments/TalentQuestionTemplate;->BUILDER Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/jobs/assessments/TalentQuestionTemplateBuilder;"
+                },
+                {
+                  "expr": "field:Lcom/linkedin/restli/common/EmptyRecord;->BUILDER Lcom/linkedin/restli/common/EmptyRecordBuilder;"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "offset": 226,
+          "target": "Lcom/linkedin/graphql/client/Query;->setVariable(Ljava/lang/Object; Ljava/lang/String;)V",
+          "arguments": [
+            {
+              "expr": "m(field:Lcom/linkedin/android/assessments/screeningquestion/ScreeningQuestionRepository;->careersGraphQLClient Lcom/linkedin/android/careers/graphql/CareersGraphQLClient;,voyagerJobsDashAssessmentsTalentQuestionTemplates.c3d55d866cec6bd9eb7420ae83777a65,JobsAssessmentsTalentQuestionTemplatesById)",
+              "result_of": "Lcom/google/gson/ToNumberPolicy$EnumUnboxingLocalUtility;->m(Lcom/linkedin/android/careers/graphql/CareersGraphQLClient; Ljava/lang/String; Ljava/lang/String;)Lcom/linkedin/graphql/client/Query;"
+            },
+            {
+              "expr": "toString(m(field:Lcom/linkedin/android/assessments/screeningquestion/ScreeningQuestionRepository;->careersGraphQLClient Lcom/linkedin/android/careers/graphql/CareersGraphQLClient;,voyagerJobsDashAssessmentsTalentQuestionTemplates.6fe86a72c239c48aceab4aa2d18c3430,JobsAssessmentsTalentQuestionTemplatesByJobPos)",
+              "result_of": "Lcom/linkedin/android/pegasus/gen/common/Urn;->toString()Ljava/lang/String;"
+            },
+            "talentQuestionTemplateUrn"
+          ]
+        },
+        {
+          "offset": 232,
+          "target": "Lcom/linkedin/android/infra/graphql/BaseGraphQLClient;->generateRequestBuilder(Lcom/linkedin/graphql/client/Query;)Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/assessments/screeningquestion/ScreeningQuestionRepository;->careersGraphQLClient Lcom/linkedin/android/careers/graphql/CareersGraphQLClient;"
+            },
+            {
+              "expr": "m(field:Lcom/linkedin/android/assessments/screeningquestion/ScreeningQuestionRepository;->careersGraphQLClient Lcom/linkedin/android/careers/graphql/CareersGraphQLClient;,voyagerJobsDashAssessmentsTalentQuestionTemplates.c3d55d866cec6bd9eb7420ae83777a65,JobsAssessmentsTalentQuestionTemplatesById)",
+              "result_of": "Lcom/google/gson/ToNumberPolicy$EnumUnboxingLocalUtility;->m(Lcom/linkedin/android/careers/graphql/CareersGraphQLClient; Ljava/lang/String; Ljava/lang/String;)Lcom/linkedin/graphql/client/Query;"
+            }
+          ]
+        },
+        {
+          "offset": 248,
+          "target": "Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;->withToplevelField(Ljava/lang/String; Lcom/linkedin/data/lite/DataTemplateBuilder;)V",
+          "arguments": [
+            {
+              "expr": "generateRequestBuilder(field:Lcom/linkedin/android/assessments/screeningquestion/ScreeningQuestionRepository;->careersGraphQLClient Lcom/linkedin/android/careers/graphql/CareersGraphQLClient;,m(field:Lcom/linkedin/android/assessments/screeningquestion/ScreeningQuestionRepository;->careersGraphQLClient Lcom/linkedin/android/careers/graphql/CareersGraphQLClient;,voyagerJobsDashAssessmentsTalentQuest",
+              "result_of": "Lcom/linkedin/android/infra/graphql/BaseGraphQLClient;->generateRequestBuilder(Lcom/linkedin/graphql/client/Query;)Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;"
+            },
+            "jobsDashAssessmentsTalentQuestionTemplatesById",
+            {
+              "expr": "field:Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/jobs/assessments/TalentQuestionTemplate;->BUILDER Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/jobs/assessments/TalentQuestionTemplateBuilder;"
+            }
+          ]
+        },
+        {
+          "offset": 288,
+          "target": "Lcom/linkedin/graphql/client/Query;->setVariable(Ljava/lang/Object; Ljava/lang/String;)V",
+          "arguments": [
+            {
+              "expr": "m(field:Lcom/linkedin/android/assessments/screeningquestion/ScreeningQuestionRepository;->careersGraphQLClient Lcom/linkedin/android/careers/graphql/CareersGraphQLClient;,voyagerJobsDashAssessmentsTalentQuestionRecommendations.1b5b9d0a5ceda67bcd04496a7420ed93,JobsTalentQuestionRecommendationsByJobPosting)",
+              "result_of": "Lcom/google/gson/ToNumberPolicy$EnumUnboxingLocalUtility;->m(Lcom/linkedin/android/careers/graphql/CareersGraphQLClient; Ljava/lang/String; Ljava/lang/String;)Lcom/linkedin/graphql/client/Query;"
+            },
+            {
+              "expr": "toString(m(field:Lcom/linkedin/android/assessments/screeningquestion/ScreeningQuestionRepository;->careersGraphQLClient Lcom/linkedin/android/careers/graphql/CareersGraphQLClient;,voyagerJobsDashAssessmentsTalentQuestionTemplates.6fe86a72c239c48aceab4aa2d18c3430,JobsAssessmentsTalentQuestionTemplatesByJobPos)",
+              "result_of": "Lcom/linkedin/android/pegasus/gen/common/Urn;->toString()Ljava/lang/String;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/jobs/assessments/TalentQuestionTemplate;->BUILDER Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/jobs/assessments/TalentQuestionTemplateBuilder;"
+            }
+          ]
+        },
+        {
+          "offset": 294,
+          "target": "Lcom/linkedin/android/infra/graphql/BaseGraphQLClient;->generateRequestBuilder(Lcom/linkedin/graphql/client/Query;)Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/assessments/screeningquestion/ScreeningQuestionRepository;->careersGraphQLClient Lcom/linkedin/android/careers/graphql/CareersGraphQLClient;"
+            },
+            {
+              "expr": "m(field:Lcom/linkedin/android/assessments/screeningquestion/ScreeningQuestionRepository;->careersGraphQLClient Lcom/linkedin/android/careers/graphql/CareersGraphQLClient;,voyagerJobsDashAssessmentsTalentQuestionRecommendations.1b5b9d0a5ceda67bcd04496a7420ed93,JobsTalentQuestionRecommendationsByJobPosting)",
+              "result_of": "Lcom/google/gson/ToNumberPolicy$EnumUnboxingLocalUtility;->m(Lcom/linkedin/android/careers/graphql/CareersGraphQLClient; Ljava/lang/String; Ljava/lang/String;)Lcom/linkedin/graphql/client/Query;"
+            }
+          ]
+        },
+        {
+          "offset": 328,
+          "target": "Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;->withToplevelField(Ljava/lang/String; Lcom/linkedin/data/lite/DataTemplateBuilder;)V",
+          "arguments": [
+            {
+              "expr": "generateRequestBuilder(field:Lcom/linkedin/android/assessments/screeningquestion/ScreeningQuestionRepository;->careersGraphQLClient Lcom/linkedin/android/careers/graphql/CareersGraphQLClient;,m(field:Lcom/linkedin/android/assessments/screeningquestion/ScreeningQuestionRepository;->careersGraphQLClient Lcom/linkedin/android/careers/graphql/CareersGraphQLClient;,voyagerJobsDashAssessmentsTalentQuest",
+              "result_of": "Lcom/linkedin/android/infra/graphql/BaseGraphQLClient;->generateRequestBuilder(Lcom/linkedin/graphql/client/Query;)Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;"
+            },
+            "jobsDashAssessmentsTalentQuestionRecommendationsByJobPosting",
+            {
+              "new": "Lcom/linkedin/android/pegasus/gen/collection/CollectionTemplateBuilder;",
+              "expr": "new:Lcom/linkedin/android/pegasus/gen/collection/CollectionTemplateBuilder;",
+              "constructor_arguments": [
+                {
+                  "expr": "field:Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/jobs/assessments/TalentQuestionRecommendation;->BUILDER Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/jobs/assessments/TalentQuestionRecommendationBuilder;"
+                },
+                {
+                  "expr": "field:Lcom/linkedin/restli/common/EmptyRecord;->BUILDER Lcom/linkedin/restli/common/EmptyRecordBuilder;"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "83a71a885a990b3a",
+      "signature": "Lcom/linkedin/android/assessments/screeningquestion/ScreeningQuestionRepository;->mapGraphQLResponseAndLogReadError(Landroidx/lifecycle/LiveData;)Landroidx/lifecycle/LiveData;",
+      "owner": "Lcom/linkedin/android/assessments/screeningquestion/ScreeningQuestionRepository;",
+      "name": "mapGraphQLResponseAndLogReadError",
+      "dex": "classes2.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Landroidx/lifecycle/LiveData;",
+          "type": "androidx.lifecycle.LiveData"
+        }
+      ],
+      "return_type": "androidx.lifecycle.LiveData",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "cb78d3f9432eff88",
+      "signature": "Lcom/linkedin/android/assessments/screeningquestion/ScreeningQuestionViewModel;->onInit(Lcom/linkedin/android/careers/shared/argument/AbstractArgument;)V",
+      "owner": "Lcom/linkedin/android/assessments/screeningquestion/ScreeningQuestionViewModel;",
+      "name": "onInit",
+      "dex": "classes2.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/careers/shared/argument/AbstractArgument;",
+          "type": "com.linkedin.android.careers.shared.argument.AbstractArgument"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [
+        "Lcom/linkedin/android/assessments/screeningquestion/ScreeningQuestionViewModel$Argument;"
+      ],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 362,
+          "target": "Lcom/linkedin/android/careers/shared/requestconfig/RequestConfigProvider;->getDefaultRequestConfig(Lcom/linkedin/android/tracking/v2/event/PageInstance;)Lcom/linkedin/android/careers/shared/requestconfig/RequestConfig;",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/assessments/screeningquestion/ScreeningQuestionViewModel;->requestConfigProvider Lcom/linkedin/android/careers/shared/requestconfig/RequestConfigProvider;"
+            },
+            {
+              "expr": "getPageInstance(register:v4)",
+              "result_of": "Lcom/linkedin/android/infra/feature/Feature;->getPageInstance()Lcom/linkedin/android/tracking/v2/event/PageInstance;"
+            }
+          ]
+        },
+        {
+          "offset": 388,
+          "target": "Lcom/linkedin/android/careers/shared/DataResourceLiveDataFactory;->get(Lcom/linkedin/android/careers/shared/requestconfig/RequestConfig; Lcom/linkedin/android/careers/shared/DataManagerRequestProvider; Ljava/util/HashSet;)Landroidx/lifecycle/LiveData;",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/hiring/JobPostingRepository;->dataResourceLiveDataFactory Lcom/linkedin/android/careers/shared/DataResourceLiveDataFactory;"
+            },
+            {
+              "expr": "getDefaultRequestConfig(field:Lcom/linkedin/android/assessments/screeningquestion/ScreeningQuestionViewModel;->requestConfigProvider Lcom/linkedin/android/careers/shared/requestconfig/RequestConfigProvider;,getPageInstance(register:v4))",
+              "result_of": "Lcom/linkedin/android/careers/shared/requestconfig/RequestConfigProvider;->getDefaultRequestConfig(Lcom/linkedin/android/tracking/v2/event/PageInstance;)Lcom/linkedin/android/careers/shared/requestconfig/RequestConfig;"
+            },
+            {
+              "new": "Lcom/linkedin/android/hiring/JobPostingRepository$$ExternalSyntheticLambda1;",
+              "expr": "new:Lcom/linkedin/android/hiring/JobPostingRepository$$ExternalSyntheticLambda1;",
+              "constructor_arguments": [
+                {
+                  "expr": "field:Lcom/linkedin/android/assessments/screeningquestion/ScreeningQuestionViewModel;->jobPostingRepository Lcom/linkedin/android/hiring/JobPostingRepository;"
+                },
+                {
+                  "expr": "toString(register:v1)",
+                  "result_of": "Lcom/linkedin/android/pegasus/gen/common/Urn;->toString()Ljava/lang/String;"
+                },
+                {
+                  "expr": "register:v9"
+                }
+              ]
+            },
+            {
+              "expr": "register:v11"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "3f84e1b28b0992da",
+      "signature": "Lcom/linkedin/android/assessments/skillassessment/SkillAssessmentEducationAccessibilityBottomSheetFragment$1;->onClick(Landroid/view/View;)V",
+      "owner": "Lcom/linkedin/android/assessments/skillassessment/SkillAssessmentEducationAccessibilityBottomSheetFragment$1;",
+      "name": "onClick",
+      "dex": "classes2.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Landroid/view/View;",
+          "type": "android.view.View"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [
+        "https://www.linkedin.com/help/linkedin/answer/94427"
+      ],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "8d7562ba1f7249c8",
+      "signature": "Lcom/linkedin/android/assessments/skillassessment/SkillAssessmentHubPresenter;->onBind(Lcom/linkedin/android/architecture/viewdata/ViewData;Landroidx/databinding/ViewDataBinding;)V",
+      "owner": "Lcom/linkedin/android/assessments/skillassessment/SkillAssessmentHubPresenter;",
+      "name": "onBind",
+      "dex": "classes6.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/architecture/viewdata/ViewData;",
+          "type": "com.linkedin.android.architecture.viewdata.ViewData"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Landroidx/databinding/ViewDataBinding;",
+          "type": "androidx.databinding.ViewDataBinding"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/jobs/SkillAssessmentCardsMetadata;"
+      ],
+      "http_methods_observed": [],
+      "protocol_literals": [
+        "https://www.linkedin.com/help/linkedin/answer/94427",
+        "https://www.linkedin.com/help/linkedin/answer/a1690529"
+      ],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "f9d29df719b3235a",
+      "signature": "Lcom/linkedin/android/assessments/skillassessment/SkillAssessmentResultsScoreInfoBottomSheetFragment;->onViewCreated(Landroid/view/View;Landroid/os/Bundle;)V",
+      "owner": "Lcom/linkedin/android/assessments/skillassessment/SkillAssessmentResultsScoreInfoBottomSheetFragment;",
+      "name": "onViewCreated",
+      "dex": "classes6.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Landroid/view/View;",
+          "type": "android.view.View"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Landroid/os/Bundle;",
+          "type": "android.os.Bundle"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [
+        "https://www.linkedin.com/help/linkedin/answer/94427"
+      ],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "9ed5e7a6b392b1f5",
+      "signature": "Lcom/linkedin/android/assessments/skillassessmentdash/SkillAssessmentAttemptReportPresenter$5;->onPropertyChanged(Landroidx/databinding/BaseObservable;I)V",
+      "owner": "Lcom/linkedin/android/assessments/skillassessmentdash/SkillAssessmentAttemptReportPresenter$5;",
+      "name": "onPropertyChanged",
+      "dex": "classes2.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Landroidx/databinding/BaseObservable;",
+          "type": "androidx.databinding.BaseObservable"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "I",
+          "type": "int"
+        }
+      ],
+      "return_type": "void",
+      "routes": [
+        "SKILL_ASSESSMENT_ATTEMPT_REPORTS"
+      ],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [
+        "Lcom/linkedin/android/assessments/skillassessmentdash/SkillAssessmentAttemptReportViewData;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/assessments/SkillAssessmentAttemptReport$Builder;",
+        "Lcom/linkedin/android/pegasus/gen/common/JsonModel;"
+      ],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 384,
+          "target": "Lcom/linkedin/android/careers/shared/requestconfig/RequestConfigProvider;->getNetworkOnlyWithoutFetchOnInitRequestConfig(Lcom/linkedin/android/tracking/v2/event/PageInstance;)Lcom/linkedin/android/careers/shared/requestconfig/RequestConfig;",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/assessments/skillassessmentdash/SkillAssessmentResultsFeature;->requestConfigProvider Lcom/linkedin/android/careers/shared/requestconfig/RequestConfigProvider;"
+            },
+            {
+              "expr": "getPageInstance(field:Lcom/linkedin/android/infra/presenter/ViewDataPresenter;->feature Lcom/linkedin/android/infra/feature/Feature;)",
+              "result_of": "Lcom/linkedin/android/infra/feature/Feature;->getPageInstance()Lcom/linkedin/android/tracking/v2/event/PageInstance;"
+            }
+          ]
+        },
+        {
+          "offset": 524,
+          "target": "Lcom/linkedin/android/infra/shared/Routes;->buildUponRoot()Landroid/net/Uri;",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/infra/shared/Routes;->SKILL_ASSESSMENT_ATTEMPT_REPORTS Lcom/linkedin/android/infra/shared/Routes;"
+            }
+          ]
+        },
+        {
+          "offset": 580,
+          "target": "Lcom/linkedin/android/careers/shared/DataResourceLiveDataFactory;->get(Lcom/linkedin/android/careers/shared/requestconfig/RequestConfig; Lcom/linkedin/android/careers/shared/DataManagerRequestProvider; Ljava/util/HashSet;)Landroidx/lifecycle/LiveData;",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/assessments/skillassessmentdash/SkillAssessmentAttemptReportRepository;->dataResourceLiveDataFactory Lcom/linkedin/android/careers/shared/DataResourceLiveDataFactory;"
+            },
+            {
+              "expr": "register:v9"
+            },
+            {
+              "new": "Lcom/linkedin/android/mynetwork/heathrow/HeathrowCardToastFactory$$ExternalSyntheticLambda0;",
+              "expr": "new:Lcom/linkedin/android/mynetwork/heathrow/HeathrowCardToastFactory$$ExternalSyntheticLambda0;",
+              "constructor_arguments": [
+                6,
+                {
+                  "expr": "register:v5"
+                },
+                {
+                  "new": "Lcom/linkedin/android/pegasus/gen/common/JsonModel;",
+                  "expr": "new:Lcom/linkedin/android/pegasus/gen/common/JsonModel;",
+                  "constructor_arguments": [
+                    {
+                      "expr": "diffEmpty(modelToJSON(build(register:v3)))",
+                      "result_of": "Lcom/linkedin/android/infra/network/PegasusPatchGenerator;->diffEmpty(Lorg/json/JSONObject;)Lorg/json/JSONObject;"
+                    }
+                  ]
+                },
+                {
+                  "expr": "register:v7"
+                },
+                {
+                  "expr": "toString(build(buildUpon(buildUponRoot(field:Lcom/linkedin/android/infra/shared/Routes;->SKILL_ASSESSMENT_ATTEMPT_REPORTS Lcom/linkedin/android/infra/shared/Routes;)).appendEncodedPath(register:v12)))",
+                  "result_of": "Landroid/net/Uri;->toString()Ljava/lang/String;"
+                }
+              ]
+            },
+            {
+              "expr": "register:v11"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "fd799b3669ec0e96",
+      "signature": "Lcom/linkedin/android/assessments/skillassessmentdash/SkillAssessmentAttemptReportRepository$1;->getMultiplexedRequest()Lcom/linkedin/android/datamanager/MultiplexRequest$Builder;",
+      "owner": "Lcom/linkedin/android/assessments/skillassessmentdash/SkillAssessmentAttemptReportRepository$1;",
+      "name": "getMultiplexedRequest",
+      "dex": "classes5.dex",
+      "parameters": [],
+      "return_type": "com.linkedin.android.datamanager.MultiplexRequest$Builder",
+      "routes": [
+        "MUX"
+      ],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/assessments/SkillAssessmentAttemptReport;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/identity/profile/Skill;",
+        "Lcom/linkedin/android/pegasus/gen/collection/CollectionTemplateBuilder;",
+        "Lcom/linkedin/android/pegasus/gen/voyager/common/CollectionMetadata;"
+      ],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 0,
+          "target": "Lcom/linkedin/android/datamanager/DataRequest;->get()Lcom/linkedin/android/datamanager/DataRequest$Builder;",
+          "arguments": []
+        },
+        {
+          "offset": 38,
+          "target": "Lcom/linkedin/android/datamanager/DataRequest;->get()Lcom/linkedin/android/datamanager/DataRequest$Builder;",
+          "arguments": []
+        },
+        {
+          "offset": 98,
+          "target": "Lcom/linkedin/android/infra/metrics/PemReporterUtil;->attachToRequestBuilder(Lcom/linkedin/android/datamanager/DataRequest$Builder; Lcom/linkedin/android/pem/PemTracker; Ljava/util/Set; Lcom/linkedin/android/tracking/v2/event/PageInstance; Ljava/util/List;)V",
+          "arguments": [
+            {
+              "expr": "get()",
+              "result_of": "Lcom/linkedin/android/datamanager/DataRequest;->get()Lcom/linkedin/android/datamanager/DataRequest$Builder;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/assessments/skillassessmentdash/SkillAssessmentAttemptReportRepository;->pemTracker Lcom/linkedin/android/pem/PemTracker;"
+            },
+            {
+              "expr": "singleton(field:Lcom/linkedin/android/assessments/skillassessment/SkillAssessmentPemMetadata;->DISPLAY_RESULT Lcom/linkedin/android/health/pem/PemAvailabilityTrackingMetadata;)",
+              "result_of": "Ljava/util/Collections;->singleton(Ljava/lang/Object;)Ljava/util/Set;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/assessments/skillassessmentdash/SkillAssessmentAttemptReportRepository$1;->val$pageInstance Lcom/linkedin/android/tracking/v2/event/PageInstance;"
+            },
+            0
+          ]
+        },
+        {
+          "offset": 120,
+          "target": "Lcom/linkedin/android/infra/metrics/PemReporterUtil;->attachToRequestBuilder(Lcom/linkedin/android/datamanager/DataRequest$Builder; Lcom/linkedin/android/pem/PemTracker; Ljava/util/Set; Lcom/linkedin/android/tracking/v2/event/PageInstance; Ljava/util/List;)V",
+          "arguments": [
+            {
+              "expr": "get()",
+              "result_of": "Lcom/linkedin/android/datamanager/DataRequest;->get()Lcom/linkedin/android/datamanager/DataRequest$Builder;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/assessments/skillassessmentdash/SkillAssessmentAttemptReportRepository;->pemTracker Lcom/linkedin/android/pem/PemTracker;"
+            },
+            {
+              "expr": "singleton(field:Lcom/linkedin/android/assessments/skillassessment/SkillAssessmentPemMetadata;->PROFILE_SKILLS Lcom/linkedin/android/health/pem/PemAvailabilityTrackingMetadata;)",
+              "result_of": "Ljava/util/Collections;->singleton(Ljava/lang/Object;)Ljava/util/Set;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/assessments/skillassessmentdash/SkillAssessmentAttemptReportRepository$1;->val$pageInstance Lcom/linkedin/android/tracking/v2/event/PageInstance;"
+            },
+            0
+          ]
+        },
+        {
+          "offset": 126,
+          "target": "Lcom/linkedin/android/datamanager/MultiplexRequest$Builder;->parallel()Lcom/linkedin/android/datamanager/MultiplexRequest$Builder;",
+          "arguments": []
+        },
+        {
+          "offset": 138,
+          "target": "Lcom/linkedin/android/infra/shared/Routes;->buildUponRoot()Landroid/net/Uri;",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/infra/shared/Routes;->MUX Lcom/linkedin/android/infra/shared/Routes;"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "bb81b8d9f056b33e",
+      "signature": "Lcom/linkedin/android/assessments/videoassessment/bottomsheet/VideoAssessmentEducationBottomSheetFragment;->getBottomSheetItemList(Ljava/util/List;)Ljava/util/ArrayList;",
+      "owner": "Lcom/linkedin/android/assessments/videoassessment/bottomsheet/VideoAssessmentEducationBottomSheetFragment;",
+      "name": "getBottomSheetItemList",
+      "dex": "classes2.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Ljava/util/List;",
+          "type": "java.util.List"
+        }
+      ],
+      "return_type": "java.util.ArrayList",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [
+        "https://media.licdn.com/media/AAYQBAShAAgAAQAAAAAAACST5icPo_WTRfmJ4XjHkMpr8w.jpg"
+      ],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    }
+  ]
+}

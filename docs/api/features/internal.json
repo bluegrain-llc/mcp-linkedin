@@ -1,0 +1,57 @@
+{
+  "feature": "internal",
+  "methods": [
+    {
+      "id": "7de598efd8df670b",
+      "signature": "Lcom/linkedin/android/internal/mobility/view/DataBinderMapperImpl$InnerLayoutIdLookup;-><clinit>()V",
+      "owner": "Lcom/linkedin/android/internal/mobility/view/DataBinderMapperImpl$InnerLayoutIdLookup;",
+      "name": "<clinit>",
+      "dex": "classes4.dex",
+      "parameters": [],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "6906184d66be8775",
+      "signature": "Lcom/linkedin/android/internal/mobility/view/DataBinderMapperImpl;->getDataBinder(Landroidx/databinding/DataBindingComponent;Landroid/view/View;I)Landroidx/databinding/ViewDataBinding;",
+      "owner": "Lcom/linkedin/android/internal/mobility/view/DataBinderMapperImpl;",
+      "name": "getDataBinder",
+      "dex": "classes4.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Landroidx/databinding/DataBindingComponent;",
+          "type": "androidx.databinding.DataBindingComponent"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Landroid/view/View;",
+          "type": "android.view.View"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "I",
+          "type": "int"
+        }
+      ],
+      "return_type": "androidx.databinding.ViewDataBinding",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "feature": "pegasus",
+  "methods": [
+    {
+      "id": "dd3648efbf855307",
+      "signature": "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/identity/profile/actions/ProfileActionType;-><clinit>()V",
+      "owner": "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/identity/profile/actions/ProfileActionType;",
+      "name": "<clinit>",
+      "dex": "classes5.dex",
+      "parameters": [],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/identity/profile/actions/ProfileActionType;"
+      ],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "cbe8d483d15e83a9",
+      "signature": "Lcom/linkedin/android/pegasus/gen/alerts/fe/GlobalAlertActionType;-><clinit>()V",
+      "owner": "Lcom/linkedin/android/pegasus/gen/alerts/fe/GlobalAlertActionType;",
+      "name": "<clinit>",
+      "dex": "classes6.dex",
+      "parameters": [],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [
+        "Lcom/linkedin/android/pegasus/gen/alerts/fe/GlobalAlertActionType;"
+      ],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "77c75abbae11ee7c",
+      "signature": "Lcom/linkedin/android/pegasus/gen/realtimefrontend/GraphQLQueryParams;->accept(Lcom/linkedin/data/lite/DataProcessor;)Lcom/linkedin/data/lite/DataTemplate;",
+      "owner": "Lcom/linkedin/android/pegasus/gen/realtimefrontend/GraphQLQueryParams;",
+      "name": "accept",
+      "dex": "classes6.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/data/lite/DataProcessor;",
+          "type": "com.linkedin.data.lite.DataProcessor"
+        }
+      ],
+      "return_type": "com.linkedin.data.lite.DataTemplate",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [
+        "Lcom/linkedin/android/pegasus/gen/realtimefrontend/GraphQLQueryParams$Builder;",
+        "Lcom/linkedin/android/pegasus/gen/realtimefrontend/GraphQLQueryParams;"
+      ],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "f6b0155aaad6d6d2",
+      "signature": "Lcom/linkedin/android/pegasus/gen/voyager/identity/profile/actions/ProfileActionType;-><clinit>()V",
+      "owner": "Lcom/linkedin/android/pegasus/gen/voyager/identity/profile/actions/ProfileActionType;",
+      "name": "<clinit>",
+      "dex": "classes6.dex",
+      "parameters": [],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [
+        "Lcom/linkedin/android/pegasus/gen/voyager/identity/profile/actions/ProfileActionType;"
+      ],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    }
+  ]
+}

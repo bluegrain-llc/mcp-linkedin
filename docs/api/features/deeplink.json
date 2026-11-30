@@ -1,0 +1,146 @@
+{
+  "feature": "deeplink",
+  "methods": [
+    {
+      "id": "c3248b7b78f0e807",
+      "signature": "Lcom/linkedin/android/deeplink/routes/LinkingRoutes;->$values()[Lcom/linkedin/android/deeplink/routes/LinkingRoutes;",
+      "owner": "Lcom/linkedin/android/deeplink/routes/LinkingRoutes;",
+      "name": "$values",
+      "dex": "classes3.dex",
+      "parameters": [],
+      "return_type": "com.linkedin.android.deeplink.routes.LinkingRoutes[]",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "5e5c93a823ab444b",
+      "signature": "Lcom/linkedin/android/deeplink/routes/LinkingRoutes;->getMap(Landroid/net/Uri;)Landroidx/collection/ArrayMap;",
+      "owner": "Lcom/linkedin/android/deeplink/routes/LinkingRoutes;",
+      "name": "getMap",
+      "dex": "classes3.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Landroid/net/Uri;",
+          "type": "android.net.Uri"
+        }
+      ],
+      "return_type": "androidx.collection.ArrayMap",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "dc9e9c1cf8a5c740",
+      "signature": "Lcom/linkedin/android/deeplink/routes/LinkingRoutes;->getMatchingRoute(Landroid/net/Uri;)Lcom/linkedin/android/deeplink/routes/LinkingRoutes;",
+      "owner": "Lcom/linkedin/android/deeplink/routes/LinkingRoutes;",
+      "name": "getMatchingRoute",
+      "dex": "classes3.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Landroid/net/Uri;",
+          "type": "android.net.Uri"
+        }
+      ],
+      "return_type": "com.linkedin.android.deeplink.routes.LinkingRoutes",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 0,
+          "target": "Lcom/linkedin/android/deeplink/routes/LinkingRoutes;->values()[Lcom/linkedin/android/deeplink/routes/LinkingRoutes;",
+          "arguments": []
+        },
+        {
+          "offset": 56,
+          "target": "Lcom/linkedin/android/deeplink/routes/RouteScore;-><init>(Lcom/linkedin/android/deeplink/routes/LinkingRoutes;)V",
+          "arguments": [
+            {
+              "new": "Lcom/linkedin/android/deeplink/routes/RouteScore;",
+              "expr": "new:Lcom/linkedin/android/deeplink/routes/RouteScore;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/deeplink/routes/LinkingRoutes;->DESKTOP_HOME Lcom/linkedin/android/deeplink/routes/LinkingRoutes;"
+            }
+          ]
+        },
+        {
+          "offset": 108,
+          "target": "Lcom/linkedin/android/deeplink/routes/RouteScore;-><init>(Lcom/linkedin/android/deeplink/routes/LinkingRoutes;)V",
+          "arguments": [
+            {
+              "new": "Lcom/linkedin/android/deeplink/routes/RouteScore;",
+              "expr": "new:Lcom/linkedin/android/deeplink/routes/RouteScore;"
+            },
+            {
+              "expr": "next(register:v0)",
+              "result_of": "Ljava/util/Iterator;->next()Ljava/lang/Object;"
+            }
+          ]
+        },
+        {
+          "offset": 126,
+          "target": "Lcom/linkedin/android/deeplink/routes/RouteScore;-><init>(Lcom/linkedin/android/deeplink/routes/LinkingRoutes;)V",
+          "arguments": [
+            {
+              "new": "Lcom/linkedin/android/deeplink/routes/RouteScore;",
+              "expr": "new:Lcom/linkedin/android/deeplink/routes/RouteScore;"
+            },
+            {
+              "expr": "next(register:v0)",
+              "result_of": "Ljava/util/Iterator;->next()Ljava/lang/Object;"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "0243d4be819ae90d",
+      "signature": "Lcom/linkedin/android/deeplink/routes/LinkingRoutes;->values()[Lcom/linkedin/android/deeplink/routes/LinkingRoutes;",
+      "owner": "Lcom/linkedin/android/deeplink/routes/LinkingRoutes;",
+      "name": "values",
+      "dex": "classes3.dex",
+      "parameters": [],
+      "return_type": "com.linkedin.android.deeplink.routes.LinkingRoutes[]",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 4,
+          "target": "[Lcom/linkedin/android/deeplink/routes/LinkingRoutes;->clone()Ljava/lang/Object;",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/deeplink/routes/LinkingRoutes;->$VALUES [Lcom/linkedin/android/deeplink/routes/LinkingRoutes;"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    }
+  ]
+}

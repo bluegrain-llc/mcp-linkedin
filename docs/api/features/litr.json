@@ -1,0 +1,91 @@
+{
+  "feature": "litr",
+  "methods": [
+    {
+      "id": "34230cd4c53794ba",
+      "signature": "Lcom/linkedin/android/litr/MediaTransformer;->isAudioIncompatible(Lcom/linkedin/android/litr/io/MediaExtractorMediaSource;ILjava/lang/String;)Z",
+      "owner": "Lcom/linkedin/android/litr/MediaTransformer;",
+      "name": "isAudioIncompatible",
+      "dex": "classes4.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/litr/io/MediaExtractorMediaSource;",
+          "type": "com.linkedin.android.litr.io.MediaExtractorMediaSource"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "I",
+          "type": "int"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        }
+      ],
+      "return_type": "boolean",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "05db78eba667010f",
+      "signature": "Lcom/linkedin/android/litr/MediaTransformer;->transform(Ljava/lang/String;Ljava/util/List;Lcom/linkedin/android/litr/TransformationListener;)V",
+      "owner": "Lcom/linkedin/android/litr/MediaTransformer;",
+      "name": "transform",
+      "dex": "classes4.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Ljava/util/List;",
+          "type": "java.util.List"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "Lcom/linkedin/android/litr/TransformationListener;",
+          "type": "com.linkedin.android.litr.TransformationListener"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "29e44b03ace46f24",
+      "signature": "Lcom/linkedin/android/litr/utils/CodecUtils;-><clinit>()V",
+      "owner": "Lcom/linkedin/android/litr/utils/CodecUtils;",
+      "name": "<clinit>",
+      "dex": "classes.dex",
+      "parameters": [],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    }
+  ]
+}

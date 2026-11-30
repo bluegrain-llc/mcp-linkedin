@@ -1,0 +1,155 @@
+{
+  "targets": {
+    "com/linkedin/android/infra/shared/Routes": "classes3.dex",
+    "com/linkedin/android/infra/network/NetworkClientConfigurator": "classes4.dex",
+    "com/linkedin/android/networking/cookies/LinkedInHttpCookieManager": "classes4.dex",
+    "com/linkedin/android/networking/cookies/CsrfCookieHelper": "classes4.dex",
+    "com/linkedin/android/messaging/MessagingRoutes": "classes5.dex"
+  },
+  "messaging_candidates": [
+    {
+      "class": "Lcom/linkedin/android/messaging/realtime/RealtimeGraphQLHeaderProvider;",
+      "dex": "classes4.dex"
+    },
+    {
+      "class": "Lcom/linkedin/android/messaging/MessagingRoutes$MessagingQueryBuilder;",
+      "dex": "classes5.dex"
+    },
+    {
+      "class": "Lcom/linkedin/android/messaging/MessagingRoutes;",
+      "dex": "classes5.dex"
+    },
+    {
+      "class": "Lcom/linkedin/android/messenger/data/graphql/MessengerGraphQLClient;",
+      "dex": "classes5.dex"
+    },
+    {
+      "class": "Lcom/linkedin/android/messenger/data/local/dao/LocalStoreSendHelperImpl$performPostSendMessage$1;",
+      "dex": "classes5.dex"
+    },
+    {
+      "class": "Lcom/linkedin/android/messenger/data/local/dao/LocalStoreSendHelperImpl$postSendMessage$2;",
+      "dex": "classes5.dex"
+    },
+    {
+      "class": "Lcom/linkedin/android/messenger/data/local/dao/LocalStoreSendHelperImpl$preSendMessage$2;",
+      "dex": "classes5.dex"
+    },
+    {
+      "class": "Lcom/linkedin/android/messenger/data/networking/infra/MessengerCoroutineApiClientImpl$submit$1;",
+      "dex": "classes5.dex"
+    },
+    {
+      "class": "Lcom/linkedin/android/messenger/data/networking/infra/MessengerCoroutineApiClientImpl;",
+      "dex": "classes5.dex"
+    },
+    {
+      "class": "Lcom/linkedin/android/messenger/data/repository/DeliveryHelperImpl$postSendMessage$1;",
+      "dex": "classes5.dex"
+    },
+    {
+      "class": "Lcom/linkedin/android/messenger/data/repository/MessageWriteRepositoryImpl$enqueueSendMessageRequest$1;",
+      "dex": "classes5.dex"
+    },
+    {
+      "class": "Lcom/linkedin/android/bionic/messaging/models/RealtimeGraphQLConfig;",
+      "dex": "classes7.dex"
+    },
+    {
+      "class": "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/messaging/ConversationCreateResponse$Builder;",
+      "dex": "classes8.dex"
+    },
+    {
+      "class": "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/messaging/ConversationCreateResponse;",
+      "dex": "classes8.dex"
+    },
+    {
+      "class": "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/messaging/ConversationCreateResponseBuilder;",
+      "dex": "classes8.dex"
+    },
+    {
+      "class": "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/messaging/FreeJobPosterToApplicantMessageCreate$Builder;",
+      "dex": "classes8.dex"
+    },
+    {
+      "class": "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/messaging/FreeJobPosterToApplicantMessageCreate;",
+      "dex": "classes8.dex"
+    },
+    {
+      "class": "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/messaging/FreeJobPosterToApplicantMessageCreateBuilder;",
+      "dex": "classes8.dex"
+    },
+    {
+      "class": "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/messaging/HeroInMailMessageCreate$Builder;",
+      "dex": "classes8.dex"
+    },
+    {
+      "class": "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/messaging/HeroInMailMessageCreate;",
+      "dex": "classes8.dex"
+    },
+    {
+      "class": "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/messaging/HeroInMailMessageCreateBuilder;",
+      "dex": "classes8.dex"
+    },
+    {
+      "class": "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/messaging/MarketplacePlatformMessageCreate$Builder;",
+      "dex": "classes8.dex"
+    },
+    {
+      "class": "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/messaging/MarketplacePlatformMessageCreate;",
+      "dex": "classes8.dex"
+    },
+    {
+      "class": "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/messaging/MarketplacePlatformMessageCreateBuilder;",
+      "dex": "classes8.dex"
+    },
+    {
+      "class": "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/messaging/MessageCreateContent$Builder;",
+      "dex": "classes8.dex"
+    },
+    {
+      "class": "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/messaging/MessageCreateContent;",
+      "dex": "classes8.dex"
+    },
+    {
+      "class": "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/messaging/MessageCreateContentBuilder;",
+      "dex": "classes8.dex"
+    },
+    {
+      "class": "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/messaging/MessageCreateContentUnion$Builder;",
+      "dex": "classes8.dex"
+    },
+    {
+      "class": "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/messaging/MessageCreateContentUnion;",
+      "dex": "classes8.dex"
+    },
+    {
+      "class": "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/messaging/MessageCreateContentUnionBuilder;",
+      "dex": "classes8.dex"
+    },
+    {
+      "class": "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/messaging/PagesMessagingMessageCreate$Builder;",
+      "dex": "classes8.dex"
+    },
+    {
+      "class": "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/messaging/PagesMessagingMessageCreate;",
+      "dex": "classes8.dex"
+    },
+    {
+      "class": "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/messaging/PagesMessagingMessageCreateBuilder;",
+      "dex": "classes8.dex"
+    },
+    {
+      "class": "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/messaging/RecruiterInMailCandidateReplyMessageCreate$Builder;",
+      "dex": "classes8.dex"
+    },
+    {
+      "class": "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/messaging/RecruiterInMailCandidateReplyMessageCreate;",
+      "dex": "classes8.dex"
+    },
+    {
+      "class": "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/messaging/RecruiterInMailCandidateReplyMessageCreateBuilder;",
+      "dex": "classes8.dex"
+    }
+  ]
+}

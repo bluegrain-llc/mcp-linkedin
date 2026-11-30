@@ -1,0 +1,44 @@
+{
+  "feature": "nav",
+  "methods": [
+    {
+      "id": "ff0e36ebb5946ebe",
+      "signature": "Lcom/linkedin/android/nav/graphql/HomeNavGraphQLClient;-><clinit>()V",
+      "owner": "Lcom/linkedin/android/nav/graphql/HomeNavGraphQLClient;",
+      "name": "<clinit>",
+      "dex": "classes3.dex",
+      "parameters": [],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [
+        "voyagerFeedDashIdentityModule.d79e43adbb9914d9e05159a6f760dcc5",
+        "voyagerFeedDashPackageRecommendations.30476746d388a9e5a1ad2cffcc46b8f7"
+      ],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "d4b050f96ed08613",
+      "signature": "Lcom/linkedin/android/nav/graphql/HomeNavGraphQLClient;-><init>()V",
+      "owner": "Lcom/linkedin/android/nav/graphql/HomeNavGraphQLClient;",
+      "name": "<init>",
+      "dex": "classes3.dex",
+      "parameters": [],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    }
+  ]
+}

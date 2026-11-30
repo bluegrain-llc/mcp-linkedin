@@ -1,0 +1,121 @@
+{
+  "feature": "image",
+  "methods": [
+    {
+      "id": "0beb2a743be26178",
+      "signature": "Lcom/linkedin/android/image/loader/util/tracking/ImageLoadLogger;-><init>(Landroid/content/Context;I)V",
+      "owner": "Lcom/linkedin/android/image/loader/util/tracking/ImageLoadLogger;",
+      "name": "<init>",
+      "dex": "classes7.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Landroid/content/Context;",
+          "type": "android.content.Context"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "I",
+          "type": "int"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [
+        "http://mock.tracking.server.linkedin.com"
+      ],
+      "call_evidence": [
+        {
+          "offset": 192,
+          "target": "Lcom/linkedin/gen/avro2pegasus/events/UserRequestHeader$Builder;-><init>()V",
+          "arguments": [
+            {
+              "new": "Lcom/linkedin/gen/avro2pegasus/events/UserRequestHeader$Builder;",
+              "expr": "new:Lcom/linkedin/gen/avro2pegasus/events/UserRequestHeader$Builder;"
+            }
+          ]
+        },
+        {
+          "offset": 210,
+          "target": "Lcom/linkedin/gen/avro2pegasus/events/UserRequestHeader$Builder;->build()Lcom/linkedin/gen/avro2pegasus/events/PageViewEvent;",
+          "arguments": [
+            {
+              "new": "Lcom/linkedin/gen/avro2pegasus/events/UserRequestHeader$Builder;",
+              "expr": "new:Lcom/linkedin/gen/avro2pegasus/events/UserRequestHeader$Builder;",
+              "constructor_arguments": []
+            }
+          ]
+        },
+        {
+          "offset": 302,
+          "target": "Lcom/linkedin/gen/avro2pegasus/events/UserRequestHeader$Builder;-><init>()V",
+          "arguments": [
+            {
+              "new": "Lcom/linkedin/gen/avro2pegasus/events/UserRequestHeader$Builder;",
+              "expr": "new:Lcom/linkedin/gen/avro2pegasus/events/UserRequestHeader$Builder;"
+            }
+          ]
+        },
+        {
+          "offset": 320,
+          "target": "Lcom/linkedin/gen/avro2pegasus/events/UserRequestHeader$Builder;->build()Lcom/linkedin/gen/avro2pegasus/events/PageViewEvent;",
+          "arguments": [
+            {
+              "new": "Lcom/linkedin/gen/avro2pegasus/events/UserRequestHeader$Builder;",
+              "expr": "new:Lcom/linkedin/gen/avro2pegasus/events/UserRequestHeader$Builder;",
+              "constructor_arguments": []
+            }
+          ]
+        },
+        {
+          "offset": 378,
+          "target": "Lcom/linkedin/gen/avro2pegasus/events/UserRequestHeader$Builder;-><init>()V",
+          "arguments": [
+            {
+              "new": "Lcom/linkedin/gen/avro2pegasus/events/UserRequestHeader$Builder;",
+              "expr": "new:Lcom/linkedin/gen/avro2pegasus/events/UserRequestHeader$Builder;"
+            }
+          ]
+        },
+        {
+          "offset": 396,
+          "target": "Lcom/linkedin/gen/avro2pegasus/events/UserRequestHeader$Builder;->build()Lcom/linkedin/gen/avro2pegasus/events/PageViewEvent;",
+          "arguments": [
+            {
+              "new": "Lcom/linkedin/gen/avro2pegasus/events/UserRequestHeader$Builder;",
+              "expr": "new:Lcom/linkedin/gen/avro2pegasus/events/UserRequestHeader$Builder;",
+              "constructor_arguments": []
+            }
+          ]
+        },
+        {
+          "offset": 554,
+          "target": "Lcom/linkedin/gen/avro2pegasus/events/UserRequestHeader$Builder;-><init>()V",
+          "arguments": [
+            {
+              "new": "Lcom/linkedin/gen/avro2pegasus/events/UserRequestHeader$Builder;",
+              "expr": "new:Lcom/linkedin/gen/avro2pegasus/events/UserRequestHeader$Builder;"
+            }
+          ]
+        },
+        {
+          "offset": 572,
+          "target": "Lcom/linkedin/gen/avro2pegasus/events/UserRequestHeader$Builder;->build()Lcom/linkedin/gen/avro2pegasus/events/PageViewEvent;",
+          "arguments": [
+            {
+              "new": "Lcom/linkedin/gen/avro2pegasus/events/UserRequestHeader$Builder;",
+              "expr": "new:Lcom/linkedin/gen/avro2pegasus/events/UserRequestHeader$Builder;",
+              "constructor_arguments": []
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    }
+  ]
+}

@@ -1,0 +1,309 @@
+{
+  "feature": "fission",
+  "methods": [
+    {
+      "id": "d9a494e8005bd5f6",
+      "signature": "Lcom/linkedin/android/fission/FissionDataStore$$ExternalSyntheticLambda0;->run()V",
+      "owner": "Lcom/linkedin/android/fission/FissionDataStore$$ExternalSyntheticLambda0;",
+      "name": "run",
+      "dex": "classes3.dex",
+      "parameters": [],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 160,
+          "target": "Lcom/linkedin/android/fission/FissionDataStore;->callListener(Lcom/linkedin/android/datamanager/DataRequestWrapper; Lcom/google/firebase/messaging/Store$Token; Lcom/linkedin/data/lite/RecordTemplate; Lcom/linkedin/android/fission/FissionException;)V",
+          "arguments": [
+            {
+              "expr": "register:v14"
+            },
+            {
+              "expr": "register:v5"
+            },
+            {
+              "expr": "register:v3"
+            },
+            {
+              "expr": "register:v2"
+            },
+            {
+              "expr": "register:v1"
+            }
+          ]
+        },
+        {
+          "offset": 314,
+          "target": "Lcom/linkedin/android/fission/FissionDataStore;->callListener(Lcom/linkedin/android/datamanager/DataRequestWrapper; Lcom/google/firebase/messaging/Store$Token; Lcom/linkedin/data/lite/RecordTemplate; Lcom/linkedin/android/fission/FissionException;)V",
+          "arguments": [
+            {
+              "expr": "register:v14"
+            },
+            {
+              "expr": "register:v5"
+            },
+            {
+              "expr": "register:v3"
+            },
+            {
+              "expr": "register:v2"
+            },
+            {
+              "expr": "register:v0"
+            }
+          ]
+        },
+        {
+          "offset": 498,
+          "target": "Lcom/linkedin/android/fission/FissionDataStore;->callListener(Lcom/linkedin/android/datamanager/DataRequestWrapper; Lcom/google/firebase/messaging/Store$Token; Lcom/linkedin/data/lite/RecordTemplate; Lcom/linkedin/android/fission/FissionException;)V",
+          "arguments": [
+            {
+              "expr": "register:v14"
+            },
+            {
+              "expr": "register:v5"
+            },
+            {
+              "expr": "register:v3"
+            },
+            {
+              "expr": "register:v2"
+            },
+            {
+              "expr": "register:v0"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "51f8009e560e5ce0",
+      "signature": "Lcom/linkedin/android/fission/FissionDataStore;-><init>(Lcom/linkedin/android/infra/data/FlagshipCacheManager;Ljava/util/concurrent/ExecutorService;Lcom/linkedin/android/fission/interfaces/FissionDataReaderFactory;Lcom/google/android/gms/auth/zzg;Lcom/google/mlkit/vision/text/internal/zzr;Lcom/linkedin/android/liauthlib/sso/LiSSOHelper$1;)V",
+      "owner": "Lcom/linkedin/android/fission/FissionDataStore;",
+      "name": "<init>",
+      "dex": "classes3.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/infra/data/FlagshipCacheManager;",
+          "type": "com.linkedin.android.infra.data.FlagshipCacheManager"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Ljava/util/concurrent/ExecutorService;",
+          "type": "java.util.concurrent.ExecutorService"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "Lcom/linkedin/android/fission/interfaces/FissionDataReaderFactory;",
+          "type": "com.linkedin.android.fission.interfaces.FissionDataReaderFactory"
+        },
+        {
+          "name": "arg3",
+          "jvm_type": "Lcom/google/android/gms/auth/zzg;",
+          "type": "com.google.android.gms.auth.zzg"
+        },
+        {
+          "name": "arg4",
+          "jvm_type": "Lcom/google/mlkit/vision/text/internal/zzr;",
+          "type": "com.google.mlkit.vision.text.internal.zzr"
+        },
+        {
+          "name": "arg5",
+          "jvm_type": "Lcom/linkedin/android/liauthlib/sso/LiSSOHelper$1;",
+          "type": "com.linkedin.android.liauthlib.sso.LiSSOHelper$1"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "eba13ed9d3ef3ca7",
+      "signature": "Lcom/linkedin/android/fission/FissionDataStore;->callListener(Lcom/linkedin/android/datamanager/DataRequestWrapper;Lcom/google/firebase/messaging/Store$Token;Lcom/linkedin/data/lite/RecordTemplate;Lcom/linkedin/android/fission/FissionException;)V",
+      "owner": "Lcom/linkedin/android/fission/FissionDataStore;",
+      "name": "callListener",
+      "dex": "classes3.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/datamanager/DataRequestWrapper;",
+          "type": "com.linkedin.android.datamanager.DataRequestWrapper"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Lcom/google/firebase/messaging/Store$Token;",
+          "type": "com.google.firebase.messaging.Store$Token"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "Lcom/linkedin/data/lite/RecordTemplate;",
+          "type": "com.linkedin.data.lite.RecordTemplate"
+        },
+        {
+          "name": "arg3",
+          "jvm_type": "Lcom/linkedin/android/fission/FissionException;",
+          "type": "com.linkedin.android.fission.FissionException"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "cbc681e2d90ee1c8",
+      "signature": "Lcom/linkedin/android/fission/FissionException;-><init>(Ljava/lang/String;)V",
+      "owner": "Lcom/linkedin/android/fission/FissionException;",
+      "name": "<init>",
+      "dex": "classes3.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "6bbe3b8192a68130",
+      "signature": "Lcom/linkedin/android/fission/FissionLMDBCache;->clear()V",
+      "owner": "Lcom/linkedin/android/fission/FissionLMDBCache;",
+      "name": "clear",
+      "dex": "classes3.dex",
+      "parameters": [],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "5aa3287ea79ad655",
+      "signature": "Lcom/linkedin/android/fission/FissionLMDBCache;->get(Ljava/lang/String;Lcom/linkedin/android/fission/interfaces/FissionTransaction;)Ljava/nio/ByteBuffer;",
+      "owner": "Lcom/linkedin/android/fission/FissionLMDBCache;",
+      "name": "get",
+      "dex": "classes3.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Lcom/linkedin/android/fission/interfaces/FissionTransaction;",
+          "type": "com.linkedin.android.fission.interfaces.FissionTransaction"
+        }
+      ],
+      "return_type": "java.nio.ByteBuffer",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "f47bb1cf1221bc59",
+      "signature": "Lcom/linkedin/android/fission/FissionLMDBCache;->put(Ljava/lang/String;Ljava/nio/ByteBuffer;Lcom/linkedin/android/fission/interfaces/FissionTransaction;)Ljava/nio/ByteBuffer;",
+      "owner": "Lcom/linkedin/android/fission/FissionLMDBCache;",
+      "name": "put",
+      "dex": "classes3.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Ljava/nio/ByteBuffer;",
+          "type": "java.nio.ByteBuffer"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "Lcom/linkedin/android/fission/interfaces/FissionTransaction;",
+          "type": "com.linkedin.android.fission.interfaces.FissionTransaction"
+        }
+      ],
+      "return_type": "java.nio.ByteBuffer",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "e7823a3aa357bacd",
+      "signature": "Lcom/linkedin/android/fission/FissionLMDBCache;->remove(Ljava/lang/String;Lcom/linkedin/android/fission/interfaces/FissionTransaction;)Ljava/nio/ByteBuffer;",
+      "owner": "Lcom/linkedin/android/fission/FissionLMDBCache;",
+      "name": "remove",
+      "dex": "classes3.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Lcom/linkedin/android/fission/interfaces/FissionTransaction;",
+          "type": "com.linkedin.android.fission.interfaces.FissionTransaction"
+        }
+      ],
+      "return_type": "java.nio.ByteBuffer",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    }
+  ]
+}

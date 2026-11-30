@@ -1,0 +1,29 @@
+{
+  "purpose": "Manually reviewed protocol examples for independent implementation tests; these are not generated from the client code.",
+  "restli": [
+    {"variables": {"guide-entry-points": ["profile"]}, "encoded": "(guide-entry-points:List(profile))"},
+    {"variables": {"empty": "", "flag": true, "count": 2}, "encoded": "(count:2,empty:'',flag:true)"},
+    {"variables": {"cursor": "a,b:(c)% z"}, "encoded": "(cursor:a%2Cb%3A%28c%29%25%20z)"},
+    {"variables": {"ids": ["urn:li:a:1", "urn:li:a:2"]}, "encoded": "(ids:List(urn%3Ali%3Aa%3A1,urn%3Ali%3Aa%3A2))"},
+    {"variables": {"nested": {"text": "café", "n": 3}}, "encoded": "(nested:(n:3,text:caf%C3%A9))"}
+  ],
+  "messenger_query": {
+    "mailbox_urn": "urn:li:fsd_profile:TEST",
+    "count": 2,
+    "category": "INBOX",
+    "expected_method": "GET",
+    "expected_path": "/voyager/api/graphql",
+    "expected_raw_query": "queryId=voyagerMessagingDashMessengerConversations.7dc50d3efc3953190125aca9c05f0af6&queryName=FindConversationsByCategory&variables=(category:INBOX,count:2,mailboxUrn:urn%3Ali%3Afsd_profile%3ATEST)"
+  },
+  "message": {
+    "mailbox_urn": "urn:li:fsd_profile:TEST",
+    "conversation_urn": "urn:li:msg_conversation:TEST",
+    "text": "  Exact text\n",
+    "expected_method": "POST",
+    "expected_path": "/voyager/api/voyagerMessagingDashMessengerMessages",
+    "expected_query": "action=createMessage",
+    "expected_message_body": {"text": "  Exact text\n", "attributes": []}
+  },
+  "denial_statuses": [301, 302, 303, 307, 308, 401, 403, 429, 999],
+  "mcp_tools": ["connection_status", "connect_account", "get_me", "get_profile", "get_feed", "list_conversations", "get_messages", "list_messenger_conversations", "get_messenger_messages", "prepare_message", "prepare_messenger_message", "execute_action", "action_status"]
+}

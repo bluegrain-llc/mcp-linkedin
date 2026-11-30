@@ -1,0 +1,101 @@
+{
+  "feature": "health",
+  "methods": [
+    {
+      "id": "cc962100f5812e00",
+      "signature": "Lcom/linkedin/android/health/pem/PemAvailabilityReporterImpl;->trackFeatureDegradations(Ljava/util/Set;Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;Ljava/lang/Integer;Lcom/linkedin/gen/avro2pegasus/events/common/pem/ResponseErrorTypeV2;Ljava/lang/Throwable;Lcom/linkedin/android/tracking/v2/event/PageInstance;)V",
+      "owner": "Lcom/linkedin/android/health/pem/PemAvailabilityReporterImpl;",
+      "name": "trackFeatureDegradations",
+      "dex": "classes3.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Ljava/util/Set;",
+          "type": "java.util.Set"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        },
+        {
+          "name": "arg3",
+          "jvm_type": "Ljava/util/Map;",
+          "type": "java.util.Map"
+        },
+        {
+          "name": "arg4",
+          "jvm_type": "Ljava/lang/Integer;",
+          "type": "java.lang.Integer"
+        },
+        {
+          "name": "arg5",
+          "jvm_type": "Lcom/linkedin/gen/avro2pegasus/events/common/pem/ResponseErrorTypeV2;",
+          "type": "com.linkedin.gen.avro2pegasus.events.common.pem.ResponseErrorTypeV2"
+        },
+        {
+          "name": "arg6",
+          "jvm_type": "Ljava/lang/Throwable;",
+          "type": "java.lang.Throwable"
+        },
+        {
+          "name": "arg7",
+          "jvm_type": "Lcom/linkedin/android/tracking/v2/event/PageInstance;",
+          "type": "com.linkedin.android.tracking.v2.event.PageInstance"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "75896f15dabd14b4",
+      "signature": "Lcom/linkedin/android/health/pem/PemDegradationEventUtil;->classifyResponseErrorTypeAndRefineBasedOnHeaders(Lcom/linkedin/android/networking/NetworkRequestException;)Lcom/linkedin/gen/avro2pegasus/events/common/pem/ResponseErrorTypeV2;",
+      "owner": "Lcom/linkedin/android/health/pem/PemDegradationEventUtil;",
+      "name": "classifyResponseErrorTypeAndRefineBasedOnHeaders",
+      "dex": "classes3.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/networking/NetworkRequestException;",
+          "type": "com.linkedin.android.networking.NetworkRequestException"
+        }
+      ],
+      "return_type": "com.linkedin.gen.avro2pegasus.events.common.pem.ResponseErrorTypeV2",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 14,
+          "target": "Lcom/linkedin/android/health/pem/PemDegradationEventUtil;->classifyResponseErrorType(I Lcom/linkedin/android/networking/NetworkRequestException;)Lcom/linkedin/gen/avro2pegasus/events/common/pem/ResponseErrorTypeV2;",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/networking/NetworkRequestException;->status I"
+            },
+            {
+              "expr": "register:v8"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    }
+  ]
+}

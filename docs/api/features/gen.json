@@ -1,0 +1,59 @@
+{
+  "feature": "gen",
+  "methods": [
+    {
+      "id": "8954afe3c708190d",
+      "signature": "Lcom/linkedin/gen/avro2pegasus/events/common/identity/ProfileActionType;-><clinit>()V",
+      "owner": "Lcom/linkedin/gen/avro2pegasus/events/common/identity/ProfileActionType;",
+      "name": "<clinit>",
+      "dex": "classes6.dex",
+      "parameters": [],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "b329462a669a554f",
+      "signature": "Lcom/linkedin/gen/avro2pegasus/events/identity/SuggestedEditActionType;-><clinit>()V",
+      "owner": "Lcom/linkedin/gen/avro2pegasus/events/identity/SuggestedEditActionType;",
+      "name": "<clinit>",
+      "dex": "classes5.dex",
+      "parameters": [],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "262c84a63bd31f50",
+      "signature": "Lcom/linkedin/gen/avro2pegasus/events/search/SearchActionType;-><clinit>()V",
+      "owner": "Lcom/linkedin/gen/avro2pegasus/events/search/SearchActionType;",
+      "name": "<clinit>",
+      "dex": "classes6.dex",
+      "parameters": [],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    }
+  ]
+}

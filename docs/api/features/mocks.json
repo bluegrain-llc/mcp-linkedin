@@ -1,0 +1,87 @@
+{
+  "feature": "mocks",
+  "methods": [
+    {
+      "id": "828d266470667473",
+      "signature": "Lcom/linkedin/mocks/common/dash/ImageAttributeMock;->profilePicture()Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/common/image/ImageAttribute$Builder;",
+      "owner": "Lcom/linkedin/mocks/common/dash/ImageAttributeMock;",
+      "name": "profilePicture",
+      "dex": "classes5.dex",
+      "parameters": [],
+      "return_type": "com.linkedin.android.pegasus.dash.gen.voyager.dash.common.image.ImageAttribute$Builder",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/common/ImageReference$Builder;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/common/ImageReferenceForWrite$Builder;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/common/ImageReferenceForWrite;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/common/image/ImageAttribute$Builder;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/common/image/ImageAttributeData$Builder;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/identity/profile/PhotoFilterPicture$Builder;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/identity/profile/Profile$Builder;",
+        "Lcom/linkedin/android/pegasus/gen/common/Urn;"
+      ],
+      "http_methods_observed": [],
+      "protocol_literals": [
+        "https://media.licdn.com/media/abc.png"
+      ],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "2a8a29527d37c9d9",
+      "signature": "Lcom/linkedin/mocks/common/dash/ImageViewModelMock;->basic()Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/common/image/ImageViewModel$Builder;",
+      "owner": "Lcom/linkedin/mocks/common/dash/ImageViewModelMock;",
+      "name": "basic",
+      "dex": "classes3.dex",
+      "parameters": [],
+      "return_type": "com.linkedin.android.pegasus.dash.gen.voyager.dash.common.image.ImageViewModel$Builder",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/common/ImageUrl$Builder;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/common/image/ImageAttribute$Builder;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/common/image/ImageAttributeData$Builder;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/common/image/ImageAttributeDataForWrite$Builder;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/common/image/ImageViewModel$Builder;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/common/text/TextAttribute$Builder;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/common/text/TextAttributeData$Builder;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/common/text/TextAttributeDataForWrite$Builder;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/common/text/TextStyle;"
+      ],
+      "http_methods_observed": [],
+      "protocol_literals": [
+        "/in/actiontarget",
+        "https://media.licdn.com/media/abc.png"
+      ],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "551094c2ac603856",
+      "signature": "Lcom/linkedin/mocks/entities/jobshome/NavigationActionMock;->basicFooterNavigationActionForHiringJob()Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/jobs/NavigationAction$Builder;",
+      "owner": "Lcom/linkedin/mocks/entities/jobshome/NavigationActionMock;",
+      "name": "basicFooterNavigationActionForHiringJob",
+      "dex": "classes8.dex",
+      "parameters": [],
+      "return_type": "com.linkedin.android.pegasus.dash.gen.voyager.dash.jobs.NavigationAction$Builder",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/jobs/NavigationAction$Builder;"
+      ],
+      "http_methods_observed": [],
+      "protocol_literals": [
+        "https://www.linkedin.com/hiring/jobs/12345/applicants/?r=UNRATED%2CGOOD_FIT%2CMAYBE"
+      ],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    }
+  ]
+}

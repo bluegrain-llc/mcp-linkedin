@@ -1,0 +1,195 @@
+{
+  "feature": "consentexperience",
+  "methods": [
+    {
+      "id": "3e03de8dbb236a46",
+      "signature": "Lcom/linkedin/android/consentexperience/ConsentSplashDialogFragment;-><init>(Lcom/linkedin/android/infra/viewmodel/FragmentViewModelProvider;Lcom/linkedin/android/litrackinglib/metric/Tracker;Lcom/linkedin/android/infra/screen/ScreenObserverRegistry;Lcom/linkedin/android/infra/presenter/PresenterFactory;)V",
+      "owner": "Lcom/linkedin/android/consentexperience/ConsentSplashDialogFragment;",
+      "name": "<init>",
+      "dex": "classes3.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/infra/viewmodel/FragmentViewModelProvider;",
+          "type": "com.linkedin.android.infra.viewmodel.FragmentViewModelProvider"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Lcom/linkedin/android/litrackinglib/metric/Tracker;",
+          "type": "com.linkedin.android.litrackinglib.metric.Tracker"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "Lcom/linkedin/android/infra/screen/ScreenObserverRegistry;",
+          "type": "com.linkedin.android.infra.screen.ScreenObserverRegistry"
+        },
+        {
+          "name": "arg3",
+          "jvm_type": "Lcom/linkedin/android/infra/presenter/PresenterFactory;",
+          "type": "com.linkedin.android.infra.presenter.PresenterFactory"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "6247d579f51858c5",
+      "signature": "Lcom/linkedin/android/consentexperience/adsfree/AdsFreeUpsellFragment;->onViewCreated(Landroid/view/View;Landroid/os/Bundle;)V",
+      "owner": "Lcom/linkedin/android/consentexperience/adsfree/AdsFreeUpsellFragment;",
+      "name": "onViewCreated",
+      "dex": "classes3.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Landroid/view/View;",
+          "type": "android.view.View"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Landroid/os/Bundle;",
+          "type": "android.os.Bundle"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "b1ff4d0c48c48957",
+      "signature": "Lcom/linkedin/android/consentexperience/adsfree/ConsentExperienceFooterCTAPresenter$$ExternalSyntheticLambda0;->invoke()Ljava/lang/Object;",
+      "owner": "Lcom/linkedin/android/consentexperience/adsfree/ConsentExperienceFooterCTAPresenter$$ExternalSyntheticLambda0;",
+      "name": "invoke",
+      "dex": "classes3.dex",
+      "parameters": [],
+      "return_type": "java.lang.Object",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/consentexperience/ConsentUpdateForInput$Builder;"
+      ],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "771050cfc4783c03",
+      "signature": "Lcom/linkedin/android/consentexperience/adsfree/ConsentExperienceFooterCTAPresenter;->onBind(Lcom/linkedin/android/architecture/viewdata/ViewData;Landroidx/databinding/ViewDataBinding;)V",
+      "owner": "Lcom/linkedin/android/consentexperience/adsfree/ConsentExperienceFooterCTAPresenter;",
+      "name": "onBind",
+      "dex": "classes3.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/architecture/viewdata/ViewData;",
+          "type": "com.linkedin.android.architecture.viewdata.ViewData"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Landroidx/databinding/ViewDataBinding;",
+          "type": "androidx.databinding.ViewDataBinding"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [
+        "Lcom/linkedin/android/consentexperience/ConsentExperienceFooterCTAViewData;"
+      ],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "caf5a8c6926302d0",
+      "signature": "Lcom/linkedin/android/consentexperience/adsfree/ConsentInfoViewPresenter;->onBind(Lcom/linkedin/android/architecture/viewdata/ViewData;Landroidx/databinding/ViewDataBinding;)V",
+      "owner": "Lcom/linkedin/android/consentexperience/adsfree/ConsentInfoViewPresenter;",
+      "name": "onBind",
+      "dex": "classes3.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/architecture/viewdata/ViewData;",
+          "type": "com.linkedin.android.architecture.viewdata.ViewData"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Landroidx/databinding/ViewDataBinding;",
+          "type": "androidx.databinding.ViewDataBinding"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "41d05e4e1da81217",
+      "signature": "Lcom/linkedin/android/consentexperience/graphql/ConsentExperienceGraphQLClient;-><clinit>()V",
+      "owner": "Lcom/linkedin/android/consentexperience/graphql/ConsentExperienceGraphQLClient;",
+      "name": "<clinit>",
+      "dex": "classes3.dex",
+      "parameters": [],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [
+        "voyagerConsentexperienceDashAdConsentInfoView.1069827216dee5497b33955149e9fe3f",
+        "voyagerConsentexperienceDashAdConsentInfoView.5179d8c9d155a51a654d9d89a421d99d",
+        "voyagerConsentexperienceDashAdConsentInfoView.8d3e29332be6ba583c79249d5db2b4c3",
+        "voyagerConsentexperienceDashAdConsentInfoView.afd715209ff59998d642bc4552c4a881",
+        "voyagerConsentexperienceDashAdConsentInfoView.e927447f34ca1ed57880fcbc6407f37e"
+      ],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "72e8966987eb62a4",
+      "signature": "Lcom/linkedin/android/consentexperience/graphql/ConsentExperienceGraphQLClient;-><init>()V",
+      "owner": "Lcom/linkedin/android/consentexperience/graphql/ConsentExperienceGraphQLClient;",
+      "name": "<init>",
+      "dex": "classes3.dex",
+      "parameters": [],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    }
+  ]
+}

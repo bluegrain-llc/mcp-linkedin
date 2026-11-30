@@ -1,0 +1,29 @@
+{
+  "feature": "xmsg",
+  "methods": [
+    {
+      "id": "ac6a35e8ba76f0c4",
+      "signature": "Lcom/linkedin/xmsg/formatter/DateFormatFactoryLegacy;-><init>(Lcom/linkedin/xmsg/formatter/DateFormatFactoryLegacy$Locales;)V",
+      "owner": "Lcom/linkedin/xmsg/formatter/DateFormatFactoryLegacy;",
+      "name": "<init>",
+      "dex": "classes7.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/xmsg/formatter/DateFormatFactoryLegacy$Locales;",
+          "type": "com.linkedin.xmsg.formatter.DateFormatFactoryLegacy$Locales"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    }
+  ]
+}

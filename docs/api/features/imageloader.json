@@ -1,0 +1,479 @@
+{
+  "feature": "imageloader",
+  "methods": [
+    {
+      "id": "ac0918574094ef67",
+      "signature": "Lcom/linkedin/android/imageloader/LiImageLoader$1;->run()V",
+      "owner": "Lcom/linkedin/android/imageloader/LiImageLoader$1;",
+      "name": "run",
+      "dex": "classes3.dex",
+      "parameters": [],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 4,
+          "target": "Lcom/linkedin/android/imageloader/requests/LiFetchRequestProxy;->isCanceled()Z",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/imageloader/LiImageLoader$1;->val$reference Lcom/linkedin/android/imageloader/requests/LiFetchRequestProxy;"
+            }
+          ]
+        },
+        {
+          "offset": 156,
+          "target": "Lcom/linkedin/android/imageloader/requests/LiNetworkImageFetchRequest;-><init>(Landroid/content/Context; Ljava/lang/String; Lcom/linkedin/android/imageloader/LiImageDecoder; Lcom/linkedin/android/imageloader/LiImageView$3; Lcom/linkedin/android/imageloader/interfaces/PerfEventListener;)V",
+          "arguments": [
+            {
+              "new": "Lcom/linkedin/android/imageloader/requests/LiNetworkImageFetchRequest;",
+              "expr": "new:Lcom/linkedin/android/imageloader/requests/LiNetworkImageFetchRequest;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/imageloader/LiImageLoader;->mContext Landroid/content/Context;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/imageloader/LiImageLoader$1;->val$imageUrl Ljava/lang/String;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/imageloader/LiImageLoader;->mImageDecoder Lcom/linkedin/android/imageloader/LiImageDecoder;"
+            },
+            {
+              "new": "Lcom/linkedin/android/imageloader/LiImageView$3;",
+              "expr": "new:Lcom/linkedin/android/imageloader/LiImageView$3;",
+              "constructor_arguments": [
+                1,
+                {
+                  "expr": "register:v10"
+                },
+                {
+                  "expr": "register:v2"
+                }
+              ]
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/imageloader/LiImageLoader$1;->val$imagePerfEventListener Lcom/linkedin/android/imageloader/interfaces/PerfEventListener;"
+            }
+          ]
+        },
+        {
+          "offset": 258,
+          "target": "Lcom/linkedin/android/networking/LinkedInNetwork;->performRequestAsync(Lcom/linkedin/android/networking/request/AbstractRequest;)V",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/networking/NetworkClient;->network Lcom/linkedin/android/networking/LinkedInNetwork;"
+            },
+            {
+              "expr": "register:v4"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "6c718d98bdc1ba56",
+      "signature": "Lcom/linkedin/android/imageloader/LiImageLoader;->-$$Nest$mlookupCache(Lcom/linkedin/android/imageloader/LiImageLoader;Ljava/lang/String;Ljava/lang/String;Lcom/linkedin/android/imageloader/interfaces/ImageListener;Lcom/linkedin/android/imageloader/interfaces/PerfEventListener;)Z",
+      "owner": "Lcom/linkedin/android/imageloader/LiImageLoader;",
+      "name": "-$$Nest$mlookupCache",
+      "dex": "classes3.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/imageloader/LiImageLoader;",
+          "type": "com.linkedin.android.imageloader.LiImageLoader"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        },
+        {
+          "name": "arg3",
+          "jvm_type": "Lcom/linkedin/android/imageloader/interfaces/ImageListener;",
+          "type": "com.linkedin.android.imageloader.interfaces.ImageListener"
+        },
+        {
+          "name": "arg4",
+          "jvm_type": "Lcom/linkedin/android/imageloader/interfaces/PerfEventListener;",
+          "type": "com.linkedin.android.imageloader.interfaces.PerfEventListener"
+        }
+      ],
+      "return_type": "boolean",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "af05aa915098b04c",
+      "signature": "Lcom/linkedin/android/imageloader/LiImageLoader;->-$$Nest$monGetImageSuccess(Lcom/linkedin/android/imageloader/LiImageLoader;Ljava/lang/String;Ljava/lang/String;Lcom/linkedin/android/imageloader/interfaces/ManagedBitmap;Lcom/linkedin/android/imageloader/interfaces/ImageListener;Lcom/linkedin/android/imageloader/interfaces/PerfEventListener;Ljava/util/Map;)V",
+      "owner": "Lcom/linkedin/android/imageloader/LiImageLoader;",
+      "name": "-$$Nest$monGetImageSuccess",
+      "dex": "classes3.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/imageloader/LiImageLoader;",
+          "type": "com.linkedin.android.imageloader.LiImageLoader"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        },
+        {
+          "name": "arg3",
+          "jvm_type": "Lcom/linkedin/android/imageloader/interfaces/ManagedBitmap;",
+          "type": "com.linkedin.android.imageloader.interfaces.ManagedBitmap"
+        },
+        {
+          "name": "arg4",
+          "jvm_type": "Lcom/linkedin/android/imageloader/interfaces/ImageListener;",
+          "type": "com.linkedin.android.imageloader.interfaces.ImageListener"
+        },
+        {
+          "name": "arg5",
+          "jvm_type": "Lcom/linkedin/android/imageloader/interfaces/PerfEventListener;",
+          "type": "com.linkedin.android.imageloader.interfaces.PerfEventListener"
+        },
+        {
+          "name": "arg6",
+          "jvm_type": "Ljava/util/Map;",
+          "type": "java.util.Map"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "0eb7297c94e2a06d",
+      "signature": "Lcom/linkedin/android/imageloader/LiImageLoader;->onGetImageError(Ljava/lang/String;Ljava/lang/Exception;Lcom/linkedin/android/imageloader/interfaces/ImageListener;Lcom/linkedin/android/imageloader/interfaces/PerfEventListener;)V",
+      "owner": "Lcom/linkedin/android/imageloader/LiImageLoader;",
+      "name": "onGetImageError",
+      "dex": "classes3.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Ljava/lang/Exception;",
+          "type": "java.lang.Exception"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "Lcom/linkedin/android/imageloader/interfaces/ImageListener;",
+          "type": "com.linkedin.android.imageloader.interfaces.ImageListener"
+        },
+        {
+          "name": "arg3",
+          "jvm_type": "Lcom/linkedin/android/imageloader/interfaces/PerfEventListener;",
+          "type": "com.linkedin.android.imageloader.interfaces.PerfEventListener"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "728d2a1ba310f4e8",
+      "signature": "Lcom/linkedin/android/imageloader/LiImageRequestQueue$2;->cancel()V",
+      "owner": "Lcom/linkedin/android/imageloader/LiImageRequestQueue$2;",
+      "name": "cancel",
+      "dex": "classes3.dex",
+      "parameters": [],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "82174b79d9528cd0",
+      "signature": "Lcom/linkedin/android/imageloader/requests/LiNetworkImageFetchRequest$ImageNetworkResponseListener;->parseErrorResponse(Lcom/linkedin/android/networking/interfaces/RawResponse;)Ljava/lang/Object;",
+      "owner": "Lcom/linkedin/android/imageloader/requests/LiNetworkImageFetchRequest$ImageNetworkResponseListener;",
+      "name": "parseErrorResponse",
+      "dex": "classes3.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/networking/interfaces/RawResponse;",
+          "type": "com.linkedin.android.networking.interfaces.RawResponse"
+        }
+      ],
+      "return_type": "java.lang.Object",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 38,
+          "target": "Lcom/linkedin/android/networking/NetworkRequestException;-><init>(I Ljava/util/Map;)V",
+          "arguments": [
+            {
+              "expr": "register:v2"
+            },
+            {
+              "expr": "register:v1"
+            },
+            0
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "fa1c2a3d4eb741d3",
+      "signature": "Lcom/linkedin/android/imageloader/requests/LiNetworkImageFetchRequest$ImageNetworkResponseListener;->parseSuccessResponse(Lcom/linkedin/android/networking/interfaces/RawResponse;)Ljava/lang/Object;",
+      "owner": "Lcom/linkedin/android/imageloader/requests/LiNetworkImageFetchRequest$ImageNetworkResponseListener;",
+      "name": "parseSuccessResponse",
+      "dex": "classes3.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/networking/interfaces/RawResponse;",
+          "type": "com.linkedin.android.networking.interfaces.RawResponse"
+        }
+      ],
+      "return_type": "java.lang.Object",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "08c5f975e0d65524",
+      "signature": "Lcom/linkedin/android/imageloader/requests/LiNetworkImageFetchRequest;-><init>(Landroid/content/Context;Ljava/lang/String;Lcom/linkedin/android/imageloader/LiImageDecoder;Lcom/linkedin/android/imageloader/LiImageView$3;Lcom/linkedin/android/imageloader/interfaces/PerfEventListener;)V",
+      "owner": "Lcom/linkedin/android/imageloader/requests/LiNetworkImageFetchRequest;",
+      "name": "<init>",
+      "dex": "classes3.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Landroid/content/Context;",
+          "type": "android.content.Context"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "Lcom/linkedin/android/imageloader/LiImageDecoder;",
+          "type": "com.linkedin.android.imageloader.LiImageDecoder"
+        },
+        {
+          "name": "arg3",
+          "jvm_type": "Lcom/linkedin/android/imageloader/LiImageView$3;",
+          "type": "com.linkedin.android.imageloader.LiImageView$3"
+        },
+        {
+          "name": "arg4",
+          "jvm_type": "Lcom/linkedin/android/imageloader/interfaces/PerfEventListener;",
+          "type": "com.linkedin.android.imageloader.interfaces.PerfEventListener"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 4,
+          "target": "Lcom/linkedin/android/imageloader/requests/LiNetworkImageFetchRequest$ImageNetworkResponseListener;-><init>(Ljava/lang/String; Lcom/linkedin/android/imageloader/interfaces/PerfEventListener; Lcom/linkedin/android/imageloader/LiImageView$3; Lcom/linkedin/android/imageloader/LiImageDecoder;)V",
+          "arguments": [
+            {
+              "new": "Lcom/linkedin/android/imageloader/requests/LiNetworkImageFetchRequest$ImageNetworkResponseListener;",
+              "expr": "new:Lcom/linkedin/android/imageloader/requests/LiNetworkImageFetchRequest$ImageNetworkResponseListener;"
+            },
+            {
+              "expr": "parameter:arg1",
+              "type": "java.lang.String"
+            },
+            {
+              "expr": "parameter:arg4",
+              "type": "com.linkedin.android.imageloader.interfaces.PerfEventListener"
+            },
+            {
+              "expr": "parameter:arg3",
+              "type": "com.linkedin.android.imageloader.LiImageView$3"
+            },
+            {
+              "expr": "parameter:arg2",
+              "type": "com.linkedin.android.imageloader.LiImageDecoder"
+            }
+          ]
+        },
+        {
+          "offset": 22,
+          "target": "Lcom/linkedin/android/networking/request/AbstractRequest;-><init>(I Ljava/lang/String; Lcom/linkedin/android/networking/interfaces/ResponseListener; Lcom/linkedin/android/networking/interfaces/RequestDelegate; Lcom/linkedin/android/networking/interfaces/PerfEventListener; Lcom/linkedin/android/networking/interfaces/RequestBody;)V",
+          "arguments": [
+            {
+              "expr": "this"
+            },
+            0,
+            {
+              "expr": "parameter:arg1",
+              "type": "java.lang.String"
+            },
+            {
+              "new": "Lcom/linkedin/android/imageloader/requests/LiNetworkImageFetchRequest$ImageNetworkResponseListener;",
+              "expr": "new:Lcom/linkedin/android/imageloader/requests/LiNetworkImageFetchRequest$ImageNetworkResponseListener;",
+              "constructor_arguments": [
+                {
+                  "expr": "parameter:arg1",
+                  "type": "java.lang.String"
+                },
+                {
+                  "expr": "parameter:arg4",
+                  "type": "com.linkedin.android.imageloader.interfaces.PerfEventListener"
+                },
+                {
+                  "expr": "parameter:arg3",
+                  "type": "com.linkedin.android.imageloader.LiImageView$3"
+                },
+                {
+                  "expr": "parameter:arg2",
+                  "type": "com.linkedin.android.imageloader.LiImageDecoder"
+                }
+              ]
+            },
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "offset": 46,
+          "target": "Lcom/linkedin/android/imageloader/requests/LiNetworkImageFetchRequest;->isLiCDN(Ljava/lang/String;)Z",
+          "arguments": [
+            {
+              "expr": "parameter:arg1",
+              "type": "java.lang.String"
+            }
+          ]
+        },
+        {
+          "offset": 92,
+          "target": "Lcom/linkedin/android/imageloader/requests/LiNetworkImageFetchRequest$1;-><init>(Lcom/linkedin/android/imageloader/requests/LiNetworkImageFetchRequest;)V",
+          "arguments": [
+            {
+              "new": "Lcom/linkedin/android/imageloader/requests/LiNetworkImageFetchRequest$1;",
+              "expr": "new:Lcom/linkedin/android/imageloader/requests/LiNetworkImageFetchRequest$1;"
+            },
+            {
+              "expr": "register:v0"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "8b15c208dc492f8a",
+      "signature": "Lcom/linkedin/android/imageloader/requests/LiNetworkImageFetchRequest;->getHeaders()Landroidx/collection/ArrayMap;",
+      "owner": "Lcom/linkedin/android/imageloader/requests/LiNetworkImageFetchRequest;",
+      "name": "getHeaders",
+      "dex": "classes3.dex",
+      "parameters": [],
+      "return_type": "androidx.collection.ArrayMap",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [
+        "/"
+      ],
+      "call_evidence": [
+        {
+          "offset": 10,
+          "target": "Lcom/linkedin/android/networking/request/AbstractRequest;->getHeaders()Landroidx/collection/ArrayMap;",
+          "arguments": [
+            {
+              "expr": "this"
+            }
+          ]
+        },
+        {
+          "offset": 24,
+          "target": "Lcom/linkedin/android/networking/request/AbstractRequest;->getUrl()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "this"
+            }
+          ]
+        },
+        {
+          "offset": 32,
+          "target": "Lcom/linkedin/android/imageloader/requests/LiNetworkImageFetchRequest;->isLiCDN(Ljava/lang/String;)Z",
+          "arguments": [
+            {
+              "expr": "getUrl(this)",
+              "result_of": "Lcom/linkedin/android/networking/request/AbstractRequest;->getUrl()Ljava/lang/String;"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    }
+  ]
+}

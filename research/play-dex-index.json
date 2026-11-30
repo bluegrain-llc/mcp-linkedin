@@ -1,0 +1,44 @@
+{
+  "route_strings": {
+    "Csrf-Token": [
+      "classes.dex",
+      "classes4.dex",
+      "classes6.dex"
+    ],
+    "/voyager/api/": [
+      "classes3.dex",
+      "classes4.dex",
+      "classes5.dex"
+    ],
+    "/voyager/api/voyagerIdentityDashSalesNavigatorSaveStates/": [
+      "classes3.dex"
+    ],
+    "identity/profiles": [
+      "classes3.dex"
+    ],
+    "messaging/conversations": [
+      "classes3.dex"
+    ],
+    "*-csrf-token": [
+      "classes4.dex"
+    ],
+    "/uas/authenticate": [
+      "classes4.dex",
+      "classes5.dex"
+    ],
+    "X-RestLi-Protocol-Version": [
+      "classes4.dex",
+      "classes5.dex",
+      "classes6.dex",
+      "classes7.dex"
+    ]
+  },
+  "candidate_classes": [
+    "Lcom/linkedin/android/infra/network/NetworkClientConfigurator;",
+    "Lcom/linkedin/android/infra/shared/Routes;",
+    "Lcom/linkedin/android/messaging/MessagingRoutes;",
+    "Lcom/linkedin/android/networking/cookies/CsrfCookieHelper;",
+    "Lcom/linkedin/android/networking/cookies/LinkedInHttpCookieManager;"
+  ],
+  "note": "DEX strings are static observations, not successful endpoint requests."
+}

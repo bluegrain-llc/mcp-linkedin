@@ -1,0 +1,726 @@
+{
+  "feature": "urls",
+  "methods": [
+    {
+      "id": "40b2f48cf5a2190d",
+      "signature": "Lcom/linkedin/android/urls/UrlParserImpl;->matchersDeeplink1(Ljava/lang/String;Landroid/net/Uri;I)Landroidx/camera/video/VideoCapture$3;",
+      "owner": "Lcom/linkedin/android/urls/UrlParserImpl;",
+      "name": "matchersDeeplink1",
+      "dex": "classes6.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Landroid/net/Uri;",
+          "type": "android.net.Uri"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "I",
+          "type": "int"
+        }
+      ],
+      "return_type": "androidx.camera.video.VideoCapture$3",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 10524,
+          "target": "Lcom/linkedin/android/marketplaces/MarketplacesUrlMappingImpl;->neptuneMarketplacesServicesPagesRequestProposal(Ljava/lang/String; Ljava/lang/String;)Landroid/content/Intent;",
+          "arguments": [
+            {
+              "expr": "register:v10"
+            },
+            {
+              "expr": "getPathParam(register:v2,register:v3)",
+              "result_of": "Lcom/linkedin/android/urls/UrlParserImpl;->getPathParam(Landroid/net/Uri; I)Ljava/lang/String;"
+            },
+            {
+              "expr": "getQueryParameter(register:v2,routeToServicesPage)",
+              "result_of": "Landroid/net/Uri;->getQueryParameter(Ljava/lang/String;)Ljava/lang/String;"
+            }
+          ]
+        },
+        {
+          "offset": 11136,
+          "target": "Lcom/linkedin/android/marketplaces/MarketplacesUrlMappingImpl;->neptuneServiceMarketplaceRequestDetails(Ljava/lang/String;)Landroid/content/Intent;",
+          "arguments": [
+            {
+              "expr": "register:v10"
+            },
+            {
+              "expr": "getQueryParameter(register:v2,marketplaceRequestUrn)",
+              "result_of": "Landroid/net/Uri;->getQueryParameter(Ljava/lang/String;)Ljava/lang/String;"
+            }
+          ]
+        },
+        {
+          "offset": 11166,
+          "target": "Lcom/linkedin/android/marketplaces/MarketplacesUrlMappingImpl;->neptuneServiceMarketplaceRequestDetailsBackstack()Ljava/util/List;",
+          "arguments": [
+            {
+              "expr": "register:v10"
+            }
+          ]
+        },
+        {
+          "offset": 11234,
+          "target": "Lcom/linkedin/android/marketplaces/MarketplacesUrlMappingImpl;->neptuneMarketplacesSmpServiceRequests(Ljava/lang/String;)Landroid/content/Intent;",
+          "arguments": [
+            {
+              "expr": "register:v10"
+            },
+            {
+              "expr": "getQueryParameter(register:v2,serviceVanityName)",
+              "result_of": "Landroid/net/Uri;->getQueryParameter(Ljava/lang/String;)Ljava/lang/String;"
+            }
+          ]
+        },
+        {
+          "offset": 11270,
+          "target": "Lcom/linkedin/android/marketplaces/MarketplacesUrlMappingImpl;->neptuneMarketplacesSmpServiceRequestsBackstack()Ljava/util/ArrayList;",
+          "arguments": [
+            {
+              "expr": "register:v10"
+            }
+          ]
+        },
+        {
+          "offset": 11922,
+          "target": "Lcom/linkedin/android/marketplaces/servicemarketplace/requestforproposal/RequestForProposalBundleBuilder;->create(Ljava/lang/String; Z)Lcom/linkedin/android/marketplaces/servicemarketplace/requestforproposal/RequestForProposalBundleBuilder;",
+          "arguments": [
+            {
+              "expr": "toString(createFromTuple(fs_miniSkill,getClass(field:Lcom/linkedin/android/urls/UrlParserImpl;->marketPlacesUrlMappingInstance Lcom/linkedin/android/marketplaces/MarketplacesUrlMappingImpl;)))",
+              "result_of": "Lcom/linkedin/android/pegasus/gen/common/Urn;->toString()Ljava/lang/String;"
+            },
+            1
+          ]
+        },
+        {
+          "offset": 11944,
+          "target": "Lcom/linkedin/android/marketplaces/servicemarketplace/requestforproposal/RequestForProposalBundleBuilder;->setTrk$2(Ljava/lang/String;)V",
+          "arguments": [
+            {
+              "expr": "create(toString(createFromTuple(fs_miniSkill,getClass(field:Lcom/linkedin/android/urls/UrlParserImpl;->marketPlacesUrlMappingInstance Lcom/linkedin/android/marketplaces/MarketplacesUrlMappingImpl;))),1)",
+              "result_of": "Lcom/linkedin/android/marketplaces/servicemarketplace/requestforproposal/RequestForProposalBundleBuilder;->create(Ljava/lang/String; Z)Lcom/linkedin/android/marketplaces/servicemarketplace/requestforproposal/RequestForProposalBundleBuilder;"
+            },
+            {
+              "expr": "getQueryParameter(register:v2,trk)",
+              "result_of": "Landroid/net/Uri;->getQueryParameter(Ljava/lang/String;)Ljava/lang/String;"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "65a6a76d0e4dc163",
+      "signature": "Lcom/linkedin/android/urls/UrlParserImpl;->matchersDeeplink2(Ljava/lang/String;Landroid/net/Uri;I)Landroidx/camera/video/VideoCapture$3;",
+      "owner": "Lcom/linkedin/android/urls/UrlParserImpl;",
+      "name": "matchersDeeplink2",
+      "dex": "classes6.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Landroid/net/Uri;",
+          "type": "android.net.Uri"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "I",
+          "type": "int"
+        }
+      ],
+      "return_type": "androidx.camera.video.VideoCapture$3",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 3336,
+          "target": "Lcom/linkedin/android/marketplaces/servicemarketplace/requestforproposal/RequestForProposalBundleBuilder;->create(Ljava/lang/String; Z)Lcom/linkedin/android/marketplaces/servicemarketplace/requestforproposal/RequestForProposalBundleBuilder;",
+          "arguments": [
+            {
+              "expr": "toString(createFromTuple(serviceCategory,getClass(register:v6)))",
+              "result_of": "Lcom/linkedin/android/pegasus/gen/common/Urn;->toString()Ljava/lang/String;"
+            },
+            0
+          ]
+        },
+        {
+          "offset": 3352,
+          "target": "Lcom/linkedin/android/marketplaces/servicemarketplace/requestforproposal/RequestForProposalBundleBuilder;->setTrk$2(Ljava/lang/String;)V",
+          "arguments": [
+            {
+              "expr": "create(toString(createFromTuple(serviceCategory,getClass(register:v6))),0)",
+              "result_of": "Lcom/linkedin/android/marketplaces/servicemarketplace/requestforproposal/RequestForProposalBundleBuilder;->create(Ljava/lang/String; Z)Lcom/linkedin/android/marketplaces/servicemarketplace/requestforproposal/RequestForProposalBundleBuilder;"
+            },
+            {
+              "expr": "getQueryParameter(register:v2,register:v7)",
+              "result_of": "Landroid/net/Uri;->getQueryParameter(Ljava/lang/String;)Ljava/lang/String;"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "9bb4004beeaef4fc",
+      "signature": "Lcom/linkedin/android/urls/UrlParserImpl;->matchersDeeplink3(Ljava/lang/String;Landroid/net/Uri;I)Landroidx/camera/video/VideoCapture$3;",
+      "owner": "Lcom/linkedin/android/urls/UrlParserImpl;",
+      "name": "matchersDeeplink3",
+      "dex": "classes6.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Landroid/net/Uri;",
+          "type": "android.net.Uri"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "I",
+          "type": "int"
+        }
+      ],
+      "return_type": "androidx.camera.video.VideoCapture$3",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 16004,
+          "target": "Lcom/linkedin/android/marketplaces/MarketplacesUrlMappingImpl;->neptuneProfileVanityViewOpportunitiesServicesPagesRequestProposal(Ljava/lang/String;)Landroid/content/Intent;",
+          "arguments": [
+            {
+              "expr": "register:v11"
+            },
+            {
+              "expr": "getQueryParameter(register:v2,servicePageVanityName)",
+              "result_of": "Landroid/net/Uri;->getQueryParameter(Ljava/lang/String;)Ljava/lang/String;"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "e569c600911a823d",
+      "signature": "Lcom/linkedin/android/urls/UrlParserImpl;->matchersDeeplink4(Ljava/lang/String;Landroid/net/Uri;I)Landroidx/camera/video/VideoCapture$3;",
+      "owner": "Lcom/linkedin/android/urls/UrlParserImpl;",
+      "name": "matchersDeeplink4",
+      "dex": "classes6.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Landroid/net/Uri;",
+          "type": "android.net.Uri"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "I",
+          "type": "int"
+        }
+      ],
+      "return_type": "androidx.camera.video.VideoCapture$3",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 9924,
+          "target": "Lcom/linkedin/android/groups/GroupsUrlMappingImpl;->neptuneGroupManageRequested(Ljava/lang/String;)Landroid/content/Intent;",
+          "arguments": [
+            {
+              "expr": "register:v5"
+            },
+            {
+              "expr": "getPathParam(register:v2,register:v6)",
+              "result_of": "Lcom/linkedin/android/urls/UrlParserImpl;->getPathParam(Landroid/net/Uri; I)Ljava/lang/String;"
+            }
+          ]
+        },
+        {
+          "offset": 9942,
+          "target": "Lcom/linkedin/android/groups/GroupsUrlMappingImpl;->neptuneGroupManageRequestedBackstack()Ljava/util/List;",
+          "arguments": [
+            {
+              "expr": "register:v5"
+            }
+          ]
+        },
+        {
+          "offset": 10366,
+          "target": "Lcom/linkedin/android/groups/GroupsUrlMappingImpl;->neptuneGroupAutoRequestToJoin(Ljava/lang/String; Ljava/lang/String; Ljava/lang/String; Ljava/lang/String; Ljava/lang/String; Ljava/lang/String;)Landroid/content/Intent;",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/urls/UrlParserImpl;->groupsUrlMappingInstance Lcom/linkedin/android/groups/GroupsUrlMappingImpl;"
+            },
+            {
+              "expr": "getPathParam(register:v2,register:v9)",
+              "result_of": "Lcom/linkedin/android/urls/UrlParserImpl;->getPathParam(Landroid/net/Uri; I)Ljava/lang/String;"
+            },
+            {
+              "expr": "getQueryParameter(register:v2,validationSignature)",
+              "result_of": "Landroid/net/Uri;->getQueryParameter(Ljava/lang/String;)Ljava/lang/String;"
+            },
+            {
+              "expr": "getQueryParameter(register:v2,validTill)",
+              "result_of": "Landroid/net/Uri;->getQueryParameter(Ljava/lang/String;)Ljava/lang/String;"
+            },
+            {
+              "expr": "getQueryParameter(register:v2,register:v8)",
+              "result_of": "Landroid/net/Uri;->getQueryParameter(Ljava/lang/String;)Ljava/lang/String;"
+            },
+            {
+              "expr": "getQueryParameter(register:v2,register:v4)",
+              "result_of": "Landroid/net/Uri;->getQueryParameter(Ljava/lang/String;)Ljava/lang/String;"
+            },
+            {
+              "expr": "getQueryParameter(register:v2,register:v7)",
+              "result_of": "Landroid/net/Uri;->getQueryParameter(Ljava/lang/String;)Ljava/lang/String;"
+            }
+          ]
+        },
+        {
+          "offset": 18110,
+          "target": "Lcom/linkedin/android/marketplaces/MarketplacesUrlMappingImpl;->neptuneMarketplacesCompanyServicesPagesRequestProposal(Ljava/lang/String; Ljava/lang/String; Ljava/lang/String;)Landroid/content/Intent;",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/urls/UrlParserImpl;->marketPlacesUrlMappingInstance Lcom/linkedin/android/marketplaces/MarketplacesUrlMappingImpl;"
+            },
+            {
+              "expr": "getPathParam(register:v2,register:v3)",
+              "result_of": "Lcom/linkedin/android/urls/UrlParserImpl;->getPathParam(Landroid/net/Uri; I)Ljava/lang/String;"
+            },
+            {
+              "expr": "getQueryParameter(register:v2,routeToServicesPage)",
+              "result_of": "Landroid/net/Uri;->getQueryParameter(Ljava/lang/String;)Ljava/lang/String;"
+            },
+            {
+              "expr": "getQueryParameter(register:v2,projectId)",
+              "result_of": "Landroid/net/Uri;->getQueryParameter(Ljava/lang/String;)Ljava/lang/String;"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "bc2952a6be50a816",
+      "signature": "Lcom/linkedin/android/urls/UrlParserImpl;->matchersDeeplink5(Ljava/lang/String;Landroid/net/Uri;I)Landroidx/camera/video/VideoCapture$3;",
+      "owner": "Lcom/linkedin/android/urls/UrlParserImpl;",
+      "name": "matchersDeeplink5",
+      "dex": "classes6.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Landroid/net/Uri;",
+          "type": "android.net.Uri"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "I",
+          "type": "int"
+        }
+      ],
+      "return_type": "androidx.camera.video.VideoCapture$3",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "e6ee6e6745229e69",
+      "signature": "Lcom/linkedin/android/urls/UrlParserImpl;->matchersInApp1(Ljava/lang/String;Landroid/net/Uri;I)Landroidx/camera/video/VideoCapture$3;",
+      "owner": "Lcom/linkedin/android/urls/UrlParserImpl;",
+      "name": "matchersInApp1",
+      "dex": "classes6.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Landroid/net/Uri;",
+          "type": "android.net.Uri"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "I",
+          "type": "int"
+        }
+      ],
+      "return_type": "androidx.camera.video.VideoCapture$3",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 6706,
+          "target": "Lcom/linkedin/android/marketplaces/MarketplacesUrlMappingImpl;->neptuneMarketplacesServicesPagesRequestProposal(Ljava/lang/String; Ljava/lang/String;)Landroid/content/Intent;",
+          "arguments": [
+            {
+              "expr": "register:v11"
+            },
+            {
+              "expr": "getPathParam(register:v2,register:v5)",
+              "result_of": "Lcom/linkedin/android/urls/UrlParserImpl;->getPathParam(Landroid/net/Uri; I)Ljava/lang/String;"
+            },
+            {
+              "expr": "getQueryParameter(register:v2,routeToServicesPage)",
+              "result_of": "Landroid/net/Uri;->getQueryParameter(Ljava/lang/String;)Ljava/lang/String;"
+            }
+          ]
+        },
+        {
+          "offset": 7076,
+          "target": "Lcom/linkedin/android/marketplaces/MarketplacesUrlMappingImpl;->neptuneServiceMarketplaceRequestDetails(Ljava/lang/String;)Landroid/content/Intent;",
+          "arguments": [
+            {
+              "expr": "register:v11"
+            },
+            {
+              "expr": "getQueryParameter(register:v2,marketplaceRequestUrn)",
+              "result_of": "Landroid/net/Uri;->getQueryParameter(Ljava/lang/String;)Ljava/lang/String;"
+            }
+          ]
+        },
+        {
+          "offset": 7136,
+          "target": "Lcom/linkedin/android/marketplaces/MarketplacesUrlMappingImpl;->neptuneMarketplacesSmpServiceRequests(Ljava/lang/String;)Landroid/content/Intent;",
+          "arguments": [
+            {
+              "expr": "register:v11"
+            },
+            {
+              "expr": "getQueryParameter(register:v2,serviceVanityName)",
+              "result_of": "Landroid/net/Uri;->getQueryParameter(Ljava/lang/String;)Ljava/lang/String;"
+            }
+          ]
+        },
+        {
+          "offset": 7592,
+          "target": "Lcom/linkedin/android/marketplaces/servicemarketplace/requestforproposal/RequestForProposalBundleBuilder;->create(Ljava/lang/String; Z)Lcom/linkedin/android/marketplaces/servicemarketplace/requestforproposal/RequestForProposalBundleBuilder;",
+          "arguments": [
+            {
+              "expr": "toString(createFromTuple(fs_miniSkill,getClass(field:Lcom/linkedin/android/urls/UrlParserImpl;->marketPlacesUrlMappingInstance Lcom/linkedin/android/marketplaces/MarketplacesUrlMappingImpl;)))",
+              "result_of": "Lcom/linkedin/android/pegasus/gen/common/Urn;->toString()Ljava/lang/String;"
+            },
+            1
+          ]
+        },
+        {
+          "offset": 7608,
+          "target": "Lcom/linkedin/android/marketplaces/servicemarketplace/requestforproposal/RequestForProposalBundleBuilder;->setTrk$2(Ljava/lang/String;)V",
+          "arguments": [
+            {
+              "expr": "create(toString(createFromTuple(fs_miniSkill,getClass(field:Lcom/linkedin/android/urls/UrlParserImpl;->marketPlacesUrlMappingInstance Lcom/linkedin/android/marketplaces/MarketplacesUrlMappingImpl;))),1)",
+              "result_of": "Lcom/linkedin/android/marketplaces/servicemarketplace/requestforproposal/RequestForProposalBundleBuilder;->create(Ljava/lang/String; Z)Lcom/linkedin/android/marketplaces/servicemarketplace/requestforproposal/RequestForProposalBundleBuilder;"
+            },
+            {
+              "expr": "getQueryParameter(register:v2,register:v7)",
+              "result_of": "Landroid/net/Uri;->getQueryParameter(Ljava/lang/String;)Ljava/lang/String;"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "19650d836d49f5ed",
+      "signature": "Lcom/linkedin/android/urls/UrlParserImpl;->matchersInApp2(Ljava/lang/String;Landroid/net/Uri;I)Landroidx/camera/video/VideoCapture$3;",
+      "owner": "Lcom/linkedin/android/urls/UrlParserImpl;",
+      "name": "matchersInApp2",
+      "dex": "classes6.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Landroid/net/Uri;",
+          "type": "android.net.Uri"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "I",
+          "type": "int"
+        }
+      ],
+      "return_type": "androidx.camera.video.VideoCapture$3",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 2118,
+          "target": "Lcom/linkedin/android/marketplaces/servicemarketplace/requestforproposal/RequestForProposalBundleBuilder;->create(Ljava/lang/String; Z)Lcom/linkedin/android/marketplaces/servicemarketplace/requestforproposal/RequestForProposalBundleBuilder;",
+          "arguments": [
+            {
+              "expr": "toString(createFromTuple(serviceCategory,getClass(register:v5)))",
+              "result_of": "Lcom/linkedin/android/pegasus/gen/common/Urn;->toString()Ljava/lang/String;"
+            },
+            0
+          ]
+        },
+        {
+          "offset": 2134,
+          "target": "Lcom/linkedin/android/marketplaces/servicemarketplace/requestforproposal/RequestForProposalBundleBuilder;->setTrk$2(Ljava/lang/String;)V",
+          "arguments": [
+            {
+              "expr": "create(toString(createFromTuple(serviceCategory,getClass(register:v5))),0)",
+              "result_of": "Lcom/linkedin/android/marketplaces/servicemarketplace/requestforproposal/RequestForProposalBundleBuilder;->create(Ljava/lang/String; Z)Lcom/linkedin/android/marketplaces/servicemarketplace/requestforproposal/RequestForProposalBundleBuilder;"
+            },
+            {
+              "expr": "getQueryParameter(register:v2,register:v6)",
+              "result_of": "Landroid/net/Uri;->getQueryParameter(Ljava/lang/String;)Ljava/lang/String;"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "c183922155bd412a",
+      "signature": "Lcom/linkedin/android/urls/UrlParserImpl;->matchersInApp3(Ljava/lang/String;Landroid/net/Uri;I)Landroidx/camera/video/VideoCapture$3;",
+      "owner": "Lcom/linkedin/android/urls/UrlParserImpl;",
+      "name": "matchersInApp3",
+      "dex": "classes6.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Landroid/net/Uri;",
+          "type": "android.net.Uri"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "I",
+          "type": "int"
+        }
+      ],
+      "return_type": "androidx.camera.video.VideoCapture$3",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 9932,
+          "target": "Lcom/linkedin/android/marketplaces/MarketplacesUrlMappingImpl;->neptuneProfileVanityViewOpportunitiesServicesPagesRequestProposal(Ljava/lang/String;)Landroid/content/Intent;",
+          "arguments": [
+            {
+              "expr": "register:v9"
+            },
+            {
+              "expr": "getQueryParameter(register:v2,servicePageVanityName)",
+              "result_of": "Landroid/net/Uri;->getQueryParameter(Ljava/lang/String;)Ljava/lang/String;"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "b1bd66326c495c3d",
+      "signature": "Lcom/linkedin/android/urls/UrlParserImpl;->matchersInApp4(Ljava/lang/String;Landroid/net/Uri;I)Landroidx/camera/video/VideoCapture$3;",
+      "owner": "Lcom/linkedin/android/urls/UrlParserImpl;",
+      "name": "matchersInApp4",
+      "dex": "classes6.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Landroid/net/Uri;",
+          "type": "android.net.Uri"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "I",
+          "type": "int"
+        }
+      ],
+      "return_type": "androidx.camera.video.VideoCapture$3",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 6238,
+          "target": "Lcom/linkedin/android/groups/GroupsUrlMappingImpl;->neptuneGroupManageRequested(Ljava/lang/String;)Landroid/content/Intent;",
+          "arguments": [
+            {
+              "expr": "register:v4"
+            },
+            {
+              "expr": "getPathParam(register:v2,register:v5)",
+              "result_of": "Lcom/linkedin/android/urls/UrlParserImpl;->getPathParam(Landroid/net/Uri; I)Ljava/lang/String;"
+            }
+          ]
+        },
+        {
+          "offset": 6528,
+          "target": "Lcom/linkedin/android/groups/GroupsUrlMappingImpl;->neptuneGroupAutoRequestToJoin(Ljava/lang/String; Ljava/lang/String; Ljava/lang/String; Ljava/lang/String; Ljava/lang/String; Ljava/lang/String;)Landroid/content/Intent;",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/urls/UrlParserImpl;->groupsUrlMappingInstance Lcom/linkedin/android/groups/GroupsUrlMappingImpl;"
+            },
+            {
+              "expr": "getPathParam(register:v2,register:v12)",
+              "result_of": "Lcom/linkedin/android/urls/UrlParserImpl;->getPathParam(Landroid/net/Uri; I)Ljava/lang/String;"
+            },
+            {
+              "expr": "getQueryParameter(register:v2,validationSignature)",
+              "result_of": "Landroid/net/Uri;->getQueryParameter(Ljava/lang/String;)Ljava/lang/String;"
+            },
+            {
+              "expr": "getQueryParameter(register:v2,validTill)",
+              "result_of": "Landroid/net/Uri;->getQueryParameter(Ljava/lang/String;)Ljava/lang/String;"
+            },
+            {
+              "expr": "getQueryParameter(register:v2,register:v8)",
+              "result_of": "Landroid/net/Uri;->getQueryParameter(Ljava/lang/String;)Ljava/lang/String;"
+            },
+            {
+              "expr": "getQueryParameter(register:v2,register:v6)",
+              "result_of": "Landroid/net/Uri;->getQueryParameter(Ljava/lang/String;)Ljava/lang/String;"
+            },
+            {
+              "expr": "getQueryParameter(register:v2,register:v7)",
+              "result_of": "Landroid/net/Uri;->getQueryParameter(Ljava/lang/String;)Ljava/lang/String;"
+            }
+          ]
+        },
+        {
+          "offset": 11232,
+          "target": "Lcom/linkedin/android/marketplaces/MarketplacesUrlMappingImpl;->neptuneMarketplacesCompanyServicesPagesRequestProposal(Ljava/lang/String; Ljava/lang/String; Ljava/lang/String;)Landroid/content/Intent;",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/urls/UrlParserImpl;->marketPlacesUrlMappingInstance Lcom/linkedin/android/marketplaces/MarketplacesUrlMappingImpl;"
+            },
+            {
+              "expr": "getPathParam(register:v2,register:v3)",
+              "result_of": "Lcom/linkedin/android/urls/UrlParserImpl;->getPathParam(Landroid/net/Uri; I)Ljava/lang/String;"
+            },
+            {
+              "expr": "getQueryParameter(register:v2,routeToServicesPage)",
+              "result_of": "Landroid/net/Uri;->getQueryParameter(Ljava/lang/String;)Ljava/lang/String;"
+            },
+            {
+              "expr": "getQueryParameter(register:v2,projectId)",
+              "result_of": "Landroid/net/Uri;->getQueryParameter(Ljava/lang/String;)Ljava/lang/String;"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "1aeabe126cd2728d",
+      "signature": "Lcom/linkedin/android/urls/UrlParserImpl;->matchersInApp5(Ljava/lang/String;Landroid/net/Uri;I)Landroidx/camera/video/VideoCapture$3;",
+      "owner": "Lcom/linkedin/android/urls/UrlParserImpl;",
+      "name": "matchersInApp5",
+      "dex": "classes6.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Landroid/net/Uri;",
+          "type": "android.net.Uri"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "I",
+          "type": "int"
+        }
+      ],
+      "return_type": "androidx.camera.video.VideoCapture$3",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    }
+  ]
+}

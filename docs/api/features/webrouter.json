@@ -1,0 +1,255 @@
+{
+  "feature": "webrouter",
+  "methods": [
+    {
+      "id": "3e381b84a5ff32cd",
+      "signature": "Lcom/linkedin/android/webrouter/core/Request;->add(Lcom/linkedin/android/networking/request/AbstractRequest;)V",
+      "owner": "Lcom/linkedin/android/webrouter/core/Request;",
+      "name": "add",
+      "dex": "classes5.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/networking/request/AbstractRequest;",
+          "type": "com.linkedin.android.networking.request.AbstractRequest"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 0,
+          "target": "Lcom/linkedin/android/networking/request/AbstractRequest;->getBody()Lcom/linkedin/android/networking/interfaces/RequestBody;",
+          "arguments": [
+            {
+              "expr": "parameter:arg0",
+              "type": "com.linkedin.android.networking.request.AbstractRequest"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "79a1c95158a99a9f",
+      "signature": "Lcom/linkedin/android/webrouter/core/Request;->configureUrlConnection(Ljava/net/HttpURLConnection;Lcom/linkedin/android/networking/request/AbstractRequest;Ljava/util/LinkedHashMap;)V",
+      "owner": "Lcom/linkedin/android/webrouter/core/Request;",
+      "name": "configureUrlConnection",
+      "dex": "classes5.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Ljava/net/HttpURLConnection;",
+          "type": "java.net.HttpURLConnection"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Lcom/linkedin/android/networking/request/AbstractRequest;",
+          "type": "com.linkedin.android.networking.request.AbstractRequest"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "Ljava/util/LinkedHashMap;",
+          "type": "java.util.LinkedHashMap"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 16,
+          "target": "Lcom/linkedin/android/networking/request/AbstractRequest;->getMethod()I",
+          "arguments": [
+            {
+              "expr": "parameter:arg1",
+              "type": "com.linkedin.android.networking.request.AbstractRequest"
+            }
+          ]
+        },
+        {
+          "offset": 38,
+          "target": "Ljava/net/HttpURLConnection;->setRequestMethod(Ljava/lang/String;)V",
+          "arguments": [
+            {
+              "expr": "register:v3"
+            },
+            {
+              "expr": "register:v0"
+            }
+          ]
+        },
+        {
+          "offset": 108,
+          "target": "Ljava/net/URLConnection;->addRequestProperty(Ljava/lang/String; Ljava/lang/String;)V",
+          "arguments": [
+            {
+              "expr": "register:v3"
+            },
+            {
+              "expr": "getKey(next(register:v5))",
+              "result_of": "Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;"
+            },
+            {
+              "expr": "getValue(next(register:v5))",
+              "result_of": "Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;"
+            }
+          ]
+        },
+        {
+          "offset": 116,
+          "target": "Lcom/linkedin/android/networking/request/AbstractRequest;->getBody()Lcom/linkedin/android/networking/interfaces/RequestBody;",
+          "arguments": [
+            {
+              "expr": "register:v4"
+            }
+          ]
+        },
+        {
+          "offset": 128,
+          "target": "Lcom/linkedin/android/networking/interfaces/RequestBody;->getContentLength()J",
+          "arguments": [
+            {
+              "expr": "register:v5"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "2a1792a3feecc809",
+      "signature": "Lcom/linkedin/android/webrouter/core/Request;->createRequestHeaders(Lcom/linkedin/android/networking/request/AbstractRequest;)Ljava/util/LinkedHashMap;",
+      "owner": "Lcom/linkedin/android/webrouter/core/Request;",
+      "name": "createRequestHeaders",
+      "dex": "classes5.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/networking/request/AbstractRequest;",
+          "type": "com.linkedin.android.networking.request.AbstractRequest"
+        }
+      ],
+      "return_type": "java.util.LinkedHashMap",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 72,
+          "target": "Lcom/linkedin/android/networking/request/AbstractRequest;->getBody()Lcom/linkedin/android/networking/interfaces/RequestBody;",
+          "arguments": [
+            {
+              "expr": "register:v5"
+            }
+          ]
+        },
+        {
+          "offset": 84,
+          "target": "Lcom/linkedin/android/networking/interfaces/RequestBody;->getType()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "register:v4"
+            }
+          ]
+        },
+        {
+          "offset": 112,
+          "target": "Lcom/linkedin/android/networking/interfaces/RequestBody;->getContentLength()J",
+          "arguments": [
+            {
+              "expr": "register:v4"
+            }
+          ]
+        },
+        {
+          "offset": 158,
+          "target": "Lcom/linkedin/android/networking/request/AbstractRequest;->getHeaders()Landroidx/collection/ArrayMap;",
+          "arguments": [
+            {
+              "expr": "register:v5"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "62d06b9e4418fc57",
+      "signature": "Lcom/linkedin/android/webrouter/core/Request;->onErrorResponse(Ljava/lang/Exception;Ljava/lang/String;Ljava/lang/Object;)V",
+      "owner": "Lcom/linkedin/android/webrouter/core/Request;",
+      "name": "onErrorResponse",
+      "dex": "classes5.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Ljava/lang/Exception;",
+          "type": "java.lang.Exception"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "Ljava/lang/Object;",
+          "type": "java.lang.Object"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [
+        "https://media.licdn.com/media/AAYABATzAAwAAQAAAAAAAYsKpcOPeootSaGMkBzYpm8zpQ.png"
+      ],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "435fac974781b962",
+      "signature": "Lcom/linkedin/android/webrouter/customtabs/impl/CustomTabPackageHelper;->getPackageNameToUse(Landroid/app/Application;)Ljava/lang/String;",
+      "owner": "Lcom/linkedin/android/webrouter/customtabs/impl/CustomTabPackageHelper;",
+      "name": "getPackageNameToUse",
+      "dex": "classes4.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Landroid/app/Application;",
+          "type": "android.app.Application"
+        }
+      ],
+      "return_type": "java.lang.String",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [
+        "http://www.example.com"
+      ],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    }
+  ]
+}

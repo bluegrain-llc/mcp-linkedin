@@ -1,0 +1,34 @@
+{
+  "feature": "architecture",
+  "methods": [
+    {
+      "id": "dc1a00f26bf9ed96",
+      "signature": "Lcom/linkedin/android/architecture/flow/ArgumentFlowImpl;->collectSafely(Lkotlinx/coroutines/flow/internal/SafeCollector;Lkotlinx/coroutines/flow/AbstractFlow$collect$1;)Ljava/lang/Object;",
+      "owner": "Lcom/linkedin/android/architecture/flow/ArgumentFlowImpl;",
+      "name": "collectSafely",
+      "dex": "classes5.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lkotlinx/coroutines/flow/internal/SafeCollector;",
+          "type": "kotlinx.coroutines.flow.internal.SafeCollector"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Lkotlinx/coroutines/flow/AbstractFlow$collect$1;",
+          "type": "kotlinx.coroutines.flow.AbstractFlow$collect$1"
+        }
+      ],
+      "return_type": "java.lang.Object",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    }
+  ]
+}

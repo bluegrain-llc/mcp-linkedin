@@ -1,0 +1,120 @@
+{
+  "feature": "tos",
+  "methods": [
+    {
+      "id": "7d64d6b033b154cf",
+      "signature": "Lcom/linkedin/android/tos/LiTermsOfService;->reportEventToServer(Ljava/lang/String;)V",
+      "owner": "Lcom/linkedin/android/tos/LiTermsOfService;",
+      "name": "reportEventToServer",
+      "dex": "classes4.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 166,
+          "target": "Lcom/linkedin/android/networking/request/RequestDelegateBuilder;->create()Lcom/linkedin/android/networking/request/RequestDelegateBuilder;",
+          "arguments": []
+        },
+        {
+          "offset": 190,
+          "target": "Lcom/linkedin/android/networking/request/LinkedInRequestBodyFactory$ByteArrayRequestBody;-><init>(Ljava/lang/String; Z [B)V",
+          "arguments": [
+            {
+              "new": "Lcom/linkedin/android/networking/request/LinkedInRequestBodyFactory$ByteArrayRequestBody;",
+              "expr": "new:Lcom/linkedin/android/networking/request/LinkedInRequestBodyFactory$ByteArrayRequestBody;"
+            },
+            0,
+            0,
+            {
+              "expr": "getBytes(toString(new:Ljava/lang/StringBuilder; + readCsrfOrCreateIfNull(field:Lcom/linkedin/android/networking/LinkedInNetwork;->linkedInHttpCookieManager Lcom/linkedin/android/networking/cookies/LinkedInHttpCookieManager;,create(getBaseUrl(field:Lcom/linkedin/android/infra/tos/ToSHttpNetwork;->sharedPrefer)",
+              "result_of": "Ljava/lang/String;->getBytes()[B"
+            }
+          ]
+        },
+        {
+          "offset": 236,
+          "target": "Lcom/linkedin/android/networking/interfaces/RequestFactory;->getAbsoluteRequest(I Ljava/lang/String; Lcom/linkedin/android/networking/interfaces/ResponseListener; Landroid/content/Context; Lcom/linkedin/android/networking/interfaces/RequestDelegate;)Lcom/linkedin/android/networking/request/AbstractRequest;",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/infra/tos/ToSHttpNetwork;->requestFactory Ljava/lang/Object;"
+            },
+            1,
+            {
+              "expr": "concat(getText(field:Lcom/linkedin/android/tos/LiTermsOfService;->mHost I),register:v10)",
+              "result_of": "Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;"
+            },
+            {
+              "new": "Lcom/google/mlkit/vision/text/internal/zzr;",
+              "expr": "new:Lcom/google/mlkit/vision/text/internal/zzr;",
+              "constructor_arguments": [
+                {
+                  "new": "Lio/grpc/Attributes$Key;",
+                  "expr": "new:Lio/grpc/Attributes$Key;",
+                  "constructor_arguments": [
+                    {
+                      "expr": "concat(getText(field:Lcom/linkedin/android/tos/LiTermsOfService;->mHost I),register:v10)",
+                      "result_of": "Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;"
+                    },
+                    6
+                  ]
+                },
+                25
+              ]
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/infra/tos/ToSHttpNetwork;->appContext Ljava/lang/Object;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/networking/request/RequestDelegateBuilder;->requestDelegate Lcom/linkedin/android/networking/request/DefaultRequestDelegate;"
+            }
+          ]
+        },
+        {
+          "offset": 260,
+          "target": "Lcom/linkedin/android/networking/LinkedInNetwork;->performRequestAsync(Lcom/linkedin/android/networking/request/AbstractRequest;)V",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/networking/NetworkClient;->network Lcom/linkedin/android/networking/LinkedInNetwork;"
+            },
+            {
+              "expr": "getAbsoluteRequest(field:Lcom/linkedin/android/infra/tos/ToSHttpNetwork;->requestFactory Ljava/lang/Object;,1,concat(getText(field:Lcom/linkedin/android/tos/LiTermsOfService;->mHost I),register:v10),new:Lcom/google/mlkit/vision/text/internal/zzr;,field:Lcom/linkedin/android/infra/tos/ToSHttpNetwork;->appContext Ljava/lang/Object;,field:Lcom/linkedin/android/networking/request/RequestDelegateBuilde",
+              "result_of": "Lcom/linkedin/android/networking/interfaces/RequestFactory;->getAbsoluteRequest(I Ljava/lang/String; Lcom/linkedin/android/networking/interfaces/ResponseListener; Landroid/content/Context; Lcom/linkedin/android/networking/interfaces/RequestDelegate;)Lcom/linkedin/android/networking/request/AbstractRequest;"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "5687cc1cd93396fa",
+      "signature": "Lcom/linkedin/android/tos/endpoint/PolicyHeaders;-><clinit>()V",
+      "owner": "Lcom/linkedin/android/tos/endpoint/PolicyHeaders;",
+      "name": "<clinit>",
+      "dex": "classes4.dex",
+      "parameters": [],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "feature": "util",
+  "methods": [
+    {
+      "id": "551c5b057b3f3343",
+      "signature": "Lcom/linkedin/android/util/PSettingsUtil;->getAdditionalHeaders(Ljava/lang/String;)Landroidx/collection/ArrayMap;",
+      "owner": "Lcom/linkedin/android/util/PSettingsUtil;",
+      "name": "getAdditionalHeaders",
+      "dex": "classes3.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        }
+      ],
+      "return_type": "androidx.collection.ArrayMap",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    }
+  ]
+}

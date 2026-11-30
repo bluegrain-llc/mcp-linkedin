@@ -1,0 +1,679 @@
+{
+  "declared_methods": 398867,
+  "first_party_or_proto_methods": 278748,
+  "network_candidates": 4280,
+  "central_routes": 387,
+  "query_ids": 884,
+  "resolved_graphql_variants": 587,
+  "model_declarations": 14758,
+  "header_assignments": 101,
+  "grpc_routes": 9,
+  "feature_catalogs": [
+    {
+      "feature": "ConfirmEmailAddress",
+      "methods": 2,
+      "reference": "features/ConfirmEmailAddress.md",
+      "data": "features/ConfirmEmailAddress.json"
+    },
+    {
+      "feature": "ads",
+      "methods": 31,
+      "reference": "features/ads.md",
+      "data": "features/ads.json"
+    },
+    {
+      "feature": "antiabuse",
+      "methods": 3,
+      "reference": "features/antiabuse.md",
+      "data": "features/antiabuse.json"
+    },
+    {
+      "feature": "app",
+      "methods": 41,
+      "reference": "features/app.md",
+      "data": "features/app.json"
+    },
+    {
+      "feature": "appactivations",
+      "methods": 1,
+      "reference": "features/appactivations.md",
+      "data": "features/appactivations.json"
+    },
+    {
+      "feature": "architecture",
+      "methods": 1,
+      "reference": "features/architecture.md",
+      "data": "features/architecture.json"
+    },
+    {
+      "feature": "assessments",
+      "methods": 22,
+      "reference": "features/assessments.md",
+      "data": "features/assessments.json"
+    },
+    {
+      "feature": "bionic",
+      "methods": 6,
+      "reference": "features/bionic.md",
+      "data": "features/bionic.json"
+    },
+    {
+      "feature": "careers",
+      "methods": 204,
+      "reference": "features/careers.md",
+      "data": "features/careers.json"
+    },
+    {
+      "feature": "challenge",
+      "methods": 2,
+      "reference": "features/challenge.md",
+      "data": "features/challenge.json"
+    },
+    {
+      "feature": "coach",
+      "methods": 105,
+      "reference": "features/coach.md",
+      "data": "features/coach.json"
+    },
+    {
+      "feature": "consent",
+      "methods": 5,
+      "reference": "features/consent.md",
+      "data": "features/consent.json"
+    },
+    {
+      "feature": "consentexperience",
+      "methods": 7,
+      "reference": "features/consentexperience.md",
+      "data": "features/consentexperience.json"
+    },
+    {
+      "feature": "consistency",
+      "methods": 2,
+      "reference": "features/consistency.md",
+      "data": "features/consistency.json"
+    },
+    {
+      "feature": "contentexperience",
+      "methods": 2,
+      "reference": "features/contentexperience.md",
+      "data": "features/contentexperience.json"
+    },
+    {
+      "feature": "conversations",
+      "methods": 74,
+      "reference": "features/conversations.md",
+      "data": "features/conversations.json"
+    },
+    {
+      "feature": "creator",
+      "methods": 34,
+      "reference": "features/creator.md",
+      "data": "features/creator.json"
+    },
+    {
+      "feature": "creatoranalytics",
+      "methods": 5,
+      "reference": "features/creatoranalytics.md",
+      "data": "features/creatoranalytics.json"
+    },
+    {
+      "feature": "cropphotoview",
+      "methods": 1,
+      "reference": "features/cropphotoview.md",
+      "data": "features/cropphotoview.json"
+    },
+    {
+      "feature": "datamanager",
+      "methods": 170,
+      "reference": "features/datamanager.md",
+      "data": "features/datamanager.json"
+    },
+    {
+      "feature": "deeplink",
+      "methods": 4,
+      "reference": "features/deeplink.md",
+      "data": "features/deeplink.json"
+    },
+    {
+      "feature": "dev",
+      "methods": 13,
+      "reference": "features/dev.md",
+      "data": "features/dev.json"
+    },
+    {
+      "feature": "developer",
+      "methods": 1,
+      "reference": "features/developer.md",
+      "data": "features/developer.json"
+    },
+    {
+      "feature": "directcalling",
+      "methods": 1,
+      "reference": "features/directcalling.md",
+      "data": "features/directcalling.json"
+    },
+    {
+      "feature": "diskusage",
+      "methods": 1,
+      "reference": "features/diskusage.md",
+      "data": "features/diskusage.json"
+    },
+    {
+      "feature": "documentviewer",
+      "methods": 12,
+      "reference": "features/documentviewer.md",
+      "data": "features/documentviewer.json"
+    },
+    {
+      "feature": "entities",
+      "methods": 5,
+      "reference": "features/entities.md",
+      "data": "features/entities.json"
+    },
+    {
+      "feature": "events",
+      "methods": 74,
+      "reference": "features/events.md",
+      "data": "features/events.json"
+    },
+    {
+      "feature": "featuremonitoring",
+      "methods": 27,
+      "reference": "features/featuremonitoring.md",
+      "data": "features/featuremonitoring.json"
+    },
+    {
+      "feature": "feed",
+      "methods": 166,
+      "reference": "features/feed.md",
+      "data": "features/feed.json"
+    },
+    {
+      "feature": "fission",
+      "methods": 8,
+      "reference": "features/fission.md",
+      "data": "features/fission.json"
+    },
+    {
+      "feature": "flow",
+      "methods": 1,
+      "reference": "features/flow.md",
+      "data": "features/flow.json"
+    },
+    {
+      "feature": "forms",
+      "methods": 51,
+      "reference": "features/forms.md",
+      "data": "features/forms.json"
+    },
+    {
+      "feature": "frametracker",
+      "methods": 1,
+      "reference": "features/frametracker.md",
+      "data": "features/frametracker.json"
+    },
+    {
+      "feature": "gdprnotice",
+      "methods": 6,
+      "reference": "features/gdprnotice.md",
+      "data": "features/gdprnotice.json"
+    },
+    {
+      "feature": "gen",
+      "methods": 3,
+      "reference": "features/gen.md",
+      "data": "features/gen.json"
+    },
+    {
+      "feature": "graphqldatamanager",
+      "methods": 27,
+      "reference": "features/graphqldatamanager.md",
+      "data": "features/graphqldatamanager.json"
+    },
+    {
+      "feature": "groups",
+      "methods": 50,
+      "reference": "features/groups.md",
+      "data": "features/groups.json"
+    },
+    {
+      "feature": "growth",
+      "methods": 98,
+      "reference": "features/growth.md",
+      "data": "features/growth.json"
+    },
+    {
+      "feature": "guide",
+      "methods": 53,
+      "reference": "features/guide.md",
+      "data": "features/guide.json"
+    },
+    {
+      "feature": "health",
+      "methods": 2,
+      "reference": "features/health.md",
+      "data": "features/health.json"
+    },
+    {
+      "feature": "hiring",
+      "methods": 174,
+      "reference": "features/hiring.md",
+      "data": "features/hiring.json"
+    },
+    {
+      "feature": "home",
+      "methods": 12,
+      "reference": "features/home.md",
+      "data": "features/home.json"
+    },
+    {
+      "feature": "identity",
+      "methods": 2,
+      "reference": "features/identity.md",
+      "data": "features/identity.json"
+    },
+    {
+      "feature": "image",
+      "methods": 1,
+      "reference": "features/image.md",
+      "data": "features/image.json"
+    },
+    {
+      "feature": "imageloader",
+      "methods": 9,
+      "reference": "features/imageloader.md",
+      "data": "features/imageloader.json"
+    },
+    {
+      "feature": "infra",
+      "methods": 725,
+      "reference": "features/infra.md",
+      "data": "features/infra.json"
+    },
+    {
+      "feature": "internal",
+      "methods": 2,
+      "reference": "features/internal.md",
+      "data": "features/internal.json"
+    },
+    {
+      "feature": "internalmobility",
+      "methods": 2,
+      "reference": "features/internalmobility.md",
+      "data": "features/internalmobility.json"
+    },
+    {
+      "feature": "l2m",
+      "methods": 2,
+      "reference": "features/l2m.md",
+      "data": "features/l2m.json"
+    },
+    {
+      "feature": "landingpages",
+      "methods": 7,
+      "reference": "features/landingpages.md",
+      "data": "features/landingpages.json"
+    },
+    {
+      "feature": "lcp",
+      "methods": 8,
+      "reference": "features/lcp.md",
+      "data": "features/lcp.json"
+    },
+    {
+      "feature": "learning",
+      "methods": 79,
+      "reference": "features/learning.md",
+      "data": "features/learning.json"
+    },
+    {
+      "feature": "liauthlib",
+      "methods": 39,
+      "reference": "features/liauthlib.md",
+      "data": "features/liauthlib.json"
+    },
+    {
+      "feature": "libra",
+      "methods": 1,
+      "reference": "features/libra.md",
+      "data": "features/libra.json"
+    },
+    {
+      "feature": "lieventobservability",
+      "methods": 4,
+      "reference": "features/lieventobservability.md",
+      "data": "features/lieventobservability.json"
+    },
+    {
+      "feature": "litr",
+      "methods": 3,
+      "reference": "features/litr.md",
+      "data": "features/litr.json"
+    },
+    {
+      "feature": "litrackingcomponents",
+      "methods": 5,
+      "reference": "features/litrackingcomponents.md",
+      "data": "features/litrackingcomponents.json"
+    },
+    {
+      "feature": "litrackinggrpc",
+      "methods": 9,
+      "reference": "features/litrackinggrpc.md",
+      "data": "features/litrackinggrpc.json"
+    },
+    {
+      "feature": "litrackinglib",
+      "methods": 4,
+      "reference": "features/litrackinglib.md",
+      "data": "features/litrackinglib.json"
+    },
+    {
+      "feature": "live",
+      "methods": 22,
+      "reference": "features/live.md",
+      "data": "features/live.json"
+    },
+    {
+      "feature": "lixclient",
+      "methods": 8,
+      "reference": "features/lixclient.md",
+      "data": "features/lixclient.json"
+    },
+    {
+      "feature": "marketplaces",
+      "methods": 75,
+      "reference": "features/marketplaces.md",
+      "data": "features/marketplaces.json"
+    },
+    {
+      "feature": "media",
+      "methods": 136,
+      "reference": "features/media.md",
+      "data": "features/media.json"
+    },
+    {
+      "feature": "messaging",
+      "methods": 152,
+      "reference": "features/messaging.md",
+      "data": "features/messaging.json"
+    },
+    {
+      "feature": "messenger",
+      "methods": 36,
+      "reference": "features/messenger.md",
+      "data": "features/messenger.json"
+    },
+    {
+      "feature": "mocks",
+      "methods": 3,
+      "reference": "features/mocks.md",
+      "data": "features/mocks.json"
+    },
+    {
+      "feature": "mynetwork",
+      "methods": 107,
+      "reference": "features/mynetwork.md",
+      "data": "features/mynetwork.json"
+    },
+    {
+      "feature": "nav",
+      "methods": 2,
+      "reference": "features/nav.md",
+      "data": "features/nav.json"
+    },
+    {
+      "feature": "networking",
+      "methods": 108,
+      "reference": "features/networking.md",
+      "data": "features/networking.json"
+    },
+    {
+      "feature": "news",
+      "methods": 17,
+      "reference": "features/news.md",
+      "data": "features/news.json"
+    },
+    {
+      "feature": "notifications",
+      "methods": 59,
+      "reference": "features/notifications.md",
+      "data": "features/notifications.json"
+    },
+    {
+      "feature": "onboarding",
+      "methods": 7,
+      "reference": "features/onboarding.md",
+      "data": "features/onboarding.json"
+    },
+    {
+      "feature": "opentelemetry",
+      "methods": 1,
+      "reference": "features/opentelemetry.md",
+      "data": "features/opentelemetry.json"
+    },
+    {
+      "feature": "pages",
+      "methods": 284,
+      "reference": "features/pages.md",
+      "data": "features/pages.json"
+    },
+    {
+      "feature": "paymentslibrary",
+      "methods": 2,
+      "reference": "features/paymentslibrary.md",
+      "data": "features/paymentslibrary.json"
+    },
+    {
+      "feature": "pegasus",
+      "methods": 4,
+      "reference": "features/pegasus.md",
+      "data": "features/pegasus.json"
+    },
+    {
+      "feature": "pem",
+      "methods": 19,
+      "reference": "features/pem.md",
+      "data": "features/pem.json"
+    },
+    {
+      "feature": "premium",
+      "methods": 134,
+      "reference": "features/premium.md",
+      "data": "features/premium.json"
+    },
+    {
+      "feature": "profile",
+      "methods": 281,
+      "reference": "features/profile.md",
+      "data": "features/profile.json"
+    },
+    {
+      "feature": "promo",
+      "methods": 8,
+      "reference": "features/promo.md",
+      "data": "features/promo.json"
+    },
+    {
+      "feature": "props",
+      "methods": 44,
+      "reference": "features/props.md",
+      "data": "features/props.json"
+    },
+    {
+      "feature": "protobuf",
+      "methods": 3,
+      "reference": "features/protobuf.md",
+      "data": "features/protobuf.json"
+    },
+    {
+      "feature": "publishing",
+      "methods": 31,
+      "reference": "features/publishing.md",
+      "data": "features/publishing.json"
+    },
+    {
+      "feature": "qrcode",
+      "methods": 2,
+      "reference": "features/qrcode.md",
+      "data": "features/qrcode.json"
+    },
+    {
+      "feature": "realtime",
+      "methods": 12,
+      "reference": "features/realtime.md",
+      "data": "features/realtime.json"
+    },
+    {
+      "feature": "revenue",
+      "methods": 19,
+      "reference": "features/revenue.md",
+      "data": "features/revenue.json"
+    },
+    {
+      "feature": "rumclient",
+      "methods": 6,
+      "reference": "features/rumclient.md",
+      "data": "features/rumclient.json"
+    },
+    {
+      "feature": "sdui",
+      "methods": 11,
+      "reference": "features/sdui.md",
+      "data": "features/sdui.json"
+    },
+    {
+      "feature": "search",
+      "methods": 60,
+      "reference": "features/search.md",
+      "data": "features/search.json"
+    },
+    {
+      "feature": "segment",
+      "methods": 1,
+      "reference": "features/segment.md",
+      "data": "features/segment.json"
+    },
+    {
+      "feature": "semaphore",
+      "methods": 11,
+      "reference": "features/semaphore.md",
+      "data": "features/semaphore.json"
+    },
+    {
+      "feature": "settings",
+      "methods": 19,
+      "reference": "features/settings.md",
+      "data": "features/settings.json"
+    },
+    {
+      "feature": "shaky",
+      "methods": 1,
+      "reference": "features/shaky.md",
+      "data": "features/shaky.json"
+    },
+    {
+      "feature": "sharing",
+      "methods": 51,
+      "reference": "features/sharing.md",
+      "data": "features/sharing.json"
+    },
+    {
+      "feature": "skills",
+      "methods": 2,
+      "reference": "features/skills.md",
+      "data": "features/skills.json"
+    },
+    {
+      "feature": "spyglass",
+      "methods": 1,
+      "reference": "features/spyglass.md",
+      "data": "features/spyglass.json"
+    },
+    {
+      "feature": "symbols",
+      "methods": 18,
+      "reference": "features/symbols.md",
+      "data": "features/symbols.json"
+    },
+    {
+      "feature": "tos",
+      "methods": 2,
+      "reference": "features/tos.md",
+      "data": "features/tos.json"
+    },
+    {
+      "feature": "tracer",
+      "methods": 3,
+      "reference": "features/tracer.md",
+      "data": "features/tracer.json"
+    },
+    {
+      "feature": "tracking",
+      "methods": 9,
+      "reference": "features/tracking.md",
+      "data": "features/tracking.json"
+    },
+    {
+      "feature": "trust",
+      "methods": 8,
+      "reference": "features/trust.md",
+      "data": "features/trust.json"
+    },
+    {
+      "feature": "typeahead",
+      "methods": 38,
+      "reference": "features/typeahead.md",
+      "data": "features/typeahead.json"
+    },
+    {
+      "feature": "upload",
+      "methods": 19,
+      "reference": "features/upload.md",
+      "data": "features/upload.json"
+    },
+    {
+      "feature": "urls",
+      "methods": 10,
+      "reference": "features/urls.md",
+      "data": "features/urls.json"
+    },
+    {
+      "feature": "util",
+      "methods": 1,
+      "reference": "features/util.md",
+      "data": "features/util.json"
+    },
+    {
+      "feature": "verification",
+      "methods": 11,
+      "reference": "features/verification.md",
+      "data": "features/verification.json"
+    },
+    {
+      "feature": "video",
+      "methods": 3,
+      "reference": "features/video.md",
+      "data": "features/video.json"
+    },
+    {
+      "feature": "view",
+      "methods": 3,
+      "reference": "features/view.md",
+      "data": "features/view.json"
+    },
+    {
+      "feature": "webrouter",
+      "methods": 5,
+      "reference": "features/webrouter.md",
+      "data": "features/webrouter.json"
+    },
+    {
+      "feature": "xmsg",
+      "methods": 1,
+      "reference": "features/xmsg.md",
+      "data": "features/xmsg.json"
+    }
+  ]
+}

@@ -1,0 +1,4080 @@
+{
+  "feature": "typeahead",
+  "methods": [
+    {
+      "id": "8c6fede6a36a3894",
+      "signature": "Lcom/linkedin/android/typeahead/TypeaheadFeatureImpl$$ExternalSyntheticLambda0;->onChanged(Ljava/lang/Object;)V",
+      "owner": "Lcom/linkedin/android/typeahead/TypeaheadFeatureImpl$$ExternalSyntheticLambda0;",
+      "name": "onChanged",
+      "dex": "classes5.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Ljava/lang/Object;",
+          "type": "java.lang.Object"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [
+        "Lcom/linkedin/android/hiring/applicants/JobApplicantSendRejectionEmailViewData;",
+        "Lcom/linkedin/android/messenger/data/model/ConversationItem;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/common/text/TextViewModel;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/feed/SocialActivityCounts$Builder;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/feed/SocialActivityCounts;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/messaging/DigitalMediaConference;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/messaging/VirtualMeeting;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/messaging/VirtualMeetingProvider;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/messaging/VirtualMeetingProviderType;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/onboarding/handles/HandleState;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/onboarding/handles/MemberHandle;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/premium/assessments/QuestionResponse;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/premium/gifting/PremiumGiftingModule;",
+        "Lcom/linkedin/android/pegasus/gen/actionresponse/ActionResponse;",
+        "Lcom/linkedin/android/pegasus/gen/batch/BatchCreate;",
+        "Lcom/linkedin/android/pegasus/gen/collection/CollectionTemplate;",
+        "Lcom/linkedin/android/pegasus/gen/restli/common/CreateIdEntityStatus;",
+        "Lcom/linkedin/android/pegasus/merged/gen/videocontent/Transcript$Builder;",
+        "Lcom/linkedin/android/pegasus/merged/gen/videocontent/VideoPlayMetadata;"
+      ],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 524,
+          "target": "Lcom/linkedin/android/profile/components/ProfileRepositoryImpl;->fetchProfile(Lcom/linkedin/android/architecture/clearable/ClearableRegistry; Lcom/linkedin/android/datamanager/resources/DataManagerRequestType; Lcom/linkedin/android/pegasus/gen/common/Urn; Lcom/linkedin/android/tracking/v2/event/PageInstance;)Landroidx/lifecycle/LiveData;",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/profile/contactinfo/ProfileContactInfoFeature;->profileRepository Lcom/linkedin/android/profile/components/ProfileRepository;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/architecture/feature/BaseFeature;->clearableRegistry Lcom/linkedin/android/architecture/clearable/ClearableRegistry;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;->CACHE_AND_NETWORK_IN_PARALLEL Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;"
+            },
+            {
+              "expr": "register:v14"
+            },
+            {
+              "expr": "getPageInstance(register:v0)",
+              "result_of": "Lcom/linkedin/android/infra/feature/Feature;->getPageInstance()Lcom/linkedin/android/tracking/v2/event/PageInstance;"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "2c39af2bb06419a3",
+      "signature": "Lcom/linkedin/android/typeahead/TypeaheadFeatureImpl;->writeModelToCache(Lcom/linkedin/android/pegasus/gen/collection/CollectionTemplate;Ljava/lang/String;Z)V",
+      "owner": "Lcom/linkedin/android/typeahead/TypeaheadFeatureImpl;",
+      "name": "writeModelToCache",
+      "dex": "classes6.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/pegasus/gen/collection/CollectionTemplate;",
+          "type": "com.linkedin.android.pegasus.gen.collection.CollectionTemplate"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "Z",
+          "type": "boolean"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "7bd74acfbb20d3e7",
+      "signature": "Lcom/linkedin/android/typeahead/TypeaheadFragment$$ExternalSyntheticLambda7;->onChanged(Ljava/lang/Object;)V",
+      "owner": "Lcom/linkedin/android/typeahead/TypeaheadFragment$$ExternalSyntheticLambda7;",
+      "name": "onChanged",
+      "dex": "classes6.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Ljava/lang/Object;",
+          "type": "java.lang.Object"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/common/text/TextViewModel;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/contentcreation/Container;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/contentcreation/ShareboxExperience;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/feed/SaveState;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/feed/Update;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/feed/metadata/UpdateMetadata;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/groups/Group;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/search/EntityResultViewModel;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/search/KnowledgeCardV2;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/search/SearchClusterCollectionMetadata$Builder;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/search/SearchClusterViewModel;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/search/SearchFilterValue;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/search/SearchItem;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/search/SearchItemUnion;",
+        "Lcom/linkedin/android/pegasus/gen/alerts/fe/GlobalAlertActionAttributes;",
+        "Lcom/linkedin/android/pegasus/gen/alerts/fe/GlobalAlertActionType;",
+        "Lcom/linkedin/android/pegasus/gen/alerts/fe/GlobalAlertLinkActionAnchorUrlKey;",
+        "Lcom/linkedin/android/pegasus/gen/collection/CollectionTemplate;",
+        "Lcom/linkedin/android/search/reusablesearch/entityresults/SearchEntityResultInteractionData;",
+        "Lcom/linkedin/android/settings/GlobalAlertActionViewData;",
+        "Lcom/linkedin/android/sharing/compose/dash/ShareData;",
+        "Lcom/linkedin/android/sharing/framework/DetourPreviewViewData;",
+        "Lcom/linkedin/android/sharing/pages/compose/ShareComposeData;",
+        "Lcom/linkedin/android/sharing/pages/preview/PreviewFeature;"
+      ],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 2460,
+          "target": "Lcom/linkedin/android/architecture/data/Resource;->getRequestMetadata()Lcom/linkedin/android/architecture/data/RequestMetadata;",
+          "arguments": [
+            {
+              "expr": "register:v1"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "9ec2328549b805bb",
+      "signature": "Lcom/linkedin/android/typeahead/TypeaheadFragment$1;->onClick(Landroid/view/View;)V",
+      "owner": "Lcom/linkedin/android/typeahead/TypeaheadFragment$1;",
+      "name": "onClick",
+      "dex": "classes6.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Landroid/view/View;",
+          "type": "android.view.View"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/search/FlagshipSearchIntent;",
+        "Lcom/linkedin/android/search/workflowtracker/WorkflowTrackerBottomSheetFragment;"
+      ],
+      "http_methods_observed": [],
+      "protocol_literals": [
+        "https://www.linkedin.com/help/linkedin/answer/130322",
+        "https://www.linkedin.com/help/linkedin/ask/PMJ",
+        "https://www.linkedin.com/legal/professional-community-policies"
+      ],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "4f4e58a467e85485",
+      "signature": "Lcom/linkedin/android/typeahead/TypeaheadFragment;->onViewCreated(Landroid/view/View;Landroid/os/Bundle;)V",
+      "owner": "Lcom/linkedin/android/typeahead/TypeaheadFragment;",
+      "name": "onViewCreated",
+      "dex": "classes6.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Landroid/view/View;",
+          "type": "android.view.View"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Landroid/os/Bundle;",
+          "type": "android.os.Bundle"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [
+        "Lcom/linkedin/android/typeahead/TypeaheadFragment;"
+      ],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "db9c75c87e697fbf",
+      "signature": "Lcom/linkedin/android/typeahead/TypeaheadRepository$1;-><init>(Lcom/linkedin/android/datamanager/DataManager;Ljava/lang/String;I)V",
+      "owner": "Lcom/linkedin/android/typeahead/TypeaheadRepository$1;",
+      "name": "<init>",
+      "dex": "classes5.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/datamanager/DataManager;",
+          "type": "com.linkedin.android.datamanager.DataManager"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "I",
+          "type": "int"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 20,
+          "target": "Lcom/linkedin/android/datamanager/resources/DataManagerBackedResource;-><init>(Lcom/linkedin/android/datamanager/DataManager; Ljava/lang/String; Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;)V",
+          "arguments": [
+            {
+              "expr": "register:v2"
+            },
+            {
+              "expr": "register:v3"
+            },
+            {
+              "expr": "register:v1"
+            },
+            {
+              "expr": "register:v0"
+            }
+          ]
+        },
+        {
+          "offset": 32,
+          "target": "Lcom/linkedin/android/datamanager/resources/DataManagerBackedResource;-><init>(Lcom/linkedin/android/datamanager/DataManager; Ljava/lang/String; Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;)V",
+          "arguments": [
+            {
+              "expr": "register:v2"
+            },
+            {
+              "expr": "register:v3"
+            },
+            {
+              "expr": "register:v1"
+            },
+            {
+              "expr": "register:v0"
+            }
+          ]
+        },
+        {
+          "offset": 44,
+          "target": "Lcom/linkedin/android/datamanager/resources/DataManagerBackedResource;-><init>(Lcom/linkedin/android/datamanager/DataManager; Ljava/lang/String; Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;)V",
+          "arguments": [
+            {
+              "expr": "register:v2"
+            },
+            {
+              "expr": "register:v3"
+            },
+            {
+              "expr": "register:v1"
+            },
+            {
+              "expr": "register:v0"
+            }
+          ]
+        },
+        {
+          "offset": 56,
+          "target": "Lcom/linkedin/android/datamanager/resources/DataManagerBackedResource;-><init>(Lcom/linkedin/android/datamanager/DataManager; Ljava/lang/String; Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;)V",
+          "arguments": [
+            {
+              "expr": "register:v2"
+            },
+            {
+              "expr": "register:v3"
+            },
+            {
+              "expr": "register:v1"
+            },
+            {
+              "expr": "register:v0"
+            }
+          ]
+        },
+        {
+          "offset": 68,
+          "target": "Lcom/linkedin/android/datamanager/resources/DataManagerBackedResource;-><init>(Lcom/linkedin/android/datamanager/DataManager; Ljava/lang/String; Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;)V",
+          "arguments": [
+            {
+              "expr": "register:v2"
+            },
+            {
+              "expr": "register:v3"
+            },
+            {
+              "expr": "register:v1"
+            },
+            {
+              "expr": "register:v0"
+            }
+          ]
+        },
+        {
+          "offset": 80,
+          "target": "Lcom/linkedin/android/datamanager/resources/DataManagerBackedResource;-><init>(Lcom/linkedin/android/datamanager/DataManager; Ljava/lang/String; Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;)V",
+          "arguments": [
+            {
+              "expr": "register:v2"
+            },
+            {
+              "expr": "register:v3"
+            },
+            {
+              "expr": "register:v1"
+            },
+            {
+              "expr": "register:v0"
+            }
+          ]
+        },
+        {
+          "offset": 92,
+          "target": "Lcom/linkedin/android/datamanager/resources/DataManagerBackedResource;-><init>(Lcom/linkedin/android/datamanager/DataManager; Ljava/lang/String; Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;)V",
+          "arguments": [
+            {
+              "expr": "register:v2"
+            },
+            {
+              "expr": "register:v3"
+            },
+            {
+              "expr": "register:v1"
+            },
+            {
+              "expr": "register:v0"
+            }
+          ]
+        },
+        {
+          "offset": 104,
+          "target": "Lcom/linkedin/android/datamanager/resources/DataManagerBackedResource;-><init>(Lcom/linkedin/android/datamanager/DataManager; Ljava/lang/String; Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;)V",
+          "arguments": [
+            {
+              "expr": "register:v2"
+            },
+            {
+              "expr": "register:v3"
+            },
+            {
+              "expr": "register:v1"
+            },
+            {
+              "expr": "register:v0"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "908b8e3a5304d98b",
+      "signature": "Lcom/linkedin/android/typeahead/TypeaheadRepository$1;-><init>(Lcom/linkedin/android/datamanager/DataManager;Ljava/lang/String;Ljava/lang/String;I)V",
+      "owner": "Lcom/linkedin/android/typeahead/TypeaheadRepository$1;",
+      "name": "<init>",
+      "dex": "classes5.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/datamanager/DataManager;",
+          "type": "com.linkedin.android.datamanager.DataManager"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        },
+        {
+          "name": "arg3",
+          "jvm_type": "I",
+          "type": "int"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 18,
+          "target": "Lcom/linkedin/android/datamanager/resources/DataManagerBackedResource;-><init>(Lcom/linkedin/android/datamanager/DataManager; Ljava/lang/String; Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;)V",
+          "arguments": [
+            {
+              "expr": "register:v1"
+            },
+            {
+              "expr": "register:v2"
+            },
+            {
+              "expr": "register:v3"
+            },
+            {
+              "expr": "register:v0"
+            }
+          ]
+        },
+        {
+          "offset": 30,
+          "target": "Lcom/linkedin/android/datamanager/resources/DataManagerBackedResource;-><init>(Lcom/linkedin/android/datamanager/DataManager; Ljava/lang/String; Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;)V",
+          "arguments": [
+            {
+              "expr": "register:v1"
+            },
+            {
+              "expr": "register:v2"
+            },
+            {
+              "expr": "register:v3"
+            },
+            {
+              "expr": "register:v0"
+            }
+          ]
+        },
+        {
+          "offset": 42,
+          "target": "Lcom/linkedin/android/datamanager/resources/DataManagerBackedResource;-><init>(Lcom/linkedin/android/datamanager/DataManager; Ljava/lang/String; Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;)V",
+          "arguments": [
+            {
+              "expr": "register:v1"
+            },
+            {
+              "expr": "register:v2"
+            },
+            {
+              "expr": "register:v3"
+            },
+            {
+              "expr": "register:v0"
+            }
+          ]
+        },
+        {
+          "offset": 54,
+          "target": "Lcom/linkedin/android/datamanager/resources/DataManagerBackedResource;-><init>(Lcom/linkedin/android/datamanager/DataManager; Ljava/lang/String; Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;)V",
+          "arguments": [
+            {
+              "expr": "register:v1"
+            },
+            {
+              "expr": "register:v2"
+            },
+            {
+              "expr": "register:v3"
+            },
+            {
+              "expr": "register:v0"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "148fa8d05927cf5c",
+      "signature": "Lcom/linkedin/android/typeahead/TypeaheadRepository$1;-><init>(Ljava/lang/String;Lcom/linkedin/android/infra/data/FlagshipDataManager;I)V",
+      "owner": "Lcom/linkedin/android/typeahead/TypeaheadRepository$1;",
+      "name": "<init>",
+      "dex": "classes5.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Lcom/linkedin/android/infra/data/FlagshipDataManager;",
+          "type": "com.linkedin.android.infra.data.FlagshipDataManager"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "I",
+          "type": "int"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 20,
+          "target": "Lcom/linkedin/android/datamanager/resources/DataManagerBackedResource;-><init>(Lcom/linkedin/android/datamanager/DataManager; Ljava/lang/String; Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;)V",
+          "arguments": [
+            {
+              "expr": "register:v2"
+            },
+            {
+              "expr": "register:v4"
+            },
+            {
+              "expr": "register:v1"
+            },
+            {
+              "expr": "register:v0"
+            }
+          ]
+        },
+        {
+          "offset": 32,
+          "target": "Lcom/linkedin/android/datamanager/resources/DataManagerBackedResource;-><init>(Lcom/linkedin/android/datamanager/DataManager; Ljava/lang/String; Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;)V",
+          "arguments": [
+            {
+              "expr": "register:v2"
+            },
+            {
+              "expr": "register:v4"
+            },
+            {
+              "expr": "register:v1"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;->NETWORK_ONLY Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;"
+            }
+          ]
+        },
+        {
+          "offset": 40,
+          "target": "Lcom/linkedin/android/datamanager/resources/DataManagerBackedResource;-><init>(Lcom/linkedin/android/datamanager/DataManager; Ljava/lang/String; Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;)V",
+          "arguments": [
+            {
+              "expr": "register:v2"
+            },
+            {
+              "expr": "register:v4"
+            },
+            {
+              "expr": "register:v1"
+            },
+            {
+              "expr": "register:v0"
+            }
+          ]
+        },
+        {
+          "offset": 48,
+          "target": "Lcom/linkedin/android/datamanager/resources/DataManagerBackedResource;-><init>(Lcom/linkedin/android/datamanager/DataManager; Ljava/lang/String; Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;)V",
+          "arguments": [
+            {
+              "expr": "register:v2"
+            },
+            {
+              "expr": "register:v4"
+            },
+            {
+              "expr": "register:v1"
+            },
+            {
+              "expr": "register:v0"
+            }
+          ]
+        },
+        {
+          "offset": 56,
+          "target": "Lcom/linkedin/android/datamanager/resources/DataManagerBackedResource;-><init>(Lcom/linkedin/android/datamanager/DataManager; Ljava/lang/String; Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;)V",
+          "arguments": [
+            {
+              "expr": "register:v2"
+            },
+            {
+              "expr": "register:v4"
+            },
+            {
+              "expr": "register:v1"
+            },
+            {
+              "expr": "register:v0"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "a52603f84e17929f",
+      "signature": "Lcom/linkedin/android/typeahead/TypeaheadRepository$1;-><init>(Ljava/lang/String;Lcom/linkedin/android/infra/data/FlagshipDataManager;Ljava/lang/String;)V",
+      "owner": "Lcom/linkedin/android/typeahead/TypeaheadRepository$1;",
+      "name": "<init>",
+      "dex": "classes5.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Lcom/linkedin/android/infra/data/FlagshipDataManager;",
+          "type": "com.linkedin.android.infra.data.FlagshipDataManager"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 16,
+          "target": "Lcom/linkedin/android/datamanager/resources/DataManagerBackedResource;-><init>(Lcom/linkedin/android/datamanager/DataManager; Ljava/lang/String; Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;)V",
+          "arguments": [
+            {
+              "expr": "this"
+            },
+            {
+              "expr": "parameter:arg1",
+              "type": "com.linkedin.android.infra.data.FlagshipDataManager"
+            },
+            {
+              "expr": "parameter:arg2",
+              "type": "java.lang.String"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;->CACHE_ONLY Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "f786489cc63e7431",
+      "signature": "Lcom/linkedin/android/typeahead/TypeaheadRepository$1;->getDataManagerRequest()Lcom/linkedin/android/datamanager/DataRequest$Builder;",
+      "owner": "Lcom/linkedin/android/typeahead/TypeaheadRepository$1;",
+      "name": "getDataManagerRequest",
+      "dex": "classes5.dex",
+      "parameters": [],
+      "return_type": "com.linkedin.android.datamanager.DataRequest$Builder",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/common/InfiniteScrollMetadata;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/contentcreation/GuiderPrompt;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/feed/contentcreation/Occasion;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/identity/notifications/Card;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/identity/notifications/edgesetting/EdgeSetting;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/messaging/MessagingTypeaheadViewModel;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/search/typeahead/TypeaheadMetadata;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/search/typeahead/TypeaheadViewModel;",
+        "Lcom/linkedin/android/pegasus/gen/collection/CollectionTemplate;",
+        "Lcom/linkedin/android/pegasus/gen/collection/CollectionTemplateBuilder;",
+        "Lcom/linkedin/android/pegasus/gen/voyager/common/CollectionMetadata;",
+        "Lcom/linkedin/android/pegasus/gen/voyager/growth/invitation/NormInvitation;",
+        "Lcom/linkedin/android/pegasus/gen/voyager/identity/shared/MiniProfile;"
+      ],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 18,
+          "target": "Lcom/linkedin/android/datamanager/DataRequest;->get()Lcom/linkedin/android/datamanager/DataRequest$Builder;",
+          "arguments": []
+        },
+        {
+          "offset": 54,
+          "target": "Lcom/linkedin/android/datamanager/DataRequest;->get()Lcom/linkedin/android/datamanager/DataRequest$Builder;",
+          "arguments": []
+        },
+        {
+          "offset": 94,
+          "target": "Lcom/linkedin/android/datamanager/DataRequest;->get()Lcom/linkedin/android/datamanager/DataRequest$Builder;",
+          "arguments": []
+        },
+        {
+          "offset": 130,
+          "target": "Lcom/linkedin/android/datamanager/DataRequest;->get()Lcom/linkedin/android/datamanager/DataRequest$Builder;",
+          "arguments": []
+        },
+        {
+          "offset": 170,
+          "target": "Lcom/linkedin/android/datamanager/DataRequest;->get()Lcom/linkedin/android/datamanager/DataRequest$Builder;",
+          "arguments": []
+        },
+        {
+          "offset": 210,
+          "target": "Lcom/linkedin/android/datamanager/DataRequest;->get()Lcom/linkedin/android/datamanager/DataRequest$Builder;",
+          "arguments": []
+        },
+        {
+          "offset": 246,
+          "target": "Lcom/linkedin/android/datamanager/DataRequest;->get()Lcom/linkedin/android/datamanager/DataRequest$Builder;",
+          "arguments": []
+        },
+        {
+          "offset": 284,
+          "target": "Lcom/linkedin/android/datamanager/DataRequest;->get()Lcom/linkedin/android/datamanager/DataRequest$Builder;",
+          "arguments": []
+        },
+        {
+          "offset": 326,
+          "target": "Lcom/linkedin/android/datamanager/DataRequest;->get()Lcom/linkedin/android/datamanager/DataRequest$Builder;",
+          "arguments": []
+        },
+        {
+          "offset": 348,
+          "target": "Lcom/linkedin/android/datamanager/DataRequest;->get()Lcom/linkedin/android/datamanager/DataRequest$Builder;",
+          "arguments": []
+        },
+        {
+          "offset": 370,
+          "target": "Lcom/linkedin/android/datamanager/DataRequest;->get()Lcom/linkedin/android/datamanager/DataRequest$Builder;",
+          "arguments": []
+        },
+        {
+          "offset": 416,
+          "target": "Lcom/linkedin/android/datamanager/DataRequest;->delete()Lcom/linkedin/android/datamanager/DataRequest$Builder;",
+          "arguments": []
+        },
+        {
+          "offset": 454,
+          "target": "Lcom/linkedin/android/datamanager/DataRequest;->get()Lcom/linkedin/android/datamanager/DataRequest$Builder;",
+          "arguments": []
+        },
+        {
+          "offset": 490,
+          "target": "Lcom/linkedin/android/datamanager/DataRequest;->get()Lcom/linkedin/android/datamanager/DataRequest$Builder;",
+          "arguments": []
+        },
+        {
+          "offset": 526,
+          "target": "Lcom/linkedin/android/datamanager/DataRequest;->get()Lcom/linkedin/android/datamanager/DataRequest$Builder;",
+          "arguments": []
+        },
+        {
+          "offset": 562,
+          "target": "Lcom/linkedin/android/datamanager/DataRequest;->get()Lcom/linkedin/android/datamanager/DataRequest$Builder;",
+          "arguments": []
+        },
+        {
+          "offset": 598,
+          "target": "Lcom/linkedin/android/datamanager/DataRequest;->get()Lcom/linkedin/android/datamanager/DataRequest$Builder;",
+          "arguments": []
+        },
+        {
+          "offset": 620,
+          "target": "Lcom/linkedin/android/datamanager/DataRequest;->get()Lcom/linkedin/android/datamanager/DataRequest$Builder;",
+          "arguments": []
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "81febddf9b82cda5",
+      "signature": "Lcom/linkedin/android/typeahead/TypeaheadRepository$6;-><init>(Lcom/linkedin/android/typeahead/TypeaheadRepository;Lcom/linkedin/android/datamanager/DataManager;Ljava/lang/String;Lcom/linkedin/android/typeahead/TypeaheadRouteParams;Ljava/lang/String;Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/search/TypeaheadQueryForInput;Lcom/linkedin/android/tracking/v2/event/PageInstance;)V",
+      "owner": "Lcom/linkedin/android/typeahead/TypeaheadRepository$6;",
+      "name": "<init>",
+      "dex": "classes6.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/typeahead/TypeaheadRepository;",
+          "type": "com.linkedin.android.typeahead.TypeaheadRepository"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Lcom/linkedin/android/datamanager/DataManager;",
+          "type": "com.linkedin.android.datamanager.DataManager"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        },
+        {
+          "name": "arg3",
+          "jvm_type": "Lcom/linkedin/android/typeahead/TypeaheadRouteParams;",
+          "type": "com.linkedin.android.typeahead.TypeaheadRouteParams"
+        },
+        {
+          "name": "arg4",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        },
+        {
+          "name": "arg5",
+          "jvm_type": "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/search/TypeaheadQueryForInput;",
+          "type": "com.linkedin.android.pegasus.dash.gen.voyager.dash.search.TypeaheadQueryForInput"
+        },
+        {
+          "name": "arg6",
+          "jvm_type": "Lcom/linkedin/android/tracking/v2/event/PageInstance;",
+          "type": "com.linkedin.android.tracking.v2.event.PageInstance"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 30,
+          "target": "Lcom/linkedin/android/datamanager/resources/DataManagerBackedResource;-><init>(Lcom/linkedin/android/datamanager/DataManager; Ljava/lang/String; Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;)V",
+          "arguments": [
+            {
+              "expr": "this"
+            },
+            {
+              "expr": "parameter:arg1",
+              "type": "com.linkedin.android.datamanager.DataManager"
+            },
+            {
+              "expr": "parameter:arg2",
+              "type": "java.lang.String"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;->CACHE_THEN_NETWORK Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "dab40e3fc3206851",
+      "signature": "Lcom/linkedin/android/typeahead/TypeaheadRepository$6;-><init>(Lcom/linkedin/android/typeahead/TypeaheadRepository;Lcom/linkedin/android/datamanager/DataManager;Ljava/lang/String;Ljava/lang/String;Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/search/TypeaheadQueryForInput;Lcom/linkedin/android/typeahead/TypeaheadRouteParams;Lcom/linkedin/android/tracking/v2/event/PageInstance;I)V",
+      "owner": "Lcom/linkedin/android/typeahead/TypeaheadRepository$6;",
+      "name": "<init>",
+      "dex": "classes6.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/typeahead/TypeaheadRepository;",
+          "type": "com.linkedin.android.typeahead.TypeaheadRepository"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Lcom/linkedin/android/datamanager/DataManager;",
+          "type": "com.linkedin.android.datamanager.DataManager"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        },
+        {
+          "name": "arg3",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        },
+        {
+          "name": "arg4",
+          "jvm_type": "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/search/TypeaheadQueryForInput;",
+          "type": "com.linkedin.android.pegasus.dash.gen.voyager.dash.search.TypeaheadQueryForInput"
+        },
+        {
+          "name": "arg5",
+          "jvm_type": "Lcom/linkedin/android/typeahead/TypeaheadRouteParams;",
+          "type": "com.linkedin.android.typeahead.TypeaheadRouteParams"
+        },
+        {
+          "name": "arg6",
+          "jvm_type": "Lcom/linkedin/android/tracking/v2/event/PageInstance;",
+          "type": "com.linkedin.android.tracking.v2.event.PageInstance"
+        },
+        {
+          "name": "arg7",
+          "jvm_type": "I",
+          "type": "int"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 34,
+          "target": "Lcom/linkedin/android/datamanager/resources/DataManagerBackedResource;-><init>(Lcom/linkedin/android/datamanager/DataManager; Ljava/lang/String; Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;)V",
+          "arguments": [
+            {
+              "expr": "register:v1"
+            },
+            {
+              "expr": "register:v3"
+            },
+            {
+              "expr": "register:v4"
+            },
+            {
+              "expr": "register:v0"
+            }
+          ]
+        },
+        {
+          "offset": 62,
+          "target": "Lcom/linkedin/android/datamanager/resources/DataManagerBackedResource;-><init>(Lcom/linkedin/android/datamanager/DataManager; Ljava/lang/String; Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;)V",
+          "arguments": [
+            {
+              "expr": "register:v1"
+            },
+            {
+              "expr": "register:v3"
+            },
+            {
+              "expr": "register:v4"
+            },
+            {
+              "expr": "register:v0"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "d9b2fedefb565576",
+      "signature": "Lcom/linkedin/android/typeahead/TypeaheadRepository$6;->getDataManagerRequest()Lcom/linkedin/android/datamanager/DataRequest$Builder;",
+      "owner": "Lcom/linkedin/android/typeahead/TypeaheadRepository$6;",
+      "name": "getDataManagerRequest",
+      "dex": "classes6.dex",
+      "parameters": [],
+      "return_type": "com.linkedin.android.datamanager.DataRequest$Builder",
+      "routes": [],
+      "query_ids": [
+        "voyagerSearchDashReusableTypeahead.084eba793a2c9d482499a368edb60bcc",
+        "voyagerSearchDashReusableTypeahead.d46122f8b838c0f693a4151fee4183e3"
+      ],
+      "variables": [
+        {
+          "name": "types",
+          "binding": {
+            "expr": "register:v0"
+          },
+          "requiredness": "not established",
+          "offset": 404
+        }
+      ],
+      "response_fields": [
+        "searchDashReusableTypeaheadByBlended",
+        "searchDashReusableTypeaheadByMultiTypes"
+      ],
+      "model_types": [
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/search/TypeaheadType$Builder;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/search/typeahead/TypeaheadMetadata;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/search/typeahead/TypeaheadViewModel;",
+        "Lcom/linkedin/android/pegasus/gen/collection/CollectionTemplate;",
+        "Lcom/linkedin/android/pegasus/gen/collection/CollectionTemplateBuilder;",
+        "Lcom/linkedin/android/typeahead/TypeaheadRepository$6;"
+      ],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 56,
+          "target": "Lcom/linkedin/android/typeahead/TypeaheadRoutes;->getTypeaheadCount(Lcom/linkedin/android/typeahead/TypeaheadRouteParams;)Ljava/lang/Integer;",
+          "arguments": [
+            {
+              "expr": "register:v6"
+            }
+          ]
+        },
+        {
+          "offset": 106,
+          "target": "Lcom/linkedin/graphql/client/Query;->setVariable(Ljava/lang/Object; Ljava/lang/String;)V",
+          "arguments": [
+            {
+              "new": "Lcom/linkedin/graphql/client/Query;",
+              "expr": "new:Lcom/linkedin/graphql/client/Query;.setQueryName(SearchReusableTypeaheadByBlended)",
+              "constructor_arguments": []
+            },
+            {
+              "expr": "register:v8"
+            },
+            {
+              "expr": "register:v3"
+            }
+          ]
+        },
+        {
+          "offset": 112,
+          "target": "Lcom/linkedin/graphql/client/Query;->setVariable(Ljava/lang/Object; Ljava/lang/String;)V",
+          "arguments": [
+            {
+              "new": "Lcom/linkedin/graphql/client/Query;",
+              "expr": "new:Lcom/linkedin/graphql/client/Query;.setQueryName(SearchReusableTypeaheadByBlended)",
+              "constructor_arguments": []
+            },
+            {
+              "expr": "register:v7"
+            },
+            {
+              "expr": "register:v2"
+            }
+          ]
+        },
+        {
+          "offset": 122,
+          "target": "Lcom/linkedin/graphql/client/Query;->setVariable(Ljava/lang/Object; Ljava/lang/String;)V",
+          "arguments": [
+            {
+              "expr": "register:v11"
+            },
+            {
+              "expr": "register:v10"
+            },
+            {
+              "expr": "register:v1"
+            }
+          ]
+        },
+        {
+          "offset": 128,
+          "target": "Lcom/linkedin/android/infra/graphql/BaseGraphQLClient;->generateRequestBuilder(Lcom/linkedin/graphql/client/Query;)Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;",
+          "arguments": [
+            {
+              "expr": "register:v0"
+            },
+            {
+              "expr": "register:v11"
+            }
+          ]
+        },
+        {
+          "offset": 164,
+          "target": "Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;->withToplevelField(Ljava/lang/String; Lcom/linkedin/data/lite/DataTemplateBuilder;)V",
+          "arguments": [
+            {
+              "expr": "generateRequestBuilder(register:v0,register:v11)",
+              "result_of": "Lcom/linkedin/android/infra/graphql/BaseGraphQLClient;->generateRequestBuilder(Lcom/linkedin/graphql/client/Query;)Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;"
+            },
+            "searchDashReusableTypeaheadByBlended",
+            {
+              "new": "Lcom/linkedin/android/pegasus/gen/collection/CollectionTemplateBuilder;",
+              "expr": "new:Lcom/linkedin/android/pegasus/gen/collection/CollectionTemplateBuilder;",
+              "constructor_arguments": [
+                {
+                  "expr": "field:Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/search/typeahead/TypeaheadViewModel;->BUILDER Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/search/typeahead/TypeaheadViewModelBuilder;"
+                },
+                {
+                  "expr": "field:Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/search/typeahead/TypeaheadMetadata;->BUILDER Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/search/typeahead/TypeaheadMetadataBuilder;"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "offset": 240,
+          "target": "Lcom/linkedin/android/infra/metrics/PemReporterUtil;->attachToRequestBuilder(Lcom/linkedin/android/datamanager/DataRequest$Builder; Lcom/linkedin/android/pem/PemTracker; Ljava/util/Set; Lcom/linkedin/android/tracking/v2/event/PageInstance; Ljava/util/List;)V",
+          "arguments": [
+            {
+              "expr": "generateRequestBuilder(register:v0,register:v11)",
+              "result_of": "Lcom/linkedin/android/infra/graphql/BaseGraphQLClient;->generateRequestBuilder(Lcom/linkedin/graphql/client/Query;)Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/typeahead/TypeaheadRepository;->pemTracker Lcom/linkedin/android/pem/PemTracker;"
+            },
+            {
+              "expr": "singleton(getPemMetadata(Voyager - Search Blended Typeahead,getUseCase(register:v6),singletonList(getTypeaheadType(register:v6))))",
+              "result_of": "Ljava/util/Collections;->singleton(Ljava/lang/Object;)Ljava/util/Set;"
+            },
+            {
+              "expr": "register:v14"
+            },
+            {
+              "expr": "register:v5"
+            }
+          ]
+        },
+        {
+          "offset": 336,
+          "target": "Lcom/linkedin/android/typeahead/TypeaheadRoutes;->getTypeaheadCount(Lcom/linkedin/android/typeahead/TypeaheadRouteParams;)Ljava/lang/Integer;",
+          "arguments": [
+            {
+              "expr": "register:v6"
+            }
+          ]
+        },
+        {
+          "offset": 386,
+          "target": "Lcom/linkedin/graphql/client/Query;->setVariable(Ljava/lang/Object; Ljava/lang/String;)V",
+          "arguments": [
+            {
+              "new": "Lcom/linkedin/graphql/client/Query;",
+              "expr": "new:Lcom/linkedin/graphql/client/Query;.setQueryName(SearchReusableTypeaheadByMultiTypes)",
+              "constructor_arguments": []
+            },
+            {
+              "expr": "register:v8"
+            },
+            {
+              "expr": "register:v3"
+            }
+          ]
+        },
+        {
+          "offset": 392,
+          "target": "Lcom/linkedin/graphql/client/Query;->setVariable(Ljava/lang/Object; Ljava/lang/String;)V",
+          "arguments": [
+            {
+              "new": "Lcom/linkedin/graphql/client/Query;",
+              "expr": "new:Lcom/linkedin/graphql/client/Query;.setQueryName(SearchReusableTypeaheadByMultiTypes)",
+              "constructor_arguments": []
+            },
+            {
+              "expr": "register:v7"
+            },
+            {
+              "expr": "register:v2"
+            }
+          ]
+        },
+        {
+          "offset": 404,
+          "target": "Lcom/linkedin/graphql/client/Query;->setVariable(Ljava/lang/Object; Ljava/lang/String;)V",
+          "arguments": [
+            {
+              "new": "Lcom/linkedin/graphql/client/Query;",
+              "expr": "new:Lcom/linkedin/graphql/client/Query;.setQueryName(SearchReusableTypeaheadByMultiTypes)",
+              "constructor_arguments": []
+            },
+            {
+              "expr": "register:v0"
+            },
+            "types"
+          ]
+        },
+        {
+          "offset": 414,
+          "target": "Lcom/linkedin/graphql/client/Query;->setVariable(Ljava/lang/Object; Ljava/lang/String;)V",
+          "arguments": [
+            {
+              "expr": "register:v12"
+            },
+            {
+              "expr": "register:v11"
+            },
+            {
+              "expr": "register:v1"
+            }
+          ]
+        },
+        {
+          "offset": 420,
+          "target": "Lcom/linkedin/android/infra/graphql/BaseGraphQLClient;->generateRequestBuilder(Lcom/linkedin/graphql/client/Query;)Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;",
+          "arguments": [
+            {
+              "expr": "register:v10"
+            },
+            {
+              "expr": "register:v12"
+            }
+          ]
+        },
+        {
+          "offset": 456,
+          "target": "Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;->withToplevelField(Ljava/lang/String; Lcom/linkedin/data/lite/DataTemplateBuilder;)V",
+          "arguments": [
+            {
+              "expr": "generateRequestBuilder(register:v10,register:v12)",
+              "result_of": "Lcom/linkedin/android/infra/graphql/BaseGraphQLClient;->generateRequestBuilder(Lcom/linkedin/graphql/client/Query;)Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;"
+            },
+            "searchDashReusableTypeaheadByMultiTypes",
+            {
+              "new": "Lcom/linkedin/android/pegasus/gen/collection/CollectionTemplateBuilder;",
+              "expr": "new:Lcom/linkedin/android/pegasus/gen/collection/CollectionTemplateBuilder;",
+              "constructor_arguments": [
+                {
+                  "expr": "field:Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/search/typeahead/TypeaheadViewModel;->BUILDER Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/search/typeahead/TypeaheadViewModelBuilder;"
+                },
+                {
+                  "expr": "field:Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/search/typeahead/TypeaheadMetadata;->BUILDER Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/search/typeahead/TypeaheadMetadataBuilder;"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "offset": 532,
+          "target": "Lcom/linkedin/android/infra/metrics/PemReporterUtil;->attachToRequestBuilder(Lcom/linkedin/android/datamanager/DataRequest$Builder; Lcom/linkedin/android/pem/PemTracker; Ljava/util/Set; Lcom/linkedin/android/tracking/v2/event/PageInstance; Ljava/util/List;)V",
+          "arguments": [
+            {
+              "expr": "generateRequestBuilder(register:v10,register:v12)",
+              "result_of": "Lcom/linkedin/android/infra/graphql/BaseGraphQLClient;->generateRequestBuilder(Lcom/linkedin/graphql/client/Query;)Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/typeahead/TypeaheadRepository;->pemTracker Lcom/linkedin/android/pem/PemTracker;"
+            },
+            {
+              "expr": "singleton(getPemMetadata(Voyager - Search Multi Typeahead,getUseCase(register:v6),singletonList(getTypeaheadType(register:v6))))",
+              "result_of": "Ljava/util/Collections;->singleton(Ljava/lang/Object;)Ljava/util/Set;"
+            },
+            {
+              "expr": "register:v14"
+            },
+            {
+              "expr": "register:v5"
+            }
+          ]
+        },
+        {
+          "offset": 552,
+          "target": "Lcom/linkedin/android/typeahead/TypeaheadRoutes;->getTypeaheadCount(Lcom/linkedin/android/typeahead/TypeaheadRouteParams;)Ljava/lang/Integer;",
+          "arguments": [
+            {
+              "expr": "register:v6"
+            }
+          ]
+        },
+        {
+          "offset": 560,
+          "target": "Lcom/linkedin/android/search/graphql/SearchGraphQLClient;->searchReusableTypeaheadByType(Ljava/lang/String; Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/search/TypeaheadQueryForInput; Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/search/TypeaheadType; Ljava/lang/Integer;)Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/typeahead/TypeaheadRepository;->searchGraphQLClient Lcom/linkedin/android/search/graphql/SearchGraphQLClient;"
+            },
+            {
+              "expr": "register:v8"
+            },
+            {
+              "expr": "register:v7"
+            },
+            {
+              "expr": "getTypeaheadType(register:v6)",
+              "result_of": "Lcom/linkedin/android/typeahead/TypeaheadRouteParams;->getTypeaheadType()Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/search/TypeaheadType;"
+            },
+            {
+              "expr": "getTypeaheadCount(register:v6)",
+              "result_of": "Lcom/linkedin/android/typeahead/TypeaheadRoutes;->getTypeaheadCount(Lcom/linkedin/android/typeahead/TypeaheadRouteParams;)Ljava/lang/Integer;"
+            }
+          ]
+        },
+        {
+          "offset": 638,
+          "target": "Lcom/linkedin/android/infra/metrics/PemReporterUtil;->attachToRequestBuilder(Lcom/linkedin/android/datamanager/DataRequest$Builder; Lcom/linkedin/android/pem/PemTracker; Ljava/util/Set; Lcom/linkedin/android/tracking/v2/event/PageInstance; Ljava/util/List;)V",
+          "arguments": [
+            {
+              "expr": "searchReusableTypeaheadByType(field:Lcom/linkedin/android/typeahead/TypeaheadRepository;->searchGraphQLClient Lcom/linkedin/android/search/graphql/SearchGraphQLClient;,register:v8,register:v7,getTypeaheadType(register:v6),getTypeaheadCount(register:v6))",
+              "result_of": "Lcom/linkedin/android/search/graphql/SearchGraphQLClient;->searchReusableTypeaheadByType(Ljava/lang/String; Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/search/TypeaheadQueryForInput; Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/search/TypeaheadType; Ljava/lang/Integer;)Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/typeahead/TypeaheadRepository;->pemTracker Lcom/linkedin/android/pem/PemTracker;"
+            },
+            {
+              "expr": "singleton(getPemMetadata(Voyager - Search Single Typeahead,getUseCase(register:v6),singletonList(getTypeaheadType(register:v6))))",
+              "result_of": "Ljava/util/Collections;->singleton(Ljava/lang/Object;)Ljava/util/Set;"
+            },
+            {
+              "expr": "register:v14"
+            },
+            {
+              "expr": "register:v5"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "cefc08f1f1625e44",
+      "signature": "Lcom/linkedin/android/typeahead/TypeaheadRepository$9;-><init>(ILcom/linkedin/android/architecture/rumtrack/RumContextHolder;Lcom/linkedin/android/datamanager/DataManager;Lcom/linkedin/android/tracking/v2/event/PageInstance;Ljava/lang/Object;Ljava/lang/Object;)V",
+      "owner": "Lcom/linkedin/android/typeahead/TypeaheadRepository$9;",
+      "name": "<init>",
+      "dex": "classes6.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "I",
+          "type": "int"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Lcom/linkedin/android/architecture/rumtrack/RumContextHolder;",
+          "type": "com.linkedin.android.architecture.rumtrack.RumContextHolder"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "Lcom/linkedin/android/datamanager/DataManager;",
+          "type": "com.linkedin.android.datamanager.DataManager"
+        },
+        {
+          "name": "arg3",
+          "jvm_type": "Lcom/linkedin/android/tracking/v2/event/PageInstance;",
+          "type": "com.linkedin.android.tracking.v2.event.PageInstance"
+        },
+        {
+          "name": "arg4",
+          "jvm_type": "Ljava/lang/Object;",
+          "type": "java.lang.Object"
+        },
+        {
+          "name": "arg5",
+          "jvm_type": "Ljava/lang/Object;",
+          "type": "java.lang.Object"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "f2cdc0a8428f7282",
+      "signature": "Lcom/linkedin/android/typeahead/TypeaheadRepository$9;-><init>(Lcom/linkedin/android/profile/components/browsemap/ProfileBrowseMapRepository;Lcom/linkedin/android/datamanager/DataManager;Ljava/lang/String;Lcom/linkedin/android/pegasus/gen/common/Urn;Lcom/linkedin/android/health/pem/PemAvailabilityTrackingMetadata;Lcom/linkedin/android/tracking/v2/event/PageInstance;)V",
+      "owner": "Lcom/linkedin/android/typeahead/TypeaheadRepository$9;",
+      "name": "<init>",
+      "dex": "classes6.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/profile/components/browsemap/ProfileBrowseMapRepository;",
+          "type": "com.linkedin.android.profile.components.browsemap.ProfileBrowseMapRepository"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Lcom/linkedin/android/datamanager/DataManager;",
+          "type": "com.linkedin.android.datamanager.DataManager"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        },
+        {
+          "name": "arg3",
+          "jvm_type": "Lcom/linkedin/android/pegasus/gen/common/Urn;",
+          "type": "com.linkedin.android.pegasus.gen.common.Urn"
+        },
+        {
+          "name": "arg4",
+          "jvm_type": "Lcom/linkedin/android/health/pem/PemAvailabilityTrackingMetadata;",
+          "type": "com.linkedin.android.health.pem.PemAvailabilityTrackingMetadata"
+        },
+        {
+          "name": "arg5",
+          "jvm_type": "Lcom/linkedin/android/tracking/v2/event/PageInstance;",
+          "type": "com.linkedin.android.tracking.v2.event.PageInstance"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 26,
+          "target": "Lcom/linkedin/android/datamanager/resources/DataManagerBackedResource;-><init>(Lcom/linkedin/android/datamanager/DataManager; Ljava/lang/String; Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;)V",
+          "arguments": [
+            {
+              "expr": "this"
+            },
+            {
+              "expr": "parameter:arg1",
+              "type": "com.linkedin.android.datamanager.DataManager"
+            },
+            {
+              "expr": "parameter:arg2",
+              "type": "java.lang.String"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;->NETWORK_ONLY Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "9454a891a7b59730",
+      "signature": "Lcom/linkedin/android/typeahead/TypeaheadRepository$9;-><init>(Lcom/linkedin/android/profile/components/view/ProfileComponentRepositoryImpl;Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/identity/profile/tetris/ProfileViewModelResponseUseCase;Lcom/linkedin/android/pegasus/gen/common/Urn;Lcom/linkedin/android/tracking/v2/event/PageInstance;Lcom/linkedin/android/infra/data/FlagshipDataManager;)V",
+      "owner": "Lcom/linkedin/android/typeahead/TypeaheadRepository$9;",
+      "name": "<init>",
+      "dex": "classes6.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/profile/components/view/ProfileComponentRepositoryImpl;",
+          "type": "com.linkedin.android.profile.components.view.ProfileComponentRepositoryImpl"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/identity/profile/tetris/ProfileViewModelResponseUseCase;",
+          "type": "com.linkedin.android.pegasus.dash.gen.voyager.dash.identity.profile.tetris.ProfileViewModelResponseUseCase"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "Lcom/linkedin/android/pegasus/gen/common/Urn;",
+          "type": "com.linkedin.android.pegasus.gen.common.Urn"
+        },
+        {
+          "name": "arg3",
+          "jvm_type": "Lcom/linkedin/android/tracking/v2/event/PageInstance;",
+          "type": "com.linkedin.android.tracking.v2.event.PageInstance"
+        },
+        {
+          "name": "arg4",
+          "jvm_type": "Lcom/linkedin/android/infra/data/FlagshipDataManager;",
+          "type": "com.linkedin.android.infra.data.FlagshipDataManager"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "5912a0953f082849",
+      "signature": "Lcom/linkedin/android/typeahead/TypeaheadRepository$9;-><init>(Lcom/linkedin/android/profile/edit/ProfileAddEditRepository;Lcom/linkedin/android/datamanager/DataManager;Ljava/lang/String;Ljava/lang/String;Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/identity/profile/forms/RecommendationInitiationContext;Lcom/linkedin/android/tracking/v2/event/PageInstance;)V",
+      "owner": "Lcom/linkedin/android/typeahead/TypeaheadRepository$9;",
+      "name": "<init>",
+      "dex": "classes6.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/profile/edit/ProfileAddEditRepository;",
+          "type": "com.linkedin.android.profile.edit.ProfileAddEditRepository"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Lcom/linkedin/android/datamanager/DataManager;",
+          "type": "com.linkedin.android.datamanager.DataManager"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        },
+        {
+          "name": "arg3",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        },
+        {
+          "name": "arg4",
+          "jvm_type": "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/identity/profile/forms/RecommendationInitiationContext;",
+          "type": "com.linkedin.android.pegasus.dash.gen.voyager.dash.identity.profile.forms.RecommendationInitiationContext"
+        },
+        {
+          "name": "arg5",
+          "jvm_type": "Lcom/linkedin/android/tracking/v2/event/PageInstance;",
+          "type": "com.linkedin.android.tracking.v2.event.PageInstance"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 26,
+          "target": "Lcom/linkedin/android/datamanager/resources/DataManagerBackedResource;-><init>(Lcom/linkedin/android/datamanager/DataManager; Ljava/lang/String; Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;)V",
+          "arguments": [
+            {
+              "expr": "this"
+            },
+            {
+              "expr": "parameter:arg1",
+              "type": "com.linkedin.android.datamanager.DataManager"
+            },
+            {
+              "expr": "parameter:arg2",
+              "type": "java.lang.String"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;->NETWORK_ONLY Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "ba22303bc67f1994",
+      "signature": "Lcom/linkedin/android/typeahead/TypeaheadRepository$9;-><init>(Lcom/linkedin/android/profile/edit/treasury/TreasuryItemRepositoryImpl;Lcom/linkedin/android/datamanager/DataManager;Lcom/linkedin/android/pegasus/gen/common/Urn;Lcom/linkedin/android/pegasus/gen/common/Urn;Lcom/linkedin/android/tracking/v2/event/PageInstance;)V",
+      "owner": "Lcom/linkedin/android/typeahead/TypeaheadRepository$9;",
+      "name": "<init>",
+      "dex": "classes6.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/profile/edit/treasury/TreasuryItemRepositoryImpl;",
+          "type": "com.linkedin.android.profile.edit.treasury.TreasuryItemRepositoryImpl"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Lcom/linkedin/android/datamanager/DataManager;",
+          "type": "com.linkedin.android.datamanager.DataManager"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "Lcom/linkedin/android/pegasus/gen/common/Urn;",
+          "type": "com.linkedin.android.pegasus.gen.common.Urn"
+        },
+        {
+          "name": "arg3",
+          "jvm_type": "Lcom/linkedin/android/pegasus/gen/common/Urn;",
+          "type": "com.linkedin.android.pegasus.gen.common.Urn"
+        },
+        {
+          "name": "arg4",
+          "jvm_type": "Lcom/linkedin/android/tracking/v2/event/PageInstance;",
+          "type": "com.linkedin.android.tracking.v2.event.PageInstance"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 28,
+          "target": "Lcom/linkedin/android/datamanager/resources/DataManagerBackedResource;-><init>(Lcom/linkedin/android/datamanager/DataManager; Ljava/lang/String; Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;)V",
+          "arguments": [
+            {
+              "expr": "this"
+            },
+            {
+              "expr": "parameter:arg1",
+              "type": "com.linkedin.android.datamanager.DataManager"
+            },
+            0,
+            {
+              "expr": "field:Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;->NETWORK_ONLY Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "879eb5b042e58bf6",
+      "signature": "Lcom/linkedin/android/typeahead/TypeaheadRepository$9;-><init>(Lcom/linkedin/android/profile/edit/treasury/TreasuryItemRepositoryImpl;Lcom/linkedin/android/infra/data/FlagshipDataManager;Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/identity/profile/treasury/TreasuryMediaForCreate;Lcom/linkedin/android/pegasus/gen/common/Urn;Lcom/linkedin/android/tracking/v2/event/PageInstance;)V",
+      "owner": "Lcom/linkedin/android/typeahead/TypeaheadRepository$9;",
+      "name": "<init>",
+      "dex": "classes6.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/profile/edit/treasury/TreasuryItemRepositoryImpl;",
+          "type": "com.linkedin.android.profile.edit.treasury.TreasuryItemRepositoryImpl"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Lcom/linkedin/android/infra/data/FlagshipDataManager;",
+          "type": "com.linkedin.android.infra.data.FlagshipDataManager"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/identity/profile/treasury/TreasuryMediaForCreate;",
+          "type": "com.linkedin.android.pegasus.dash.gen.voyager.dash.identity.profile.treasury.TreasuryMediaForCreate"
+        },
+        {
+          "name": "arg3",
+          "jvm_type": "Lcom/linkedin/android/pegasus/gen/common/Urn;",
+          "type": "com.linkedin.android.pegasus.gen.common.Urn"
+        },
+        {
+          "name": "arg4",
+          "jvm_type": "Lcom/linkedin/android/tracking/v2/event/PageInstance;",
+          "type": "com.linkedin.android.tracking.v2.event.PageInstance"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 28,
+          "target": "Lcom/linkedin/android/datamanager/resources/DataManagerBackedResource;-><init>(Lcom/linkedin/android/datamanager/DataManager; Ljava/lang/String; Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;)V",
+          "arguments": [
+            {
+              "expr": "this"
+            },
+            {
+              "expr": "parameter:arg1",
+              "type": "com.linkedin.android.infra.data.FlagshipDataManager"
+            },
+            0,
+            {
+              "expr": "field:Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;->NETWORK_ONLY Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "baf15077cf985938",
+      "signature": "Lcom/linkedin/android/typeahead/TypeaheadRepository$9;-><init>(Lcom/linkedin/android/search/starter/news/SearchNewsRepository;Lcom/linkedin/android/datamanager/DataManager;Ljava/lang/String;Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;Lcom/linkedin/android/tracking/v2/event/PageInstance;Ljava/lang/String;Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;)V",
+      "owner": "Lcom/linkedin/android/typeahead/TypeaheadRepository$9;",
+      "name": "<init>",
+      "dex": "classes6.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/search/starter/news/SearchNewsRepository;",
+          "type": "com.linkedin.android.search.starter.news.SearchNewsRepository"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Lcom/linkedin/android/datamanager/DataManager;",
+          "type": "com.linkedin.android.datamanager.DataManager"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        },
+        {
+          "name": "arg3",
+          "jvm_type": "Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;",
+          "type": "com.linkedin.android.datamanager.resources.DataManagerRequestType"
+        },
+        {
+          "name": "arg4",
+          "jvm_type": "Lcom/linkedin/android/tracking/v2/event/PageInstance;",
+          "type": "com.linkedin.android.tracking.v2.event.PageInstance"
+        },
+        {
+          "name": "arg5",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        },
+        {
+          "name": "arg6",
+          "jvm_type": "Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;",
+          "type": "com.linkedin.android.datamanager.resources.DataManagerRequestType"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 24,
+          "target": "Lcom/linkedin/android/datamanager/resources/DataManagerBackedResource;-><init>(Lcom/linkedin/android/datamanager/DataManager; Ljava/lang/String; Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;)V",
+          "arguments": [
+            {
+              "expr": "this"
+            },
+            {
+              "expr": "parameter:arg1",
+              "type": "com.linkedin.android.datamanager.DataManager"
+            },
+            {
+              "expr": "parameter:arg2",
+              "type": "java.lang.String"
+            },
+            {
+              "expr": "parameter:arg3",
+              "type": "com.linkedin.android.datamanager.resources.DataManagerRequestType"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "ed3b69546f5b03ec",
+      "signature": "Lcom/linkedin/android/typeahead/TypeaheadRepository$9;-><init>(Lcom/linkedin/android/sharing/framework/UGCPostRepositoryImpl;Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/contentcreation/ShareForCreate;Lcom/linkedin/android/tracking/v2/event/PageInstance;Ljava/util/Set;Lcom/linkedin/android/infra/data/FlagshipDataManager;Ljava/lang/String;)V",
+      "owner": "Lcom/linkedin/android/typeahead/TypeaheadRepository$9;",
+      "name": "<init>",
+      "dex": "classes6.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/sharing/framework/UGCPostRepositoryImpl;",
+          "type": "com.linkedin.android.sharing.framework.UGCPostRepositoryImpl"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/contentcreation/ShareForCreate;",
+          "type": "com.linkedin.android.pegasus.dash.gen.voyager.dash.contentcreation.ShareForCreate"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "Lcom/linkedin/android/tracking/v2/event/PageInstance;",
+          "type": "com.linkedin.android.tracking.v2.event.PageInstance"
+        },
+        {
+          "name": "arg3",
+          "jvm_type": "Ljava/util/Set;",
+          "type": "java.util.Set"
+        },
+        {
+          "name": "arg4",
+          "jvm_type": "Lcom/linkedin/android/infra/data/FlagshipDataManager;",
+          "type": "com.linkedin.android.infra.data.FlagshipDataManager"
+        },
+        {
+          "name": "arg5",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 28,
+          "target": "Lcom/linkedin/android/datamanager/resources/DataManagerBackedResource;-><init>(Lcom/linkedin/android/datamanager/DataManager; Ljava/lang/String; Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;)V",
+          "arguments": [
+            {
+              "expr": "this"
+            },
+            {
+              "expr": "parameter:arg4",
+              "type": "com.linkedin.android.infra.data.FlagshipDataManager"
+            },
+            {
+              "expr": "parameter:arg5",
+              "type": "java.lang.String"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;->NETWORK_ONLY Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "9d89c3121d3f325f",
+      "signature": "Lcom/linkedin/android/typeahead/TypeaheadRepository$9;-><init>(Lcom/linkedin/android/sharing/framework/UGCPostRepositoryImpl;Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/contentcreation/ShareForUpdateWithId;Lcom/linkedin/android/tracking/v2/event/PageInstance;Ljava/util/Set;Lcom/linkedin/android/infra/data/FlagshipDataManager;Ljava/lang/String;)V",
+      "owner": "Lcom/linkedin/android/typeahead/TypeaheadRepository$9;",
+      "name": "<init>",
+      "dex": "classes6.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/sharing/framework/UGCPostRepositoryImpl;",
+          "type": "com.linkedin.android.sharing.framework.UGCPostRepositoryImpl"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/contentcreation/ShareForUpdateWithId;",
+          "type": "com.linkedin.android.pegasus.dash.gen.voyager.dash.contentcreation.ShareForUpdateWithId"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "Lcom/linkedin/android/tracking/v2/event/PageInstance;",
+          "type": "com.linkedin.android.tracking.v2.event.PageInstance"
+        },
+        {
+          "name": "arg3",
+          "jvm_type": "Ljava/util/Set;",
+          "type": "java.util.Set"
+        },
+        {
+          "name": "arg4",
+          "jvm_type": "Lcom/linkedin/android/infra/data/FlagshipDataManager;",
+          "type": "com.linkedin.android.infra.data.FlagshipDataManager"
+        },
+        {
+          "name": "arg5",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 28,
+          "target": "Lcom/linkedin/android/datamanager/resources/DataManagerBackedResource;-><init>(Lcom/linkedin/android/datamanager/DataManager; Ljava/lang/String; Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;)V",
+          "arguments": [
+            {
+              "expr": "this"
+            },
+            {
+              "expr": "parameter:arg4",
+              "type": "com.linkedin.android.infra.data.FlagshipDataManager"
+            },
+            {
+              "expr": "parameter:arg5",
+              "type": "java.lang.String"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;->NETWORK_ONLY Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "c735e17e79287262",
+      "signature": "Lcom/linkedin/android/typeahead/TypeaheadRepository$9;-><init>(Lcom/linkedin/android/sharing/pages/preview/UrlPreviewRepository;Lcom/linkedin/android/pegasus/gen/common/Urn;Ljava/lang/String;Lcom/linkedin/android/tracking/v2/event/PageInstance;Lcom/linkedin/android/infra/data/FlagshipDataManager;Ljava/lang/String;)V",
+      "owner": "Lcom/linkedin/android/typeahead/TypeaheadRepository$9;",
+      "name": "<init>",
+      "dex": "classes6.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/sharing/pages/preview/UrlPreviewRepository;",
+          "type": "com.linkedin.android.sharing.pages.preview.UrlPreviewRepository"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Lcom/linkedin/android/pegasus/gen/common/Urn;",
+          "type": "com.linkedin.android.pegasus.gen.common.Urn"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        },
+        {
+          "name": "arg3",
+          "jvm_type": "Lcom/linkedin/android/tracking/v2/event/PageInstance;",
+          "type": "com.linkedin.android.tracking.v2.event.PageInstance"
+        },
+        {
+          "name": "arg4",
+          "jvm_type": "Lcom/linkedin/android/infra/data/FlagshipDataManager;",
+          "type": "com.linkedin.android.infra.data.FlagshipDataManager"
+        },
+        {
+          "name": "arg5",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 28,
+          "target": "Lcom/linkedin/android/datamanager/resources/DataManagerBackedResource;-><init>(Lcom/linkedin/android/datamanager/DataManager; Ljava/lang/String; Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;)V",
+          "arguments": [
+            {
+              "expr": "this"
+            },
+            {
+              "expr": "parameter:arg4",
+              "type": "com.linkedin.android.infra.data.FlagshipDataManager"
+            },
+            {
+              "expr": "parameter:arg5",
+              "type": "java.lang.String"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;->NETWORK_ONLY Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "5c684bce7868c1f5",
+      "signature": "Lcom/linkedin/android/typeahead/TypeaheadRepository$9;-><init>(Lcom/linkedin/android/typeahead/TypeaheadRepository;Lcom/linkedin/android/datamanager/DataManager;Ljava/lang/String;Lcom/linkedin/android/typeahead/TypeaheadRouteParams;Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/search/TypeaheadQueryForInput;Lcom/linkedin/android/tracking/v2/event/PageInstance;)V",
+      "owner": "Lcom/linkedin/android/typeahead/TypeaheadRepository$9;",
+      "name": "<init>",
+      "dex": "classes6.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/typeahead/TypeaheadRepository;",
+          "type": "com.linkedin.android.typeahead.TypeaheadRepository"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Lcom/linkedin/android/datamanager/DataManager;",
+          "type": "com.linkedin.android.datamanager.DataManager"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        },
+        {
+          "name": "arg3",
+          "jvm_type": "Lcom/linkedin/android/typeahead/TypeaheadRouteParams;",
+          "type": "com.linkedin.android.typeahead.TypeaheadRouteParams"
+        },
+        {
+          "name": "arg4",
+          "jvm_type": "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/search/TypeaheadQueryForInput;",
+          "type": "com.linkedin.android.pegasus.dash.gen.voyager.dash.search.TypeaheadQueryForInput"
+        },
+        {
+          "name": "arg5",
+          "jvm_type": "Lcom/linkedin/android/tracking/v2/event/PageInstance;",
+          "type": "com.linkedin.android.tracking.v2.event.PageInstance"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 26,
+          "target": "Lcom/linkedin/android/datamanager/resources/DataManagerBackedResource;-><init>(Lcom/linkedin/android/datamanager/DataManager; Ljava/lang/String; Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;)V",
+          "arguments": [
+            {
+              "expr": "this"
+            },
+            {
+              "expr": "parameter:arg1",
+              "type": "com.linkedin.android.datamanager.DataManager"
+            },
+            {
+              "expr": "parameter:arg2",
+              "type": "java.lang.String"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;->CACHE_THEN_NETWORK Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "a9614a6b4f3246e3",
+      "signature": "Lcom/linkedin/android/typeahead/TypeaheadRepository$9;-><init>(Lcom/linkedin/android/typeahead/TypeaheadRouteParams;Lcom/linkedin/android/typeahead/sharing/TypeaheadSharingMentionsRepository;Ljava/lang/String;Lcom/linkedin/android/tracking/v2/event/PageInstance;Lcom/linkedin/android/infra/data/FlagshipDataManager;Ljava/lang/String;)V",
+      "owner": "Lcom/linkedin/android/typeahead/TypeaheadRepository$9;",
+      "name": "<init>",
+      "dex": "classes6.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/typeahead/TypeaheadRouteParams;",
+          "type": "com.linkedin.android.typeahead.TypeaheadRouteParams"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Lcom/linkedin/android/typeahead/sharing/TypeaheadSharingMentionsRepository;",
+          "type": "com.linkedin.android.typeahead.sharing.TypeaheadSharingMentionsRepository"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        },
+        {
+          "name": "arg3",
+          "jvm_type": "Lcom/linkedin/android/tracking/v2/event/PageInstance;",
+          "type": "com.linkedin.android.tracking.v2.event.PageInstance"
+        },
+        {
+          "name": "arg4",
+          "jvm_type": "Lcom/linkedin/android/infra/data/FlagshipDataManager;",
+          "type": "com.linkedin.android.infra.data.FlagshipDataManager"
+        },
+        {
+          "name": "arg5",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 28,
+          "target": "Lcom/linkedin/android/datamanager/resources/DataManagerBackedResource;-><init>(Lcom/linkedin/android/datamanager/DataManager; Ljava/lang/String; Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;)V",
+          "arguments": [
+            {
+              "expr": "this"
+            },
+            {
+              "expr": "parameter:arg4",
+              "type": "com.linkedin.android.infra.data.FlagshipDataManager"
+            },
+            {
+              "expr": "parameter:arg5",
+              "type": "java.lang.String"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;->CACHE_THEN_NETWORK Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "cae30b4efea09dd7",
+      "signature": "Lcom/linkedin/android/typeahead/TypeaheadRepository$9;-><init>(Lcom/linkedin/android/typeahead/cluster/TypeaheadClusterRepository;Lcom/linkedin/android/datamanager/DataManager;Ljava/lang/String;Ljava/util/ArrayList;Lcom/linkedin/android/tracking/v2/event/PageInstance;Lcom/linkedin/android/typeahead/TypeaheadRouteParams;)V",
+      "owner": "Lcom/linkedin/android/typeahead/TypeaheadRepository$9;",
+      "name": "<init>",
+      "dex": "classes6.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/typeahead/cluster/TypeaheadClusterRepository;",
+          "type": "com.linkedin.android.typeahead.cluster.TypeaheadClusterRepository"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Lcom/linkedin/android/datamanager/DataManager;",
+          "type": "com.linkedin.android.datamanager.DataManager"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        },
+        {
+          "name": "arg3",
+          "jvm_type": "Ljava/util/ArrayList;",
+          "type": "java.util.ArrayList"
+        },
+        {
+          "name": "arg4",
+          "jvm_type": "Lcom/linkedin/android/tracking/v2/event/PageInstance;",
+          "type": "com.linkedin.android.tracking.v2.event.PageInstance"
+        },
+        {
+          "name": "arg5",
+          "jvm_type": "Lcom/linkedin/android/typeahead/TypeaheadRouteParams;",
+          "type": "com.linkedin.android.typeahead.TypeaheadRouteParams"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 28,
+          "target": "Lcom/linkedin/android/datamanager/resources/DataManagerBackedResource;-><init>(Lcom/linkedin/android/datamanager/DataManager; Ljava/lang/String; Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;)V",
+          "arguments": [
+            {
+              "expr": "this"
+            },
+            {
+              "expr": "parameter:arg1",
+              "type": "com.linkedin.android.datamanager.DataManager"
+            },
+            {
+              "expr": "parameter:arg2",
+              "type": "java.lang.String"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;->CACHE_THEN_NETWORK Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "c411bd3920a577d3",
+      "signature": "Lcom/linkedin/android/typeahead/TypeaheadRepository$9;-><init>(Ljava/util/List;Lcom/linkedin/android/profile/components/VerificationsComponentRepositoryImpl;Ljava/lang/String;Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/identity/profile/InlineVerificationUseCase;Lcom/linkedin/android/infra/data/FlagshipDataManager;Ljava/lang/String;)V",
+      "owner": "Lcom/linkedin/android/typeahead/TypeaheadRepository$9;",
+      "name": "<init>",
+      "dex": "classes6.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Ljava/util/List;",
+          "type": "java.util.List"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Lcom/linkedin/android/profile/components/VerificationsComponentRepositoryImpl;",
+          "type": "com.linkedin.android.profile.components.VerificationsComponentRepositoryImpl"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        },
+        {
+          "name": "arg3",
+          "jvm_type": "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/identity/profile/InlineVerificationUseCase;",
+          "type": "com.linkedin.android.pegasus.dash.gen.voyager.dash.identity.profile.InlineVerificationUseCase"
+        },
+        {
+          "name": "arg4",
+          "jvm_type": "Lcom/linkedin/android/infra/data/FlagshipDataManager;",
+          "type": "com.linkedin.android.infra.data.FlagshipDataManager"
+        },
+        {
+          "name": "arg5",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "de783f6cc92eb3e5",
+      "signature": "Lcom/linkedin/android/typeahead/TypeaheadRepository$9;->getDataManagerRequest()Lcom/linkedin/android/datamanager/DataRequest$Builder;",
+      "owner": "Lcom/linkedin/android/typeahead/TypeaheadRepository$9;",
+      "name": "getDataManagerRequest",
+      "dex": "classes6.dex",
+      "parameters": [],
+      "return_type": "com.linkedin.android.datamanager.DataRequest$Builder",
+      "routes": [],
+      "query_ids": [
+        "voyagerContentcreationDashShares.14eb3970f345c9c1128e0d57197cbf55",
+        "voyagerContentcreationDashShares.b204104430581f83625ea92a74bf7aa4",
+        "voyagerIdentityDashInlineVerification.699f5cdaaa81b813e0df83bd1bcde990",
+        "voyagerIdentityDashProfileEditFormPages.174c17540c01e2b44a2d622dd77baa46",
+        "voyagerIdentityDashProfileEditFormPages.f80676fda0cbd0988531d04407946767",
+        "voyagerIdentityDashProfileTreasuryMedia.f1aa7e24f18d82ca20241a522059cd43",
+        "voyagerIdentityDashProfileViewModelResponses.0f5617224b0230fd1a504119c4ef666f",
+        "voyagerIdentityDashProfiles.f35bfc1b003ef672ba4015c0c74e2e72",
+        "voyagerNewsDashStorylines.b8fc87e4fa77a8c6ed874a631f01416e",
+        "voyagerSearchDashReusableClusteredTypeahead.f7a1c854dcff3faab0f3acd0a13c5001",
+        "voyagerSearchDashReusableTypeahead.c162aca483265abbf2b7e777ef691f78",
+        "voyagerSearchDashSharing.1d0bb4f9645f6fd900da9443b7ebda15",
+        "voyagerSocialDashSocialDetails.6a3e4cffc9533cf974f128331d066042"
+      ],
+      "variables": [
+        {
+          "name": "keywords",
+          "binding": {
+            "expr": "register:v8"
+          },
+          "requiredness": "not established",
+          "offset": 368
+        },
+        {
+          "name": "prependEntityUrns",
+          "binding": {
+            "expr": "register:v3"
+          },
+          "requiredness": "not established",
+          "offset": 394
+        },
+        {
+          "name": "nonMemberActorUrn",
+          "binding": {
+            "expr": "register:v12"
+          },
+          "requiredness": "not established",
+          "offset": 410
+        },
+        {
+          "name": "clusters",
+          "binding": {
+            "expr": "register:v10"
+          },
+          "requiredness": "not established",
+          "offset": 594
+        },
+        {
+          "name": "ids",
+          "binding": {
+            "expr": "register:v9"
+          },
+          "requiredness": "not established",
+          "offset": 1486
+        },
+        {
+          "name": "resourceKey",
+          "binding": {
+            "expr": "toString(register:v9)",
+            "result_of": "Lcom/linkedin/android/pegasus/gen/common/Urn;->toString()Ljava/lang/String;"
+          },
+          "requiredness": "not established",
+          "offset": 1674
+        },
+        {
+          "name": "sectionUrn",
+          "binding": {
+            "expr": "register:v1"
+          },
+          "requiredness": "not established",
+          "offset": 1690
+        },
+        {
+          "name": "profileEntityUrn",
+          "binding": {
+            "expr": "toString(register:v9)",
+            "result_of": "Lcom/linkedin/android/pegasus/gen/common/Urn;->toString()Ljava/lang/String;"
+          },
+          "requiredness": "not established",
+          "offset": 1798
+        },
+        {
+          "name": "profileEditFormType",
+          "binding": {
+            "expr": "register:v0"
+          },
+          "requiredness": "not established",
+          "offset": 2114
+        },
+        {
+          "name": "recommendationInitiationContext",
+          "binding": {
+            "expr": "build(register:v1)",
+            "result_of": "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/identity/profile/forms/RecommendationInitiationContextForInput$Builder;->build()Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/identity/profile/forms/RecommendationInitiationContextForInput;"
+          },
+          "requiredness": "not established",
+          "offset": 2126
+        },
+        {
+          "name": "profileEditFormType",
+          "binding": {
+            "expr": "register:v10"
+          },
+          "requiredness": "not established",
+          "offset": 2264
+        },
+        {
+          "name": "contextUrn",
+          "binding": {
+            "expr": "valueOf(register:v8)",
+            "result_of": "Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;"
+          },
+          "requiredness": "not established",
+          "offset": 2274
+        },
+        {
+          "name": "profileUrn",
+          "binding": {
+            "expr": "register:v0"
+          },
+          "requiredness": "not established",
+          "offset": 2438
+        },
+        {
+          "name": "start",
+          "binding": {
+            "expr": "register:v1"
+          },
+          "requiredness": "not established",
+          "offset": 2450
+        },
+        {
+          "name": "companyUrn",
+          "binding": {
+            "expr": "register:v11"
+          },
+          "requiredness": "not established",
+          "offset": 2596
+        },
+        {
+          "name": "formElementInputs",
+          "binding": {
+            "expr": "register:v7"
+          },
+          "requiredness": "not established",
+          "offset": 2612
+        },
+        {
+          "name": "type",
+          "binding": {
+            "expr": "register:v0"
+          },
+          "requiredness": "not established",
+          "offset": 2772
+        },
+        {
+          "name": "filterQuery",
+          "binding": {
+            "expr": "register:v2"
+          },
+          "requiredness": "not established",
+          "offset": 2798
+        }
+      ],
+      "response_fields": [
+        "createContentcreationDashShares",
+        "deleteIdentityDashProfileTreasuryMedia",
+        "doDeleteProfileEntityV2IdentityDashProfileEditFormPages",
+        "identityDashInlineVerificationByEligibility",
+        "identityDashProfileEditFormPagesByRecommendationInitiationContext",
+        "identityDashProfileViewModelResponsesByUseCase",
+        "identityDashProfilesByBrowsemap",
+        "newsDashStorylinesByTopStories",
+        "searchDashReusableClusteredTypeaheadByEmptyClusteredQuery",
+        "searchDashReusableTypeaheadByEmptyQuery",
+        "searchDashSharingByBlended",
+        "updateContentcreationDashShares"
+      ],
+      "model_types": [
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/contentcreation/IngestedContentAuthorizedEntityForInput$Builder;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/contentcreation/IngestedContentAuthorizedEntityUnionForInput$Builder;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/contentcreation/Share;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/identity/profile/BrowsemapUpsellInfo;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/identity/profile/InlineVerification;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/identity/profile/Profile;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/identity/profile/forms/ProfileEditFormPage;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/identity/profile/forms/ProfileEditFormPageSaveResponse;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/identity/profile/forms/RecommendationInitiationContext;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/identity/profile/forms/RecommendationInitiationContextForInput$Builder;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/identity/profile/tetris/ProfileViewModelResponse;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/news/Storyline;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/search/TypeaheadQueryForInput;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/search/typeahead/TypeaheadClusterViewModel;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/search/typeahead/TypeaheadMetadata;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/search/typeahead/TypeaheadViewModel;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/social/SocialDetail;",
+        "Lcom/linkedin/android/pegasus/gen/collection/CollectionTemplate;",
+        "Lcom/linkedin/android/pegasus/gen/collection/CollectionTemplateBuilder;",
+        "Lcom/linkedin/android/pegasus/gen/graphql/GraphQLEntityResponseBuilder;",
+        "Lcom/linkedin/android/pegasus/gen/graphql/GraphQLResultResponseBuilder;"
+      ],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 304,
+          "target": "Lcom/linkedin/android/typeahead/TypeaheadRoutes;->getTypeaheadCount(Lcom/linkedin/android/typeahead/TypeaheadRouteParams;)Ljava/lang/Integer;",
+          "arguments": [
+            {
+              "expr": "register:v9"
+            }
+          ]
+        },
+        {
+          "offset": 368,
+          "target": "Lcom/linkedin/graphql/client/Query;->setVariable(Ljava/lang/Object; Ljava/lang/String;)V",
+          "arguments": [
+            {
+              "new": "Lcom/linkedin/graphql/client/Query;",
+              "expr": "new:Lcom/linkedin/graphql/client/Query;.setQueryName(SearchDashSharingByBlended)",
+              "constructor_arguments": []
+            },
+            {
+              "expr": "register:v8"
+            },
+            "keywords"
+          ]
+        },
+        {
+          "offset": 378,
+          "target": "Lcom/linkedin/graphql/client/Query;->setVariable(Ljava/lang/Object; Ljava/lang/String;)V",
+          "arguments": [
+            {
+              "expr": "register:v4"
+            },
+            {
+              "expr": "register:v1"
+            },
+            {
+              "expr": "register:v2"
+            }
+          ]
+        },
+        {
+          "offset": 394,
+          "target": "Lcom/linkedin/graphql/client/Query;->setVariable(Ljava/lang/Object; Ljava/lang/String;)V",
+          "arguments": [
+            {
+              "expr": "register:v4"
+            },
+            {
+              "expr": "register:v3"
+            },
+            "prependEntityUrns"
+          ]
+        },
+        {
+          "offset": 410,
+          "target": "Lcom/linkedin/graphql/client/Query;->setVariable(Ljava/lang/Object; Ljava/lang/String;)V",
+          "arguments": [
+            {
+              "expr": "register:v4"
+            },
+            {
+              "expr": "register:v12"
+            },
+            "nonMemberActorUrn"
+          ]
+        },
+        {
+          "offset": 416,
+          "target": "Lcom/linkedin/android/infra/graphql/BaseGraphQLClient;->generateRequestBuilder(Lcom/linkedin/graphql/client/Query;)Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;",
+          "arguments": [
+            {
+              "expr": "register:v0"
+            },
+            {
+              "expr": "register:v4"
+            }
+          ]
+        },
+        {
+          "offset": 452,
+          "target": "Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;->withToplevelField(Ljava/lang/String; Lcom/linkedin/data/lite/DataTemplateBuilder;)V",
+          "arguments": [
+            {
+              "expr": "generateRequestBuilder(register:v0,register:v4)",
+              "result_of": "Lcom/linkedin/android/infra/graphql/BaseGraphQLClient;->generateRequestBuilder(Lcom/linkedin/graphql/client/Query;)Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;"
+            },
+            "searchDashSharingByBlended",
+            {
+              "new": "Lcom/linkedin/android/pegasus/gen/collection/CollectionTemplateBuilder;",
+              "expr": "new:Lcom/linkedin/android/pegasus/gen/collection/CollectionTemplateBuilder;",
+              "constructor_arguments": [
+                {
+                  "expr": "field:Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/search/typeahead/TypeaheadViewModel;->BUILDER Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/search/typeahead/TypeaheadViewModelBuilder;"
+                },
+                {
+                  "expr": "field:Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/search/typeahead/TypeaheadMetadata;->BUILDER Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/search/typeahead/TypeaheadMetadataBuilder;"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "offset": 528,
+          "target": "Lcom/linkedin/android/infra/metrics/PemReporterUtil;->attachToRequestBuilder(Lcom/linkedin/android/datamanager/DataRequest$Builder; Lcom/linkedin/android/pem/PemTracker; Ljava/util/Set; Lcom/linkedin/android/tracking/v2/event/PageInstance; Ljava/util/List;)V",
+          "arguments": [
+            {
+              "expr": "generateRequestBuilder(register:v0,register:v4)",
+              "result_of": "Lcom/linkedin/android/infra/graphql/BaseGraphQLClient;->generateRequestBuilder(Lcom/linkedin/graphql/client/Query;)Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/typeahead/sharing/TypeaheadSharingMentionsRepository;->pemTracker Lcom/linkedin/android/pem/PemTracker;"
+            },
+            {
+              "expr": "singleton(getPemMetadata(Voyager - Search Blended Typeahead,getUseCase(register:v9),singletonList(getTypeaheadType(register:v9))))",
+              "result_of": "Ljava/util/Collections;->singleton(Ljava/lang/Object;)Ljava/util/Set;"
+            },
+            {
+              "expr": "register:v11"
+            },
+            {
+              "expr": "register:v7"
+            }
+          ]
+        },
+        {
+          "offset": 594,
+          "target": "Lcom/linkedin/graphql/client/Query;->setVariable(Ljava/lang/Object; Ljava/lang/String;)V",
+          "arguments": [
+            {
+              "new": "Lcom/linkedin/graphql/client/Query;",
+              "expr": "new:Lcom/linkedin/graphql/client/Query;.setQueryName(SearchDashReusableClusteredTypeaheadByEmptyQuery)",
+              "constructor_arguments": []
+            },
+            {
+              "expr": "register:v10"
+            },
+            "clusters"
+          ]
+        },
+        {
+          "offset": 600,
+          "target": "Lcom/linkedin/android/infra/graphql/BaseGraphQLClient;->generateRequestBuilder(Lcom/linkedin/graphql/client/Query;)Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/typeahead/cluster/TypeaheadClusterRepository;->searchGraphQLClient Lcom/linkedin/android/search/graphql/SearchGraphQLClient;"
+            },
+            {
+              "new": "Lcom/linkedin/graphql/client/Query;",
+              "expr": "new:Lcom/linkedin/graphql/client/Query;.setQueryName(SearchDashReusableClusteredTypeaheadByEmptyQuery)",
+              "constructor_arguments": []
+            }
+          ]
+        },
+        {
+          "offset": 636,
+          "target": "Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;->withToplevelField(Ljava/lang/String; Lcom/linkedin/data/lite/DataTemplateBuilder;)V",
+          "arguments": [
+            {
+              "expr": "generateRequestBuilder(field:Lcom/linkedin/android/typeahead/cluster/TypeaheadClusterRepository;->searchGraphQLClient Lcom/linkedin/android/search/graphql/SearchGraphQLClient;,new:Lcom/linkedin/graphql/client/Query;.setQueryName(SearchDashReusableClusteredTypeaheadByEmptyQuery))",
+              "result_of": "Lcom/linkedin/android/infra/graphql/BaseGraphQLClient;->generateRequestBuilder(Lcom/linkedin/graphql/client/Query;)Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;"
+            },
+            "searchDashReusableClusteredTypeaheadByEmptyClusteredQuery",
+            {
+              "new": "Lcom/linkedin/android/pegasus/gen/collection/CollectionTemplateBuilder;",
+              "expr": "new:Lcom/linkedin/android/pegasus/gen/collection/CollectionTemplateBuilder;",
+              "constructor_arguments": [
+                {
+                  "expr": "field:Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/search/typeahead/TypeaheadClusterViewModel;->BUILDER Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/search/typeahead/TypeaheadClusterViewModelBuilder;"
+                },
+                {
+                  "expr": "field:Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/search/typeahead/TypeaheadMetadata;->BUILDER Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/search/typeahead/TypeaheadMetadataBuilder;"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "offset": 720,
+          "target": "Lcom/linkedin/android/infra/metrics/PemReporterUtil;->attachToRequestBuilder(Lcom/linkedin/android/datamanager/DataRequest$Builder; Lcom/linkedin/android/pem/PemTracker; Ljava/util/Set; Lcom/linkedin/android/tracking/v2/event/PageInstance; Ljava/util/List;)V",
+          "arguments": [
+            {
+              "expr": "generateRequestBuilder(field:Lcom/linkedin/android/typeahead/cluster/TypeaheadClusterRepository;->searchGraphQLClient Lcom/linkedin/android/search/graphql/SearchGraphQLClient;,new:Lcom/linkedin/graphql/client/Query;.setQueryName(SearchDashReusableClusteredTypeaheadByEmptyQuery))",
+              "result_of": "Lcom/linkedin/android/infra/graphql/BaseGraphQLClient;->generateRequestBuilder(Lcom/linkedin/graphql/client/Query;)Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/typeahead/cluster/TypeaheadClusterRepository;->pemTracker Lcom/linkedin/android/pem/PemTracker;"
+            },
+            {
+              "expr": "singleton(getPemMetadata(Voyager - Search Clustered Empty Typeahead,getUseCase(register:v9),singletonList(getTypeaheadType(register:v9))))",
+              "result_of": "Ljava/util/Collections;->singleton(Ljava/lang/Object;)Ljava/util/Set;"
+            },
+            {
+              "expr": "register:v11"
+            },
+            {
+              "expr": "register:v7"
+            }
+          ]
+        },
+        {
+          "offset": 890,
+          "target": "Lcom/linkedin/android/sharing/graphql/SharingGraphQLClient;->updateUrlPreviewByUrl(Ljava/lang/String; Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/contentcreation/IngestedContentAuthorizedEntityForInput;)Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;",
+          "arguments": [
+            {
+              "expr": "register:v0"
+            },
+            {
+              "expr": "register:v8"
+            },
+            {
+              "expr": "register:v12"
+            }
+          ]
+        },
+        {
+          "offset": 916,
+          "target": "Lcom/linkedin/android/sharing/graphql/SharingGraphQLClient;->updateUrlPreviewByUrl(Ljava/lang/String; Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/contentcreation/IngestedContentAuthorizedEntityForInput;)Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;",
+          "arguments": [
+            {
+              "expr": "register:v0"
+            },
+            {
+              "expr": "register:v8"
+            },
+            {
+              "expr": "register:v7"
+            }
+          ]
+        },
+        {
+          "offset": 956,
+          "target": "Lcom/linkedin/android/infra/metrics/PemReporterUtil;->attachToRequestBuilder(Lcom/linkedin/android/datamanager/DataRequest$Builder; Lcom/linkedin/android/pem/PemTracker; Ljava/util/Set; Lcom/linkedin/android/tracking/v2/event/PageInstance; Ljava/util/List;)V",
+          "arguments": [
+            {
+              "expr": "register:v12"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/sharing/pages/preview/UrlPreviewRepository;->pemTracker Lcom/linkedin/android/pem/PemTracker;"
+            },
+            {
+              "expr": "singleton(field:Lcom/linkedin/android/sharing/pages/SharingPagesPemMetadata;->SHAREBOX_URL_PREVIEW Lcom/linkedin/android/health/pem/PemAvailabilityTrackingMetadata;)",
+              "result_of": "Ljava/util/Collections;->singleton(Ljava/lang/Object;)Ljava/util/Set;"
+            },
+            {
+              "expr": "register:v11"
+            },
+            {
+              "expr": "register:v7"
+            }
+          ]
+        },
+        {
+          "offset": 1026,
+          "target": "Lcom/linkedin/graphql/client/Query;->setVariable(Ljava/lang/Object; Ljava/lang/String;)V",
+          "arguments": [
+            {
+              "new": "Lcom/linkedin/graphql/client/Query;",
+              "expr": "new:Lcom/linkedin/graphql/client/Query;.setQueryName(UpdateContentCreationShares)",
+              "constructor_arguments": []
+            },
+            {
+              "expr": "register:v10"
+            },
+            {
+              "expr": "singleton(field:Lcom/linkedin/android/sharing/pages/SharingPagesPemMetadata;->SHAREBOX_URL_PREVIEW Lcom/linkedin/android/health/pem/PemAvailabilityTrackingMetadata;)",
+              "result_of": "Ljava/util/Collections;->singleton(Ljava/lang/Object;)Ljava/util/Set;"
+            }
+          ]
+        },
+        {
+          "offset": 1032,
+          "target": "Lcom/linkedin/android/infra/graphql/BaseGraphQLClient;->generateRequestBuilder(Lcom/linkedin/graphql/client/Query;)Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/sharing/framework/UGCPostRepositoryImpl;->sharingGraphQLClient Lcom/linkedin/android/sharing/graphql/SharingGraphQLClient;"
+            },
+            {
+              "new": "Lcom/linkedin/graphql/client/Query;",
+              "expr": "new:Lcom/linkedin/graphql/client/Query;.setQueryName(UpdateContentCreationShares)",
+              "constructor_arguments": []
+            }
+          ]
+        },
+        {
+          "offset": 1060,
+          "target": "Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;->withToplevelField(Ljava/lang/String; Lcom/linkedin/data/lite/DataTemplateBuilder;)V",
+          "arguments": [
+            {
+              "expr": "generateRequestBuilder(field:Lcom/linkedin/android/sharing/framework/UGCPostRepositoryImpl;->sharingGraphQLClient Lcom/linkedin/android/sharing/graphql/SharingGraphQLClient;,new:Lcom/linkedin/graphql/client/Query;.setQueryName(UpdateContentCreationShares))",
+              "result_of": "Lcom/linkedin/android/infra/graphql/BaseGraphQLClient;->generateRequestBuilder(Lcom/linkedin/graphql/client/Query;)Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;"
+            },
+            "updateContentcreationDashShares",
+            {
+              "new": "Lcom/linkedin/android/pegasus/gen/graphql/GraphQLEntityResponseBuilder;",
+              "expr": "new:Lcom/linkedin/android/pegasus/gen/graphql/GraphQLEntityResponseBuilder;",
+              "constructor_arguments": [
+                {
+                  "expr": "field:Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/contentcreation/Share;->BUILDER Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/contentcreation/ShareBuilder;"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "offset": 1106,
+          "target": "Lcom/linkedin/android/infra/metrics/PemReporterUtil;->attachToRequestBuilder(Lcom/linkedin/android/datamanager/DataRequest$Builder; Lcom/linkedin/android/pem/PemTracker; Ljava/util/Set; Lcom/linkedin/android/tracking/v2/event/PageInstance; Ljava/util/List;)V",
+          "arguments": [
+            {
+              "expr": "register:v12"
+            },
+            {
+              "expr": "register:v0"
+            },
+            {
+              "expr": "register:v8"
+            },
+            {
+              "expr": "register:v11"
+            },
+            {
+              "expr": "register:v7"
+            }
+          ]
+        },
+        {
+          "offset": 1176,
+          "target": "Lcom/linkedin/graphql/client/Query;->setVariable(Ljava/lang/Object; Ljava/lang/String;)V",
+          "arguments": [
+            {
+              "new": "Lcom/linkedin/graphql/client/Query;",
+              "expr": "new:Lcom/linkedin/graphql/client/Query;.setQueryName(ContentCreationShares)",
+              "constructor_arguments": []
+            },
+            {
+              "expr": "register:v10"
+            },
+            {
+              "expr": "register:v1"
+            }
+          ]
+        },
+        {
+          "offset": 1182,
+          "target": "Lcom/linkedin/android/infra/graphql/BaseGraphQLClient;->generateRequestBuilder(Lcom/linkedin/graphql/client/Query;)Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/sharing/framework/UGCPostRepositoryImpl;->sharingGraphQLClient Lcom/linkedin/android/sharing/graphql/SharingGraphQLClient;"
+            },
+            {
+              "new": "Lcom/linkedin/graphql/client/Query;",
+              "expr": "new:Lcom/linkedin/graphql/client/Query;.setQueryName(ContentCreationShares)",
+              "constructor_arguments": []
+            }
+          ]
+        },
+        {
+          "offset": 1208,
+          "target": "Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;->withToplevelField(Ljava/lang/String; Lcom/linkedin/data/lite/DataTemplateBuilder;)V",
+          "arguments": [
+            {
+              "expr": "generateRequestBuilder(field:Lcom/linkedin/android/sharing/framework/UGCPostRepositoryImpl;->sharingGraphQLClient Lcom/linkedin/android/sharing/graphql/SharingGraphQLClient;,new:Lcom/linkedin/graphql/client/Query;.setQueryName(ContentCreationShares))",
+              "result_of": "Lcom/linkedin/android/infra/graphql/BaseGraphQLClient;->generateRequestBuilder(Lcom/linkedin/graphql/client/Query;)Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;"
+            },
+            "createContentcreationDashShares",
+            {
+              "new": "Lcom/linkedin/android/pegasus/gen/graphql/GraphQLEntityResponseBuilder;",
+              "expr": "new:Lcom/linkedin/android/pegasus/gen/graphql/GraphQLEntityResponseBuilder;",
+              "constructor_arguments": [
+                {
+                  "expr": "field:Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/contentcreation/Share;->BUILDER Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/contentcreation/ShareBuilder;"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "offset": 1246,
+          "target": "Lcom/linkedin/android/infra/metrics/PemReporterUtil;->attachToRequestBuilder(Lcom/linkedin/android/datamanager/DataRequest$Builder; Lcom/linkedin/android/pem/PemTracker; Ljava/util/Set; Lcom/linkedin/android/tracking/v2/event/PageInstance; Ljava/util/List;)V",
+          "arguments": [
+            {
+              "expr": "register:v12"
+            },
+            {
+              "expr": "register:v0"
+            },
+            {
+              "expr": "register:v8"
+            },
+            {
+              "expr": "register:v11"
+            },
+            {
+              "expr": "register:v7"
+            }
+          ]
+        },
+        {
+          "offset": 1304,
+          "target": "Lcom/linkedin/android/infra/graphql/BaseGraphQLClient;->generateRequestBuilder(Lcom/linkedin/graphql/client/Query;)Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/search/starter/news/SearchNewsRepository;->searchGraphQLClient Lcom/linkedin/android/search/graphql/SearchGraphQLClient;"
+            },
+            {
+              "new": "Lcom/linkedin/graphql/client/Query;",
+              "expr": "new:Lcom/linkedin/graphql/client/Query;.setQueryName(SearchHomeNews)",
+              "constructor_arguments": []
+            }
+          ]
+        },
+        {
+          "offset": 1340,
+          "target": "Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;->withToplevelField(Ljava/lang/String; Lcom/linkedin/data/lite/DataTemplateBuilder;)V",
+          "arguments": [
+            {
+              "expr": "generateRequestBuilder(field:Lcom/linkedin/android/search/starter/news/SearchNewsRepository;->searchGraphQLClient Lcom/linkedin/android/search/graphql/SearchGraphQLClient;,new:Lcom/linkedin/graphql/client/Query;.setQueryName(SearchHomeNews))",
+              "result_of": "Lcom/linkedin/android/infra/graphql/BaseGraphQLClient;->generateRequestBuilder(Lcom/linkedin/graphql/client/Query;)Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;"
+            },
+            "newsDashStorylinesByTopStories",
+            {
+              "new": "Lcom/linkedin/android/pegasus/gen/collection/CollectionTemplateBuilder;",
+              "expr": "new:Lcom/linkedin/android/pegasus/gen/collection/CollectionTemplateBuilder;",
+              "constructor_arguments": [
+                {
+                  "expr": "field:Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/news/Storyline;->BUILDER Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/news/StorylineBuilder;"
+                },
+                {
+                  "expr": "field:Lcom/linkedin/restli/common/EmptyRecord;->BUILDER Lcom/linkedin/restli/common/EmptyRecordBuilder;"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "offset": 1382,
+          "target": "Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;->trackingSessionId(Ljava/lang/String;)V",
+          "arguments": [
+            {
+              "expr": "generateRequestBuilder(field:Lcom/linkedin/android/search/starter/news/SearchNewsRepository;->searchGraphQLClient Lcom/linkedin/android/search/graphql/SearchGraphQLClient;,new:Lcom/linkedin/graphql/client/Query;.setQueryName(SearchHomeNews))",
+              "result_of": "Lcom/linkedin/android/infra/graphql/BaseGraphQLClient;->generateRequestBuilder(Lcom/linkedin/graphql/client/Query;)Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;"
+            },
+            {
+              "expr": "register:v9"
+            }
+          ]
+        },
+        {
+          "offset": 1392,
+          "target": "Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;->requestType(Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;)V",
+          "arguments": [
+            {
+              "expr": "generateRequestBuilder(field:Lcom/linkedin/android/search/starter/news/SearchNewsRepository;->searchGraphQLClient Lcom/linkedin/android/search/graphql/SearchGraphQLClient;,new:Lcom/linkedin/graphql/client/Query;.setQueryName(SearchHomeNews))",
+              "result_of": "Lcom/linkedin/android/infra/graphql/BaseGraphQLClient;->generateRequestBuilder(Lcom/linkedin/graphql/client/Query;)Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;"
+            },
+            {
+              "expr": "register:v10"
+            }
+          ]
+        },
+        {
+          "offset": 1414,
+          "target": "Lcom/linkedin/android/infra/metrics/PemReporterUtil;->attachToRequestBuilder(Lcom/linkedin/android/datamanager/DataRequest$Builder; Lcom/linkedin/android/pem/PemTracker; Ljava/util/Set; Lcom/linkedin/android/tracking/v2/event/PageInstance; Ljava/util/List;)V",
+          "arguments": [
+            {
+              "expr": "generateRequestBuilder(field:Lcom/linkedin/android/search/starter/news/SearchNewsRepository;->searchGraphQLClient Lcom/linkedin/android/search/graphql/SearchGraphQLClient;,new:Lcom/linkedin/graphql/client/Query;.setQueryName(SearchHomeNews))",
+              "result_of": "Lcom/linkedin/android/infra/graphql/BaseGraphQLClient;->generateRequestBuilder(Lcom/linkedin/graphql/client/Query;)Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/search/starter/news/SearchNewsRepository;->pemTracker Lcom/linkedin/android/pem/PemTracker;"
+            },
+            {
+              "expr": "singleton(field:Lcom/linkedin/android/news/NewsPemMetadata;->STORYLINE_SUMMARY_IN_SEARCH Lcom/linkedin/android/health/pem/PemAvailabilityTrackingMetadata;)",
+              "result_of": "Ljava/util/Collections;->singleton(Ljava/lang/Object;)Ljava/util/Set;"
+            },
+            {
+              "expr": "register:v11"
+            },
+            {
+              "expr": "register:v7"
+            }
+          ]
+        },
+        {
+          "offset": 1486,
+          "target": "Lcom/linkedin/graphql/client/Query;->setVariable(Ljava/lang/Object; Ljava/lang/String;)V",
+          "arguments": [
+            {
+              "new": "Lcom/linkedin/graphql/client/Query;",
+              "expr": "new:Lcom/linkedin/graphql/client/Query;.setQueryName(SearchLazyLoadedSocialDetailsByIds)",
+              "constructor_arguments": []
+            },
+            {
+              "expr": "register:v9"
+            },
+            "ids"
+          ]
+        },
+        {
+          "offset": 1492,
+          "target": "Lcom/linkedin/android/infra/graphql/BaseGraphQLClient;->generateRequestBuilder(Lcom/linkedin/graphql/client/Query;)Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/search/reusablesearch/SearchFrameworkRepositoryImpl;->searchGraphQLClient Lcom/linkedin/android/search/graphql/SearchGraphQLClient;"
+            },
+            {
+              "new": "Lcom/linkedin/graphql/client/Query;",
+              "expr": "new:Lcom/linkedin/graphql/client/Query;.setQueryName(SearchLazyLoadedSocialDetailsByIds)",
+              "constructor_arguments": []
+            }
+          ]
+        },
+        {
+          "offset": 1510,
+          "target": "Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;->withToplevelArrayField(Ljava/lang/String; Lcom/linkedin/data/lite/DataTemplateBuilder;)V",
+          "arguments": [
+            {
+              "expr": "generateRequestBuilder(field:Lcom/linkedin/android/search/reusablesearch/SearchFrameworkRepositoryImpl;->searchGraphQLClient Lcom/linkedin/android/search/graphql/SearchGraphQLClient;,new:Lcom/linkedin/graphql/client/Query;.setQueryName(SearchLazyLoadedSocialDetailsByIds))",
+              "result_of": "Lcom/linkedin/android/infra/graphql/BaseGraphQLClient;->generateRequestBuilder(Lcom/linkedin/graphql/client/Query;)Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;"
+            },
+            "socialDashSocialDetailsByIds",
+            {
+              "expr": "field:Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/social/SocialDetail;->BUILDER Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/social/SocialDetailBuilder;"
+            }
+          ]
+        },
+        {
+          "offset": 1548,
+          "target": "Lcom/linkedin/android/infra/metrics/PemReporterUtil;->attachToGraphQLRequestBuilder(Lcom/linkedin/android/datamanager/DataRequest$Builder; Lcom/linkedin/android/pem/PemTracker; Ljava/util/Set; Lcom/linkedin/android/tracking/v2/event/PageInstance;)V",
+          "arguments": [
+            {
+              "expr": "generateRequestBuilder(field:Lcom/linkedin/android/search/reusablesearch/SearchFrameworkRepositoryImpl;->searchGraphQLClient Lcom/linkedin/android/search/graphql/SearchGraphQLClient;,new:Lcom/linkedin/graphql/client/Query;.setQueryName(SearchLazyLoadedSocialDetailsByIds))",
+              "result_of": "Lcom/linkedin/android/infra/graphql/BaseGraphQLClient;->generateRequestBuilder(Lcom/linkedin/graphql/client/Query;)Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/search/reusablesearch/SearchFrameworkRepositoryImpl;->pemTracker Lcom/linkedin/android/pem/PemTracker;"
+            },
+            {
+              "expr": "singleton(register:v10)",
+              "result_of": "Ljava/util/Collections;->singleton(Ljava/lang/Object;)Ljava/util/Set;"
+            },
+            {
+              "expr": "register:v11"
+            }
+          ]
+        },
+        {
+          "offset": 1580,
+          "target": "Lcom/linkedin/android/profile/graphql/ProfileGraphQLClient;->createProfileTreasuryMedia(Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/identity/profile/treasury/TreasuryMediaForCreate; Ljava/lang/String;)Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/profile/edit/treasury/TreasuryItemRepositoryImpl;->profileGraphQLClient Lcom/linkedin/android/profile/graphql/ProfileGraphQLClient;"
+            },
+            {
+              "expr": "register:v9"
+            },
+            {
+              "expr": "toString(register:v10)",
+              "result_of": "Lcom/linkedin/android/pegasus/gen/common/Urn;->toString()Ljava/lang/String;"
+            }
+          ]
+        },
+        {
+          "offset": 1674,
+          "target": "Lcom/linkedin/graphql/client/Query;->setVariable(Ljava/lang/Object; Ljava/lang/String;)V",
+          "arguments": [
+            {
+              "expr": "m(field:Lcom/linkedin/android/profile/edit/treasury/TreasuryItemRepositoryImpl;->profileGraphQLClient Lcom/linkedin/android/profile/graphql/ProfileGraphQLClient;,voyagerIdentityDashProfileTreasuryMedia.f1aa7e24f18d82ca20241a522059cd43,DeleteProfileTreasuryMedia)",
+              "result_of": "Lcom/linkedin/android/forms/FormsRepository$1$$ExternalSyntheticOutline0;->m(Lcom/linkedin/android/profile/graphql/ProfileGraphQLClient; Ljava/lang/String; Ljava/lang/String;)Lcom/linkedin/graphql/client/Query;"
+            },
+            {
+              "expr": "toString(register:v9)",
+              "result_of": "Lcom/linkedin/android/pegasus/gen/common/Urn;->toString()Ljava/lang/String;"
+            },
+            "resourceKey"
+          ]
+        },
+        {
+          "offset": 1690,
+          "target": "Lcom/linkedin/graphql/client/Query;->setVariable(Ljava/lang/Object; Ljava/lang/String;)V",
+          "arguments": [
+            {
+              "expr": "register:v2"
+            },
+            {
+              "expr": "register:v1"
+            },
+            "sectionUrn"
+          ]
+        },
+        {
+          "offset": 1696,
+          "target": "Lcom/linkedin/android/infra/graphql/BaseGraphQLClient;->generateRequestBuilder(Lcom/linkedin/graphql/client/Query;)Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;",
+          "arguments": [
+            {
+              "expr": "register:v12"
+            },
+            {
+              "expr": "register:v2"
+            }
+          ]
+        },
+        {
+          "offset": 1722,
+          "target": "Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;->withToplevelField(Ljava/lang/String; Lcom/linkedin/data/lite/DataTemplateBuilder;)V",
+          "arguments": [
+            {
+              "expr": "generateRequestBuilder(register:v12,register:v2)",
+              "result_of": "Lcom/linkedin/android/infra/graphql/BaseGraphQLClient;->generateRequestBuilder(Lcom/linkedin/graphql/client/Query;)Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;"
+            },
+            "deleteIdentityDashProfileTreasuryMedia",
+            {
+              "new": "Lcom/linkedin/android/pegasus/gen/graphql/GraphQLEntityResponseBuilder;",
+              "expr": "new:Lcom/linkedin/android/pegasus/gen/graphql/GraphQLEntityResponseBuilder;",
+              "constructor_arguments": [
+                {
+                  "expr": "field:Lcom/linkedin/restli/common/EmptyRecord;->BUILDER Lcom/linkedin/restli/common/EmptyRecordBuilder;"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "offset": 1798,
+          "target": "Lcom/linkedin/graphql/client/Query;->setVariable(Ljava/lang/Object; Ljava/lang/String;)V",
+          "arguments": [
+            {
+              "expr": "m(field:Lcom/linkedin/android/profile/edit/ProfileAddEditRepository;->profileGraphQLClient Lcom/linkedin/android/profile/graphql/ProfileGraphQLClient;,voyagerIdentityDashProfileEditFormPages.174c17540c01e2b44a2d622dd77baa46,ProfileEditDelete)",
+              "result_of": "Lcom/linkedin/android/forms/FormsRepository$1$$ExternalSyntheticOutline0;->m(Lcom/linkedin/android/profile/graphql/ProfileGraphQLClient; Ljava/lang/String; Ljava/lang/String;)Lcom/linkedin/graphql/client/Query;"
+            },
+            {
+              "expr": "toString(register:v9)",
+              "result_of": "Lcom/linkedin/android/pegasus/gen/common/Urn;->toString()Ljava/lang/String;"
+            },
+            "profileEntityUrn"
+          ]
+        },
+        {
+          "offset": 1804,
+          "target": "Lcom/linkedin/android/infra/graphql/BaseGraphQLClient;->generateRequestBuilder(Lcom/linkedin/graphql/client/Query;)Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/profile/edit/ProfileAddEditRepository;->profileGraphQLClient Lcom/linkedin/android/profile/graphql/ProfileGraphQLClient;"
+            },
+            {
+              "expr": "m(field:Lcom/linkedin/android/profile/edit/ProfileAddEditRepository;->profileGraphQLClient Lcom/linkedin/android/profile/graphql/ProfileGraphQLClient;,voyagerIdentityDashProfileEditFormPages.174c17540c01e2b44a2d622dd77baa46,ProfileEditDelete)",
+              "result_of": "Lcom/linkedin/android/forms/FormsRepository$1$$ExternalSyntheticOutline0;->m(Lcom/linkedin/android/profile/graphql/ProfileGraphQLClient; Ljava/lang/String; Ljava/lang/String;)Lcom/linkedin/graphql/client/Query;"
+            }
+          ]
+        },
+        {
+          "offset": 1830,
+          "target": "Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;->withToplevelField(Ljava/lang/String; Lcom/linkedin/data/lite/DataTemplateBuilder;)V",
+          "arguments": [
+            {
+              "expr": "generateRequestBuilder(field:Lcom/linkedin/android/profile/edit/ProfileAddEditRepository;->profileGraphQLClient Lcom/linkedin/android/profile/graphql/ProfileGraphQLClient;,m(field:Lcom/linkedin/android/profile/edit/ProfileAddEditRepository;->profileGraphQLClient Lcom/linkedin/android/profile/graphql/ProfileGraphQLClient;,voyagerIdentityDashProfileEditFormPages.174c17540c01e2b44a2d622dd77baa46,Prof",
+              "result_of": "Lcom/linkedin/android/infra/graphql/BaseGraphQLClient;->generateRequestBuilder(Lcom/linkedin/graphql/client/Query;)Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;"
+            },
+            "doDeleteProfileEntityV2IdentityDashProfileEditFormPages",
+            {
+              "new": "Lcom/linkedin/android/pegasus/gen/graphql/GraphQLResultResponseBuilder;",
+              "expr": "new:Lcom/linkedin/android/pegasus/gen/graphql/GraphQLResultResponseBuilder;",
+              "constructor_arguments": [
+                {
+                  "expr": "field:Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/identity/profile/forms/ProfileEditFormPageSaveResponse;->BUILDER Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/identity/profile/forms/ProfileEditFormPageSaveResponseBuilder;"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "offset": 1880,
+          "target": "Lcom/linkedin/android/infra/metrics/PemReporterUtil;->attachToGraphQLRequestBuilder(Lcom/linkedin/android/datamanager/DataRequest$Builder; Lcom/linkedin/android/pem/PemTracker; Ljava/util/Set; Lcom/linkedin/android/tracking/v2/event/PageInstance;)V",
+          "arguments": [
+            {
+              "expr": "generateRequestBuilder(field:Lcom/linkedin/android/profile/edit/ProfileAddEditRepository;->profileGraphQLClient Lcom/linkedin/android/profile/graphql/ProfileGraphQLClient;,m(field:Lcom/linkedin/android/profile/edit/ProfileAddEditRepository;->profileGraphQLClient Lcom/linkedin/android/profile/graphql/ProfileGraphQLClient;,voyagerIdentityDashProfileEditFormPages.174c17540c01e2b44a2d622dd77baa46,Prof",
+              "result_of": "Lcom/linkedin/android/infra/graphql/BaseGraphQLClient;->generateRequestBuilder(Lcom/linkedin/graphql/client/Query;)Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/profile/edit/ProfileAddEditRepository;->pemTracker Lcom/linkedin/android/pem/PemTracker;"
+            },
+            {
+              "expr": "singleton(failureDegradationForAddEditForms(-profile-edit-form-delete,register:v10))",
+              "result_of": "Ljava/util/Collections;->singleton(Ljava/lang/Object;)Ljava/util/Set;"
+            },
+            {
+              "expr": "register:v11"
+            }
+          ]
+        },
+        {
+          "offset": 2114,
+          "target": "Lcom/linkedin/graphql/client/Query;->setVariable(Ljava/lang/Object; Ljava/lang/String;)V",
+          "arguments": [
+            {
+              "expr": "m(register:v12,voyagerIdentityDashProfileEditFormPages.f80676fda0cbd0988531d04407946767,ProfileEditFormPagesByRecommendationInitialContext)",
+              "result_of": "Lcom/linkedin/android/forms/FormsRepository$1$$ExternalSyntheticOutline0;->m(Lcom/linkedin/android/profile/graphql/ProfileGraphQLClient; Ljava/lang/String; Ljava/lang/String;)Lcom/linkedin/graphql/client/Query;"
+            },
+            {
+              "expr": "register:v0"
+            },
+            "profileEditFormType"
+          ]
+        },
+        {
+          "offset": 2126,
+          "target": "Lcom/linkedin/graphql/client/Query;->setVariable(Ljava/lang/Object; Ljava/lang/String;)V",
+          "arguments": [
+            {
+              "expr": "m(register:v12,voyagerIdentityDashProfileEditFormPages.f80676fda0cbd0988531d04407946767,ProfileEditFormPagesByRecommendationInitialContext)",
+              "result_of": "Lcom/linkedin/android/forms/FormsRepository$1$$ExternalSyntheticOutline0;->m(Lcom/linkedin/android/profile/graphql/ProfileGraphQLClient; Ljava/lang/String; Ljava/lang/String;)Lcom/linkedin/graphql/client/Query;"
+            },
+            {
+              "expr": "build(register:v1)",
+              "result_of": "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/identity/profile/forms/RecommendationInitiationContextForInput$Builder;->build()Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/identity/profile/forms/RecommendationInitiationContextForInput;"
+            },
+            "recommendationInitiationContext"
+          ]
+        },
+        {
+          "offset": 2132,
+          "target": "Lcom/linkedin/android/infra/graphql/BaseGraphQLClient;->generateRequestBuilder(Lcom/linkedin/graphql/client/Query;)Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;",
+          "arguments": [
+            {
+              "expr": "register:v12"
+            },
+            {
+              "expr": "m(register:v12,voyagerIdentityDashProfileEditFormPages.f80676fda0cbd0988531d04407946767,ProfileEditFormPagesByRecommendationInitialContext)",
+              "result_of": "Lcom/linkedin/android/forms/FormsRepository$1$$ExternalSyntheticOutline0;->m(Lcom/linkedin/android/profile/graphql/ProfileGraphQLClient; Ljava/lang/String; Ljava/lang/String;)Lcom/linkedin/graphql/client/Query;"
+            }
+          ]
+        },
+        {
+          "offset": 2168,
+          "target": "Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;->withToplevelField(Ljava/lang/String; Lcom/linkedin/data/lite/DataTemplateBuilder;)V",
+          "arguments": [
+            {
+              "expr": "generateRequestBuilder(register:v12,m(register:v12,voyagerIdentityDashProfileEditFormPages.f80676fda0cbd0988531d04407946767,ProfileEditFormPagesByRecommendationInitialContext))",
+              "result_of": "Lcom/linkedin/android/infra/graphql/BaseGraphQLClient;->generateRequestBuilder(Lcom/linkedin/graphql/client/Query;)Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;"
+            },
+            "identityDashProfileEditFormPagesByRecommendationInitiationContext",
+            {
+              "new": "Lcom/linkedin/android/pegasus/gen/collection/CollectionTemplateBuilder;",
+              "expr": "new:Lcom/linkedin/android/pegasus/gen/collection/CollectionTemplateBuilder;",
+              "constructor_arguments": [
+                {
+                  "expr": "field:Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/identity/profile/forms/ProfileEditFormPage;->BUILDER Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/identity/profile/forms/ProfileEditFormPageBuilder;"
+                },
+                {
+                  "expr": "field:Lcom/linkedin/restli/common/EmptyRecord;->BUILDER Lcom/linkedin/restli/common/EmptyRecordBuilder;"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "offset": 2210,
+          "target": "Lcom/linkedin/android/infra/metrics/PemReporterUtil;->attachToGraphQLRequestBuilder(Lcom/linkedin/android/datamanager/DataRequest$Builder; Lcom/linkedin/android/pem/PemTracker; Ljava/util/Set; Lcom/linkedin/android/tracking/v2/event/PageInstance;)V",
+          "arguments": [
+            {
+              "expr": "generateRequestBuilder(register:v12,m(register:v12,voyagerIdentityDashProfileEditFormPages.f80676fda0cbd0988531d04407946767,ProfileEditFormPagesByRecommendationInitialContext))",
+              "result_of": "Lcom/linkedin/android/infra/graphql/BaseGraphQLClient;->generateRequestBuilder(Lcom/linkedin/graphql/client/Query;)Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/profile/edit/ProfileAddEditRepository;->pemTracker Lcom/linkedin/android/pem/PemTracker;"
+            },
+            {
+              "expr": "singleton(failureDegradationForAddEditForms(-profile-edit-form-fetch,register:v9))",
+              "result_of": "Ljava/util/Collections;->singleton(Ljava/lang/Object;)Ljava/util/Set;"
+            },
+            {
+              "expr": "register:v11"
+            }
+          ]
+        },
+        {
+          "offset": 2264,
+          "target": "Lcom/linkedin/graphql/client/Query;->setVariable(Ljava/lang/Object; Ljava/lang/String;)V",
+          "arguments": [
+            {
+              "expr": "m(field:Lcom/linkedin/android/profile/components/view/ProfileComponentRepositoryImpl;->profileGraphQLClient Lcom/linkedin/android/profile/graphql/ProfileGraphQLClient;,voyagerIdentityDashProfileViewModelResponses.0f5617224b0230fd1a504119c4ef666f,ProfileViewModelResponseUseCase)",
+              "result_of": "Lcom/linkedin/android/forms/FormsRepository$1$$ExternalSyntheticOutline0;->m(Lcom/linkedin/android/profile/graphql/ProfileGraphQLClient; Ljava/lang/String; Ljava/lang/String;)Lcom/linkedin/graphql/client/Query;"
+            },
+            {
+              "expr": "register:v10"
+            },
+            "profileEditFormType"
+          ]
+        },
+        {
+          "offset": 2274,
+          "target": "Lcom/linkedin/graphql/client/Query;->setVariable(Ljava/lang/Object; Ljava/lang/String;)V",
+          "arguments": [
+            {
+              "expr": "m(field:Lcom/linkedin/android/profile/components/view/ProfileComponentRepositoryImpl;->profileGraphQLClient Lcom/linkedin/android/profile/graphql/ProfileGraphQLClient;,voyagerIdentityDashProfileViewModelResponses.0f5617224b0230fd1a504119c4ef666f,ProfileViewModelResponseUseCase)",
+              "result_of": "Lcom/linkedin/android/forms/FormsRepository$1$$ExternalSyntheticOutline0;->m(Lcom/linkedin/android/profile/graphql/ProfileGraphQLClient; Ljava/lang/String; Ljava/lang/String;)Lcom/linkedin/graphql/client/Query;"
+            },
+            {
+              "expr": "valueOf(register:v8)",
+              "result_of": "Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;"
+            },
+            "contextUrn"
+          ]
+        },
+        {
+          "offset": 2280,
+          "target": "Lcom/linkedin/android/infra/graphql/BaseGraphQLClient;->generateRequestBuilder(Lcom/linkedin/graphql/client/Query;)Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/profile/components/view/ProfileComponentRepositoryImpl;->profileGraphQLClient Lcom/linkedin/android/profile/graphql/ProfileGraphQLClient;"
+            },
+            {
+              "expr": "m(field:Lcom/linkedin/android/profile/components/view/ProfileComponentRepositoryImpl;->profileGraphQLClient Lcom/linkedin/android/profile/graphql/ProfileGraphQLClient;,voyagerIdentityDashProfileViewModelResponses.0f5617224b0230fd1a504119c4ef666f,ProfileViewModelResponseUseCase)",
+              "result_of": "Lcom/linkedin/android/forms/FormsRepository$1$$ExternalSyntheticOutline0;->m(Lcom/linkedin/android/profile/graphql/ProfileGraphQLClient; Ljava/lang/String; Ljava/lang/String;)Lcom/linkedin/graphql/client/Query;"
+            }
+          ]
+        },
+        {
+          "offset": 2316,
+          "target": "Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;->withToplevelField(Ljava/lang/String; Lcom/linkedin/data/lite/DataTemplateBuilder;)V",
+          "arguments": [
+            {
+              "expr": "generateRequestBuilder(field:Lcom/linkedin/android/profile/components/view/ProfileComponentRepositoryImpl;->profileGraphQLClient Lcom/linkedin/android/profile/graphql/ProfileGraphQLClient;,m(field:Lcom/linkedin/android/profile/components/view/ProfileComponentRepositoryImpl;->profileGraphQLClient Lcom/linkedin/android/profile/graphql/ProfileGraphQLClient;,voyagerIdentityDashProfileViewModelResponse",
+              "result_of": "Lcom/linkedin/android/infra/graphql/BaseGraphQLClient;->generateRequestBuilder(Lcom/linkedin/graphql/client/Query;)Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;"
+            },
+            "identityDashProfileViewModelResponsesByUseCase",
+            {
+              "new": "Lcom/linkedin/android/pegasus/gen/collection/CollectionTemplateBuilder;",
+              "expr": "new:Lcom/linkedin/android/pegasus/gen/collection/CollectionTemplateBuilder;",
+              "constructor_arguments": [
+                {
+                  "expr": "field:Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/identity/profile/tetris/ProfileViewModelResponse;->BUILDER Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/identity/profile/tetris/ProfileViewModelResponseBuilder;"
+                },
+                {
+                  "expr": "field:Lcom/linkedin/restli/common/EmptyRecord;->BUILDER Lcom/linkedin/restli/common/EmptyRecordBuilder;"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "offset": 2438,
+          "target": "Lcom/linkedin/graphql/client/Query;->setVariable(Ljava/lang/Object; Ljava/lang/String;)V",
+          "arguments": [
+            {
+              "expr": "m(register:v12,voyagerIdentityDashProfiles.f35bfc1b003ef672ba4015c0c74e2e72,BrowsemapsProfile)",
+              "result_of": "Lcom/linkedin/android/forms/FormsRepository$1$$ExternalSyntheticOutline0;->m(Lcom/linkedin/android/profile/graphql/ProfileGraphQLClient; Ljava/lang/String; Ljava/lang/String;)Lcom/linkedin/graphql/client/Query;"
+            },
+            {
+              "expr": "register:v0"
+            },
+            "profileUrn"
+          ]
+        },
+        {
+          "offset": 2450,
+          "target": "Lcom/linkedin/graphql/client/Query;->setVariable(Ljava/lang/Object; Ljava/lang/String;)V",
+          "arguments": [
+            {
+              "expr": "m(register:v12,voyagerIdentityDashProfiles.f35bfc1b003ef672ba4015c0c74e2e72,BrowsemapsProfile)",
+              "result_of": "Lcom/linkedin/android/forms/FormsRepository$1$$ExternalSyntheticOutline0;->m(Lcom/linkedin/android/profile/graphql/ProfileGraphQLClient; Ljava/lang/String; Ljava/lang/String;)Lcom/linkedin/graphql/client/Query;"
+            },
+            {
+              "expr": "register:v1"
+            },
+            "start"
+          ]
+        },
+        {
+          "offset": 2456,
+          "target": "Lcom/linkedin/graphql/client/Query;->setVariable(Ljava/lang/Object; Ljava/lang/String;)V",
+          "arguments": [
+            {
+              "expr": "m(register:v12,voyagerIdentityDashProfiles.f35bfc1b003ef672ba4015c0c74e2e72,BrowsemapsProfile)",
+              "result_of": "Lcom/linkedin/android/forms/FormsRepository$1$$ExternalSyntheticOutline0;->m(Lcom/linkedin/android/profile/graphql/ProfileGraphQLClient; Ljava/lang/String; Ljava/lang/String;)Lcom/linkedin/graphql/client/Query;"
+            },
+            {
+              "expr": "valueOf(register:v3)",
+              "result_of": "Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;"
+            },
+            {
+              "expr": "register:v2"
+            }
+          ]
+        },
+        {
+          "offset": 2462,
+          "target": "Lcom/linkedin/android/infra/graphql/BaseGraphQLClient;->generateRequestBuilder(Lcom/linkedin/graphql/client/Query;)Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;",
+          "arguments": [
+            {
+              "expr": "register:v12"
+            },
+            {
+              "expr": "m(register:v12,voyagerIdentityDashProfiles.f35bfc1b003ef672ba4015c0c74e2e72,BrowsemapsProfile)",
+              "result_of": "Lcom/linkedin/android/forms/FormsRepository$1$$ExternalSyntheticOutline0;->m(Lcom/linkedin/android/profile/graphql/ProfileGraphQLClient; Ljava/lang/String; Ljava/lang/String;)Lcom/linkedin/graphql/client/Query;"
+            }
+          ]
+        },
+        {
+          "offset": 2498,
+          "target": "Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;->withToplevelField(Ljava/lang/String; Lcom/linkedin/data/lite/DataTemplateBuilder;)V",
+          "arguments": [
+            {
+              "expr": "generateRequestBuilder(register:v12,m(register:v12,voyagerIdentityDashProfiles.f35bfc1b003ef672ba4015c0c74e2e72,BrowsemapsProfile))",
+              "result_of": "Lcom/linkedin/android/infra/graphql/BaseGraphQLClient;->generateRequestBuilder(Lcom/linkedin/graphql/client/Query;)Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;"
+            },
+            "identityDashProfilesByBrowsemap",
+            {
+              "new": "Lcom/linkedin/android/pegasus/gen/collection/CollectionTemplateBuilder;",
+              "expr": "new:Lcom/linkedin/android/pegasus/gen/collection/CollectionTemplateBuilder;",
+              "constructor_arguments": [
+                {
+                  "expr": "field:Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/identity/profile/Profile;->BUILDER Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/identity/profile/ProfileBuilder;"
+                },
+                {
+                  "expr": "field:Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/identity/profile/BrowsemapUpsellInfo;->BUILDER Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/identity/profile/BrowsemapUpsellInfoBuilder;"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "offset": 2524,
+          "target": "Lcom/linkedin/android/infra/metrics/PemReporterUtil;->attachToGraphQLRequestBuilder(Lcom/linkedin/android/datamanager/DataRequest$Builder; Lcom/linkedin/android/pem/PemTracker; Ljava/util/Set; Lcom/linkedin/android/tracking/v2/event/PageInstance;)V",
+          "arguments": [
+            {
+              "expr": "generateRequestBuilder(register:v12,m(register:v12,voyagerIdentityDashProfiles.f35bfc1b003ef672ba4015c0c74e2e72,BrowsemapsProfile))",
+              "result_of": "Lcom/linkedin/android/infra/graphql/BaseGraphQLClient;->generateRequestBuilder(Lcom/linkedin/graphql/client/Query;)Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/profile/components/browsemap/ProfileBrowseMapRepository;->pemTracker Lcom/linkedin/android/pem/PemTracker;"
+            },
+            {
+              "expr": "singleton(register:v10)",
+              "result_of": "Ljava/util/Collections;->singleton(Ljava/lang/Object;)Ljava/util/Set;"
+            },
+            {
+              "expr": "register:v11"
+            }
+          ]
+        },
+        {
+          "offset": 2596,
+          "target": "Lcom/linkedin/graphql/client/Query;->setVariable(Ljava/lang/Object; Ljava/lang/String;)V",
+          "arguments": [
+            {
+              "expr": "register:v0"
+            },
+            {
+              "expr": "register:v11"
+            },
+            "companyUrn"
+          ]
+        },
+        {
+          "offset": 2612,
+          "target": "Lcom/linkedin/graphql/client/Query;->setVariable(Ljava/lang/Object; Ljava/lang/String;)V",
+          "arguments": [
+            {
+              "expr": "register:v0"
+            },
+            {
+              "expr": "register:v7"
+            },
+            "formElementInputs"
+          ]
+        },
+        {
+          "offset": 2622,
+          "target": "Lcom/linkedin/graphql/client/Query;->setVariable(Ljava/lang/Object; Ljava/lang/String;)V",
+          "arguments": [
+            {
+              "expr": "register:v0"
+            },
+            {
+              "expr": "register:v8"
+            },
+            {
+              "expr": "register:v3"
+            }
+          ]
+        },
+        {
+          "offset": 2628,
+          "target": "Lcom/linkedin/android/infra/graphql/BaseGraphQLClient;->generateRequestBuilder(Lcom/linkedin/graphql/client/Query;)Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;",
+          "arguments": [
+            {
+              "expr": "register:v12"
+            },
+            {
+              "expr": "register:v0"
+            }
+          ]
+        },
+        {
+          "offset": 2664,
+          "target": "Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;->withToplevelField(Ljava/lang/String; Lcom/linkedin/data/lite/DataTemplateBuilder;)V",
+          "arguments": [
+            {
+              "expr": "generateRequestBuilder(register:v12,register:v0)",
+              "result_of": "Lcom/linkedin/android/infra/graphql/BaseGraphQLClient;->generateRequestBuilder(Lcom/linkedin/graphql/client/Query;)Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;"
+            },
+            "identityDashInlineVerificationByEligibility",
+            {
+              "new": "Lcom/linkedin/android/pegasus/gen/collection/CollectionTemplateBuilder;",
+              "expr": "new:Lcom/linkedin/android/pegasus/gen/collection/CollectionTemplateBuilder;",
+              "constructor_arguments": [
+                {
+                  "expr": "field:Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/identity/profile/InlineVerification;->BUILDER Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/identity/profile/InlineVerificationBuilder;"
+                },
+                {
+                  "expr": "field:Lcom/linkedin/restli/common/EmptyRecord;->BUILDER Lcom/linkedin/restli/common/EmptyRecordBuilder;"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "offset": 2772,
+          "target": "Lcom/linkedin/graphql/client/Query;->setVariable(Ljava/lang/Object; Ljava/lang/String;)V",
+          "arguments": [
+            {
+              "expr": "register:v4"
+            },
+            {
+              "expr": "register:v0"
+            },
+            "type"
+          ]
+        },
+        {
+          "offset": 2782,
+          "target": "Lcom/linkedin/graphql/client/Query;->setVariable(Ljava/lang/Object; Ljava/lang/String;)V",
+          "arguments": [
+            {
+              "expr": "register:v4"
+            },
+            {
+              "expr": "register:v1"
+            },
+            {
+              "expr": "register:v3"
+            }
+          ]
+        },
+        {
+          "offset": 2798,
+          "target": "Lcom/linkedin/graphql/client/Query;->setVariable(Ljava/lang/Object; Ljava/lang/String;)V",
+          "arguments": [
+            {
+              "expr": "register:v4"
+            },
+            {
+              "expr": "register:v2"
+            },
+            "filterQuery"
+          ]
+        },
+        {
+          "offset": 2804,
+          "target": "Lcom/linkedin/android/infra/graphql/BaseGraphQLClient;->generateRequestBuilder(Lcom/linkedin/graphql/client/Query;)Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;",
+          "arguments": [
+            {
+              "expr": "register:v12"
+            },
+            {
+              "expr": "register:v4"
+            }
+          ]
+        },
+        {
+          "offset": 2840,
+          "target": "Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;->withToplevelField(Ljava/lang/String; Lcom/linkedin/data/lite/DataTemplateBuilder;)V",
+          "arguments": [
+            {
+              "expr": "generateRequestBuilder(register:v12,register:v4)",
+              "result_of": "Lcom/linkedin/android/infra/graphql/BaseGraphQLClient;->generateRequestBuilder(Lcom/linkedin/graphql/client/Query;)Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;"
+            },
+            "searchDashReusableTypeaheadByEmptyQuery",
+            {
+              "new": "Lcom/linkedin/android/pegasus/gen/collection/CollectionTemplateBuilder;",
+              "expr": "new:Lcom/linkedin/android/pegasus/gen/collection/CollectionTemplateBuilder;",
+              "constructor_arguments": [
+                {
+                  "expr": "field:Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/search/typeahead/TypeaheadViewModel;->BUILDER Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/search/typeahead/TypeaheadViewModelBuilder;"
+                },
+                {
+                  "expr": "field:Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/search/typeahead/TypeaheadMetadata;->BUILDER Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/search/typeahead/TypeaheadMetadataBuilder;"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "offset": 2916,
+          "target": "Lcom/linkedin/android/infra/metrics/PemReporterUtil;->attachToRequestBuilder(Lcom/linkedin/android/datamanager/DataRequest$Builder; Lcom/linkedin/android/pem/PemTracker; Ljava/util/Set; Lcom/linkedin/android/tracking/v2/event/PageInstance; Ljava/util/List;)V",
+          "arguments": [
+            {
+              "expr": "generateRequestBuilder(register:v12,register:v4)",
+              "result_of": "Lcom/linkedin/android/infra/graphql/BaseGraphQLClient;->generateRequestBuilder(Lcom/linkedin/graphql/client/Query;)Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/typeahead/TypeaheadRepository;->pemTracker Lcom/linkedin/android/pem/PemTracker;"
+            },
+            {
+              "expr": "singleton(getPemMetadata(Voyager - Search Empty Typeahead,getUseCase(register:v9),singletonList(getTypeaheadType(register:v9))))",
+              "result_of": "Ljava/util/Collections;->singleton(Ljava/lang/Object;)Ljava/util/Set;"
+            },
+            {
+              "expr": "register:v11"
+            },
+            {
+              "expr": "register:v7"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "0ceb50df58a1861e",
+      "signature": "Lcom/linkedin/android/typeahead/TypeaheadRepository;->fetchTypeaheadResults(Lcom/linkedin/android/tracking/v2/event/PageInstance;Lcom/linkedin/android/typeahead/TypeaheadRouteParams;Ljava/lang/String;Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/search/TypeaheadQueryForInput;)Landroidx/lifecycle/LiveData;",
+      "owner": "Lcom/linkedin/android/typeahead/TypeaheadRepository;",
+      "name": "fetchTypeaheadResults",
+      "dex": "classes6.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/tracking/v2/event/PageInstance;",
+          "type": "com.linkedin.android.tracking.v2.event.PageInstance"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Lcom/linkedin/android/typeahead/TypeaheadRouteParams;",
+          "type": "com.linkedin.android.typeahead.TypeaheadRouteParams"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        },
+        {
+          "name": "arg3",
+          "jvm_type": "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/search/TypeaheadQueryForInput;",
+          "type": "com.linkedin.android.pegasus.dash.gen.voyager.dash.search.TypeaheadQueryForInput"
+        }
+      ],
+      "return_type": "androidx.lifecycle.LiveData",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 60,
+          "target": "Lcom/linkedin/android/typeahead/TypeaheadRoutes;->buildTypeaheadQuery(Lcom/linkedin/android/typeahead/TypeaheadRouteParams; Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/search/TypeaheadQueryForInput; Z)Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/search/TypeaheadQueryForInput;",
+          "arguments": [
+            {
+              "expr": "register:v12"
+            },
+            {
+              "expr": "register:v14"
+            },
+            {
+              "expr": "register:v5"
+            }
+          ]
+        },
+        {
+          "offset": 198,
+          "target": "Lcom/google/protobuf/FieldSet$$ExternalSyntheticOutline1;->m(Lcom/linkedin/android/architecture/data/Resource$Companion; Ljava/lang/Throwable; Lcom/linkedin/android/architecture/data/RequestMetadata; Landroidx/lifecycle/MutableLiveData;)V",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/architecture/data/Resource;->Companion Lcom/linkedin/android/architecture/data/Resource$Companion;"
+            },
+            {
+              "new": "Ljava/lang/Throwable;",
+              "expr": "new:Ljava/lang/Throwable;",
+              "constructor_arguments": [
+                {
+                  "expr": "register:v3"
+                }
+              ]
+            },
+            {
+              "expr": "register:v9"
+            },
+            {
+              "new": "Landroidx/lifecycle/MutableLiveData;",
+              "expr": "new:Landroidx/lifecycle/MutableLiveData;",
+              "constructor_arguments": []
+            }
+          ]
+        },
+        {
+          "offset": 252,
+          "target": "Lcom/google/protobuf/FieldSet$$ExternalSyntheticOutline1;->m(Lcom/linkedin/android/architecture/data/Resource$Companion; Ljava/lang/Throwable; Lcom/linkedin/android/architecture/data/RequestMetadata; Landroidx/lifecycle/MutableLiveData;)V",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/architecture/data/Resource;->Companion Lcom/linkedin/android/architecture/data/Resource$Companion;"
+            },
+            {
+              "new": "Ljava/lang/Throwable;",
+              "expr": "new:Ljava/lang/Throwable;",
+              "constructor_arguments": [
+                {
+                  "expr": "register:v3"
+                }
+              ]
+            },
+            {
+              "expr": "register:v9"
+            },
+            {
+              "new": "Landroidx/lifecycle/MutableLiveData;",
+              "expr": "new:Landroidx/lifecycle/MutableLiveData;",
+              "constructor_arguments": []
+            }
+          ]
+        },
+        {
+          "offset": 260,
+          "target": "Lcom/linkedin/android/typeahead/TypeaheadRoutes;->buildTypeaheadQuery(Lcom/linkedin/android/typeahead/TypeaheadRouteParams; Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/search/TypeaheadQueryForInput; Z)Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/search/TypeaheadQueryForInput;",
+          "arguments": [
+            {
+              "expr": "register:v12"
+            },
+            {
+              "expr": "register:v9"
+            },
+            {
+              "expr": "register:v5"
+            }
+          ]
+        },
+        {
+          "offset": 378,
+          "target": "Lcom/linkedin/android/typeahead/TypeaheadRoutes;->buildTypeaheadQuery(Lcom/linkedin/android/typeahead/TypeaheadRouteParams; Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/search/TypeaheadQueryForInput; Z)Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/search/TypeaheadQueryForInput;",
+          "arguments": [
+            {
+              "expr": "register:v12"
+            },
+            {
+              "expr": "register:v9"
+            },
+            0
+          ]
+        },
+        {
+          "offset": 496,
+          "target": "Lcom/google/protobuf/FieldSet$$ExternalSyntheticOutline1;->m(Lcom/linkedin/android/architecture/data/Resource$Companion; Ljava/lang/Throwable; Lcom/linkedin/android/architecture/data/RequestMetadata; Landroidx/lifecycle/MutableLiveData;)V",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/architecture/data/Resource;->Companion Lcom/linkedin/android/architecture/data/Resource$Companion;"
+            },
+            {
+              "new": "Ljava/lang/Throwable;",
+              "expr": "new:Ljava/lang/Throwable;",
+              "constructor_arguments": [
+                {
+                  "expr": "register:v3"
+                }
+              ]
+            },
+            {
+              "expr": "register:v9"
+            },
+            {
+              "new": "Landroidx/lifecycle/MutableLiveData;",
+              "expr": "new:Landroidx/lifecycle/MutableLiveData;",
+              "constructor_arguments": []
+            }
+          ]
+        },
+        {
+          "offset": 504,
+          "target": "Lcom/linkedin/android/typeahead/TypeaheadRoutes;->buildTypeaheadQuery(Lcom/linkedin/android/typeahead/TypeaheadRouteParams; Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/search/TypeaheadQueryForInput; Z)Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/search/TypeaheadQueryForInput;",
+          "arguments": [
+            {
+              "expr": "register:v12"
+            },
+            {
+              "expr": "register:v14"
+            },
+            {
+              "expr": "register:v5"
+            }
+          ]
+        },
+        {
+          "offset": 634,
+          "target": "Lcom/google/protobuf/FieldSet$$ExternalSyntheticOutline1;->m(Lcom/linkedin/android/architecture/data/Resource$Companion; Ljava/lang/Throwable; Lcom/linkedin/android/architecture/data/RequestMetadata; Landroidx/lifecycle/MutableLiveData;)V",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/architecture/data/Resource;->Companion Lcom/linkedin/android/architecture/data/Resource$Companion;"
+            },
+            {
+              "new": "Ljava/lang/Throwable;",
+              "expr": "new:Ljava/lang/Throwable;",
+              "constructor_arguments": [
+                {
+                  "expr": "register:v3"
+                }
+              ]
+            },
+            {
+              "expr": "register:v9"
+            },
+            {
+              "new": "Landroidx/lifecycle/MutableLiveData;",
+              "expr": "new:Landroidx/lifecycle/MutableLiveData;",
+              "constructor_arguments": []
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "5f6c2878410deaa9",
+      "signature": "Lcom/linkedin/android/typeahead/TypeaheadRepository;->fetchTypeaheadSelectedItems(Lcom/linkedin/android/tracking/v2/event/PageInstance;Ljava/lang/String;)Landroidx/lifecycle/LiveData;",
+      "owner": "Lcom/linkedin/android/typeahead/TypeaheadRepository;",
+      "name": "fetchTypeaheadSelectedItems",
+      "dex": "classes6.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/tracking/v2/event/PageInstance;",
+          "type": "com.linkedin.android.tracking.v2.event.PageInstance"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        }
+      ],
+      "return_type": "androidx.lifecycle.LiveData",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "5b2804b5216081f7",
+      "signature": "Lcom/linkedin/android/typeahead/TypeaheadRepository;->fetchTypeaheadSelectedItemsFromCache(Lcom/linkedin/android/tracking/v2/event/PageInstance;Ljava/lang/String;)Landroidx/lifecycle/LiveData;",
+      "owner": "Lcom/linkedin/android/typeahead/TypeaheadRepository;",
+      "name": "fetchTypeaheadSelectedItemsFromCache",
+      "dex": "classes6.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/tracking/v2/event/PageInstance;",
+          "type": "com.linkedin.android.tracking.v2.event.PageInstance"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        }
+      ],
+      "return_type": "androidx.lifecycle.LiveData",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "b7ad59f0ed026ed0",
+      "signature": "Lcom/linkedin/android/typeahead/assessments/TypeaheadSkillAssessmentSearchFeature$1;->onLoadWithArgument(Ljava/lang/Object;)Landroidx/lifecycle/LiveData;",
+      "owner": "Lcom/linkedin/android/typeahead/assessments/TypeaheadSkillAssessmentSearchFeature$1;",
+      "name": "onLoadWithArgument",
+      "dex": "classes6.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Ljava/lang/Object;",
+          "type": "java.lang.Object"
+        }
+      ],
+      "return_type": "androidx.lifecycle.LiveData",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "9ecbc7a974090253",
+      "signature": "Lcom/linkedin/android/typeahead/cluster/TypeaheadClusterFeature$1;->onLoadWithArgument(Ljava/lang/Object;)Landroidx/lifecycle/LiveData;",
+      "owner": "Lcom/linkedin/android/typeahead/cluster/TypeaheadClusterFeature$1;",
+      "name": "onLoadWithArgument",
+      "dex": "classes6.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Ljava/lang/Object;",
+          "type": "java.lang.Object"
+        }
+      ],
+      "return_type": "androidx.lifecycle.LiveData",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 104,
+          "target": "Lcom/google/protobuf/FieldSet$$ExternalSyntheticOutline1;->m(Lcom/linkedin/android/architecture/data/Resource$Companion; Ljava/lang/Throwable; Lcom/linkedin/android/architecture/data/RequestMetadata; Landroidx/lifecycle/MutableLiveData;)V",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/architecture/data/Resource;->Companion Lcom/linkedin/android/architecture/data/Resource$Companion;"
+            },
+            {
+              "new": "Ljava/lang/Throwable;",
+              "expr": "new:Ljava/lang/Throwable;",
+              "constructor_arguments": [
+                {
+                  "expr": "register:v1"
+                }
+              ]
+            },
+            {
+              "expr": "register:v3"
+            },
+            {
+              "new": "Landroidx/lifecycle/MutableLiveData;",
+              "expr": "new:Landroidx/lifecycle/MutableLiveData;",
+              "constructor_arguments": []
+            }
+          ]
+        },
+        {
+          "offset": 348,
+          "target": "Lcom/google/protobuf/FieldSet$$ExternalSyntheticOutline1;->m(Lcom/linkedin/android/architecture/data/Resource$Companion; Ljava/lang/Throwable; Lcom/linkedin/android/architecture/data/RequestMetadata; Landroidx/lifecycle/MutableLiveData;)V",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/architecture/data/Resource;->Companion Lcom/linkedin/android/architecture/data/Resource$Companion;"
+            },
+            {
+              "new": "Ljava/lang/Throwable;",
+              "expr": "new:Ljava/lang/Throwable;",
+              "constructor_arguments": [
+                {
+                  "expr": "register:v1"
+                }
+              ]
+            },
+            {
+              "expr": "register:v3"
+            },
+            {
+              "new": "Landroidx/lifecycle/MutableLiveData;",
+              "expr": "new:Landroidx/lifecycle/MutableLiveData;",
+              "constructor_arguments": []
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "9218c5b16da4f4fb",
+      "signature": "Lcom/linkedin/android/typeahead/pages/TypeaheadPagesFollowFeature$1;->onLoadWithArgument(Ljava/lang/Object;)Landroidx/lifecycle/LiveData;",
+      "owner": "Lcom/linkedin/android/typeahead/pages/TypeaheadPagesFollowFeature$1;",
+      "name": "onLoadWithArgument",
+      "dex": "classes6.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Ljava/lang/Object;",
+          "type": "java.lang.Object"
+        }
+      ],
+      "return_type": "androidx.lifecycle.LiveData",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "09555ed4c42d66a4",
+      "signature": "Lcom/linkedin/android/typeahead/premium/TypeaheadInterviewPrepRepository;->fetchReviewerRecommendations(Lcom/linkedin/android/tracking/v2/event/PageInstance;)Landroidx/lifecycle/LiveData;",
+      "owner": "Lcom/linkedin/android/typeahead/premium/TypeaheadInterviewPrepRepository;",
+      "name": "fetchReviewerRecommendations",
+      "dex": "classes6.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/tracking/v2/event/PageInstance;",
+          "type": "com.linkedin.android.tracking.v2.event.PageInstance"
+        }
+      ],
+      "return_type": "androidx.lifecycle.LiveData",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "89b0ded307b507d9",
+      "signature": "Lcom/linkedin/android/typeahead/sharing/TypeaheadSharingMentionsRepository;->fetchSingleTypeTypeaheadResults(Lcom/linkedin/android/tracking/v2/event/PageInstance;Lcom/linkedin/android/typeahead/TypeaheadRouteParams;Ljava/lang/String;)Landroidx/lifecycle/LiveData;",
+      "owner": "Lcom/linkedin/android/typeahead/sharing/TypeaheadSharingMentionsRepository;",
+      "name": "fetchSingleTypeTypeaheadResults",
+      "dex": "classes6.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/tracking/v2/event/PageInstance;",
+          "type": "com.linkedin.android.tracking.v2.event.PageInstance"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Lcom/linkedin/android/typeahead/TypeaheadRouteParams;",
+          "type": "com.linkedin.android.typeahead.TypeaheadRouteParams"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        }
+      ],
+      "return_type": "androidx.lifecycle.LiveData",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 182,
+          "target": "Lcom/linkedin/android/architecture/data/Resource$Companion;->error(Ljava/lang/Throwable; Lcom/linkedin/android/architecture/data/RequestMetadata;)Lcom/linkedin/android/architecture/data/Resource$Error;",
+          "arguments": [
+            {
+              "new": "Ljava/lang/Throwable;",
+              "expr": "new:Ljava/lang/Throwable;",
+              "constructor_arguments": [
+                "Invalid Typeahead Route Params"
+              ]
+            },
+            {
+              "expr": "register:v2"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "0eca30b863deca70",
+      "signature": "Lcom/linkedin/android/typeahead/view/DataBinderMapperImpl$InnerLayoutIdLookup;-><clinit>()V",
+      "owner": "Lcom/linkedin/android/typeahead/view/DataBinderMapperImpl$InnerLayoutIdLookup;",
+      "name": "<clinit>",
+      "dex": "classes6.dex",
+      "parameters": [],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "a35ef2131ee6259a",
+      "signature": "Lcom/linkedin/android/typeahead/view/DataBinderMapperImpl;->getDataBinder(Landroidx/databinding/DataBindingComponent;Landroid/view/View;I)Landroidx/databinding/ViewDataBinding;",
+      "owner": "Lcom/linkedin/android/typeahead/view/DataBinderMapperImpl;",
+      "name": "getDataBinder",
+      "dex": "classes6.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Landroidx/databinding/DataBindingComponent;",
+          "type": "androidx.databinding.DataBindingComponent"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Landroid/view/View;",
+          "type": "android.view.View"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "I",
+          "type": "int"
+        }
+      ],
+      "return_type": "androidx.databinding.ViewDataBinding",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    }
+  ]
+}

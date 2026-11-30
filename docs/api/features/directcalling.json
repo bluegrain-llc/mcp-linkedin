@@ -1,0 +1,29 @@
+{
+  "feature": "directcalling",
+  "methods": [
+    {
+      "id": "2069d51ab84e982c",
+      "signature": "Lcom/linkedin/android/directcalling/RecruiterCallRetryPolicy;->isRetryable(Ljava/lang/Throwable;)Z",
+      "owner": "Lcom/linkedin/android/directcalling/RecruiterCallRetryPolicy;",
+      "name": "isRetryable",
+      "dex": "classes5.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Ljava/lang/Throwable;",
+          "type": "java.lang.Throwable"
+        }
+      ],
+      "return_type": "boolean",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    }
+  ]
+}

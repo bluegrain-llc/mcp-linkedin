@@ -1,0 +1,94 @@
+{
+  "feature": "tracer",
+  "methods": [
+    {
+      "id": "e3556a0a2acddf38",
+      "signature": "Lcom/linkedin/android/tracer/resourceload/ResourceLoadTracerImpl;-><clinit>()V",
+      "owner": "Lcom/linkedin/android/tracer/resourceload/ResourceLoadTracerImpl;",
+      "name": "<clinit>",
+      "dex": "classes6.dex",
+      "parameters": [],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "a070613083e76b76",
+      "signature": "Lcom/linkedin/android/tracer/resourceload/ResourceLoadTracerImpl;->sendResourceLoadEvent(Lcom/linkedin/android/tracer/resourceload/RequestInfo;Landroidx/compose/ui/node/IntStack;Lcom/linkedin/android/tracer/resourceload/ResourceLoadInfo;ZLjava/lang/String;Ljava/lang/String;)V",
+      "owner": "Lcom/linkedin/android/tracer/resourceload/ResourceLoadTracerImpl;",
+      "name": "sendResourceLoadEvent",
+      "dex": "classes6.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/tracer/resourceload/RequestInfo;",
+          "type": "com.linkedin.android.tracer.resourceload.RequestInfo"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Landroidx/compose/ui/node/IntStack;",
+          "type": "androidx.compose.ui.node.IntStack"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "Lcom/linkedin/android/tracer/resourceload/ResourceLoadInfo;",
+          "type": "com.linkedin.android.tracer.resourceload.ResourceLoadInfo"
+        },
+        {
+          "name": "arg3",
+          "jvm_type": "Z",
+          "type": "boolean"
+        },
+        {
+          "name": "arg4",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        },
+        {
+          "name": "arg5",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "3b215b2f6de2ce8b",
+      "signature": "Lcom/linkedin/android/tracer/utils/TTLCache$$ExternalSyntheticLambda0;->run()V",
+      "owner": "Lcom/linkedin/android/tracer/utils/TTLCache$$ExternalSyntheticLambda0;",
+      "name": "run",
+      "dex": "classes6.dex",
+      "parameters": [],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [
+        "/sensorCollect",
+        "https://www.linkedin-ei.com",
+        "https://www.linkedin.com"
+      ],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    }
+  ]
+}

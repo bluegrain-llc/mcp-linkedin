@@ -1,0 +1,65 @@
+[
+  {
+    "rpc_method": "getScreen",
+    "service": "ScreenApi",
+    "server_streaming": false,
+    "evidence": "Lcom/linkedin/android/infra/sdui/network/grpc/SduiGrpcRoutes;-><clinit>()V",
+    "offset": 24
+  },
+  {
+    "rpc_method": "getScreenStream",
+    "service": "ScreenApi",
+    "server_streaming": true,
+    "evidence": "Lcom/linkedin/android/infra/sdui/network/grpc/SduiGrpcRoutes;-><clinit>()V",
+    "offset": 52
+  },
+  {
+    "rpc_method": "getPage",
+    "service": "PageApi",
+    "server_streaming": false,
+    "evidence": "Lcom/linkedin/android/infra/sdui/network/grpc/SduiGrpcRoutes;-><clinit>()V",
+    "offset": 84
+  },
+  {
+    "rpc_method": "getPageStream",
+    "service": "PageApi",
+    "server_streaming": true,
+    "evidence": "Lcom/linkedin/android/infra/sdui/network/grpc/SduiGrpcRoutes;-><clinit>()V",
+    "offset": 112
+  },
+  {
+    "rpc_method": "getAction",
+    "service": "ActionApi",
+    "server_streaming": false,
+    "evidence": "Lcom/linkedin/android/infra/sdui/network/grpc/SduiGrpcRoutes;-><clinit>()V",
+    "offset": 142
+  },
+  {
+    "rpc_method": "getActionStream",
+    "service": "ActionApi",
+    "server_streaming": true,
+    "evidence": "Lcom/linkedin/android/infra/sdui/network/grpc/SduiGrpcRoutes;-><clinit>()V",
+    "offset": 170
+  },
+  {
+    "rpc_method": "getComponent",
+    "service": "ComponentApi",
+    "server_streaming": false,
+    "evidence": "Lcom/linkedin/android/infra/sdui/network/grpc/SduiGrpcRoutes;-><clinit>()V",
+    "offset": 200
+  },
+  {
+    "rpc_method": "getComponentStream",
+    "service": "ComponentApi",
+    "server_streaming": true,
+    "evidence": "Lcom/linkedin/android/infra/sdui/network/grpc/SduiGrpcRoutes;-><clinit>()V",
+    "offset": 228
+  },
+  {
+    "rpc_method": "getAppConfig",
+    "service": "AppConfigApi",
+    "server_streaming": false,
+    "evidence": "Lcom/linkedin/android/infra/sdui/network/grpc/SduiGrpcRoutes;-><clinit>()V",
+    "offset": 258
+  }
+]

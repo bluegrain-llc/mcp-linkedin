@@ -1,0 +1,1457 @@
+{
+  "feature": "upload",
+  "methods": [
+    {
+      "id": "f55471be75f6853d",
+      "signature": "Lcom/linkedin/android/upload/dynamic/DynamicUploadClientFactory$$ExternalSyntheticLambda0;->invoke()Ljava/lang/Object;",
+      "owner": "Lcom/linkedin/android/upload/dynamic/DynamicUploadClientFactory$$ExternalSyntheticLambda0;",
+      "name": "invoke",
+      "dex": "classes6.dex",
+      "parameters": [],
+      "return_type": "java.lang.Object",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 26,
+          "target": "Lcom/linkedin/android/upload/request/MediaUploadRequestFactory;-><init>(Lcom/linkedin/android/networking/interfaces/RequestFactory; Lcom/google/mlkit/vision/text/zzc;)V",
+          "arguments": [
+            {
+              "new": "Lcom/linkedin/android/upload/request/MediaUploadRequestFactory;",
+              "expr": "new:Lcom/linkedin/android/upload/request/MediaUploadRequestFactory;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/upload/dynamic/DynamicUploadClientFactory;->requestFactory Lcom/linkedin/android/networking/interfaces/RequestFactory;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/upload/dynamic/DynamicUploadClientFactory;->timeoutConfig Lcom/google/mlkit/vision/text/zzc;"
+            }
+          ]
+        },
+        {
+          "offset": 68,
+          "target": "Lcom/linkedin/android/upload/dynamic/tus/TusFactory;-><init>(Landroid/content/Context; Lcom/linkedin/android/upload/request/MediaUploadRequestFactory; Lcom/linkedin/android/upload/networking/NetworkClient;)V",
+          "arguments": [
+            {
+              "new": "Lcom/linkedin/android/upload/dynamic/tus/TusFactory;",
+              "expr": "new:Lcom/linkedin/android/upload/dynamic/tus/TusFactory;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/upload/dynamic/DynamicUploadClientFactory;->context Landroid/content/Context;"
+            },
+            {
+              "new": "Lcom/linkedin/android/upload/request/MediaUploadRequestFactory;",
+              "expr": "new:Lcom/linkedin/android/upload/request/MediaUploadRequestFactory;",
+              "constructor_arguments": [
+                {
+                  "expr": "field:Lcom/linkedin/android/upload/dynamic/DynamicUploadClientFactory;->requestFactory Lcom/linkedin/android/networking/interfaces/RequestFactory;"
+                },
+                {
+                  "expr": "field:Lcom/linkedin/android/upload/dynamic/DynamicUploadClientFactory;->timeoutConfig Lcom/google/mlkit/vision/text/zzc;"
+                }
+              ]
+            },
+            {
+              "new": "Lradiography/AttributeAppendable;",
+              "expr": "new:Lradiography/AttributeAppendable;",
+              "constructor_arguments": [
+                {
+                  "new": "Lcom/linkedin/android/upload/networking/UrlFactory;",
+                  "expr": "new:Lcom/linkedin/android/upload/networking/UrlFactory;",
+                  "constructor_arguments": []
+                },
+                {
+                  "expr": "field:Lcom/linkedin/android/upload/dynamic/DynamicUploadClientFactory;->timeoutConfig Lcom/google/mlkit/vision/text/zzc;"
+                },
+                {
+                  "expr": "field:Lcom/linkedin/android/upload/dynamic/DynamicUploadClientFactory;->executorService Lcom/linkedin/android/networking/util/AdaptiveNetworkExecutor;"
+                },
+                {
+                  "expr": "field:Lcom/linkedin/android/upload/dynamic/DynamicUploadClientFactory;->discardAndCloseResponseStream Z"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "a3cd0667fa83c917",
+      "signature": "Lcom/linkedin/android/upload/dynamic/DynamicUploader;-><init>(Landroid/content/Context;Lcom/linkedin/android/networking/AppConfig;Lcom/linkedin/android/upload/util/LocalUriUtil;Lradiography/AttributeAppendable;Lcom/linkedin/android/upload/request/MediaUploadRequestFactory;)V",
+      "owner": "Lcom/linkedin/android/upload/dynamic/DynamicUploader;",
+      "name": "<init>",
+      "dex": "classes6.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Landroid/content/Context;",
+          "type": "android.content.Context"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Lcom/linkedin/android/networking/AppConfig;",
+          "type": "com.linkedin.android.networking.AppConfig"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "Lcom/linkedin/android/upload/util/LocalUriUtil;",
+          "type": "com.linkedin.android.upload.util.LocalUriUtil"
+        },
+        {
+          "name": "arg3",
+          "jvm_type": "Lradiography/AttributeAppendable;",
+          "type": "radiography.AttributeAppendable"
+        },
+        {
+          "name": "arg4",
+          "jvm_type": "Lcom/linkedin/android/upload/request/MediaUploadRequestFactory;",
+          "type": "com.linkedin.android.upload.request.MediaUploadRequestFactory"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 46,
+          "target": "Lcom/linkedin/android/upload/dynamic/tus/TusFactory;-><init>(Landroid/content/Context; Lcom/linkedin/android/upload/request/MediaUploadRequestFactory; Lcom/linkedin/android/upload/networking/NetworkClient;)V",
+          "arguments": [
+            {
+              "new": "Lcom/linkedin/android/upload/dynamic/tus/TusFactory;",
+              "expr": "new:Lcom/linkedin/android/upload/dynamic/tus/TusFactory;"
+            },
+            {
+              "expr": "parameter:arg0",
+              "type": "android.content.Context"
+            },
+            {
+              "expr": "parameter:arg4",
+              "type": "com.linkedin.android.upload.request.MediaUploadRequestFactory"
+            },
+            {
+              "expr": "parameter:arg3",
+              "type": "radiography.AttributeAppendable"
+            }
+          ]
+        },
+        {
+          "offset": 60,
+          "target": "Lcom/linkedin/android/webrouter/core/Request;-><init>(Landroid/content/Context; Lcom/linkedin/android/upload/util/LocalUriUtil; Lcom/linkedin/android/networking/AppConfig;)V",
+          "arguments": [
+            {
+              "new": "Lcom/linkedin/android/webrouter/core/Request;",
+              "expr": "new:Lcom/linkedin/android/webrouter/core/Request;"
+            },
+            {
+              "expr": "parameter:arg0",
+              "type": "android.content.Context"
+            },
+            {
+              "expr": "parameter:arg2",
+              "type": "com.linkedin.android.upload.util.LocalUriUtil"
+            },
+            {
+              "expr": "parameter:arg1",
+              "type": "com.linkedin.android.networking.AppConfig"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "35cc474567eb4d5c",
+      "signature": "Lcom/linkedin/android/upload/dynamic/DynamicV2Uploader;-><init>(Landroid/content/Context;Lcom/linkedin/android/networking/AppConfig;Lcom/linkedin/android/upload/util/LocalUriUtil;Lradiography/AttributeAppendable;Lcom/linkedin/android/upload/request/MediaUploadRequestFactory;Lcom/linkedin/android/upload/DynamicUploadV2Config;)V",
+      "owner": "Lcom/linkedin/android/upload/dynamic/DynamicV2Uploader;",
+      "name": "<init>",
+      "dex": "classes6.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Landroid/content/Context;",
+          "type": "android.content.Context"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Lcom/linkedin/android/networking/AppConfig;",
+          "type": "com.linkedin.android.networking.AppConfig"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "Lcom/linkedin/android/upload/util/LocalUriUtil;",
+          "type": "com.linkedin.android.upload.util.LocalUriUtil"
+        },
+        {
+          "name": "arg3",
+          "jvm_type": "Lradiography/AttributeAppendable;",
+          "type": "radiography.AttributeAppendable"
+        },
+        {
+          "name": "arg4",
+          "jvm_type": "Lcom/linkedin/android/upload/request/MediaUploadRequestFactory;",
+          "type": "com.linkedin.android.upload.request.MediaUploadRequestFactory"
+        },
+        {
+          "name": "arg5",
+          "jvm_type": "Lcom/linkedin/android/upload/DynamicUploadV2Config;",
+          "type": "com.linkedin.android.upload.DynamicUploadV2Config"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 36,
+          "target": "Lcom/linkedin/android/upload/dynamic/tus/TusFactory;-><init>(Landroid/content/Context; Lcom/linkedin/android/upload/request/MediaUploadRequestFactory; Lcom/linkedin/android/upload/networking/NetworkClient;)V",
+          "arguments": [
+            {
+              "new": "Lcom/linkedin/android/upload/dynamic/tus/TusFactory;",
+              "expr": "new:Lcom/linkedin/android/upload/dynamic/tus/TusFactory;"
+            },
+            {
+              "expr": "parameter:arg0",
+              "type": "android.content.Context"
+            },
+            {
+              "expr": "parameter:arg4",
+              "type": "com.linkedin.android.upload.request.MediaUploadRequestFactory"
+            },
+            {
+              "expr": "parameter:arg3",
+              "type": "radiography.AttributeAppendable"
+            }
+          ]
+        },
+        {
+          "offset": 46,
+          "target": "Lcom/linkedin/android/webrouter/core/Request;-><init>(Landroid/content/Context; Lcom/linkedin/android/upload/util/LocalUriUtil; Lcom/linkedin/android/networking/AppConfig;)V",
+          "arguments": [
+            {
+              "new": "Lcom/linkedin/android/webrouter/core/Request;",
+              "expr": "new:Lcom/linkedin/android/webrouter/core/Request;"
+            },
+            {
+              "expr": "parameter:arg0",
+              "type": "android.content.Context"
+            },
+            {
+              "expr": "parameter:arg2",
+              "type": "com.linkedin.android.upload.util.LocalUriUtil"
+            },
+            {
+              "expr": "parameter:arg1",
+              "type": "com.linkedin.android.networking.AppConfig"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "f75e4c53029faff0",
+      "signature": "Lcom/linkedin/android/upload/dynamic/tus/TusChunkUploader;->executeAsyncChunkUploadNetworkCall(Lcom/linkedin/android/upload/dynamic/tus/TusPhase;Lorg/chromium/net/zzn;Lkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;",
+      "owner": "Lcom/linkedin/android/upload/dynamic/tus/TusChunkUploader;",
+      "name": "executeAsyncChunkUploadNetworkCall",
+      "dex": "classes6.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/upload/dynamic/tus/TusPhase;",
+          "type": "com.linkedin.android.upload.dynamic.tus.TusPhase"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Lorg/chromium/net/zzn;",
+          "type": "org.chromium.net.zzn"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "Lkotlin/coroutines/jvm/internal/ContinuationImpl;",
+          "type": "kotlin.coroutines.jvm.internal.ContinuationImpl"
+        }
+      ],
+      "return_type": "java.lang.Object",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 84,
+          "target": "Lcom/linkedin/android/upload/request/MediaUploadRequestFactory;->getAbsoluteRequest(I Ljava/lang/String; Lcom/linkedin/android/networking/interfaces/ResponseListener; Landroid/content/Context; Lcom/linkedin/android/networking/interfaces/RequestDelegate;)Lcom/linkedin/android/networking/request/AbstractRequest;",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/upload/dynamic/tus/TusChunkUploader;->requestFactory Lcom/linkedin/android/upload/request/MediaUploadRequestFactory;"
+            },
+            1,
+            {
+              "expr": "field:Lorg/chromium/net/zzn;->zzd Ljava/lang/Object;"
+            },
+            {
+              "new": "Lcoil3/disk/DiskLruCache$Editor;",
+              "expr": "new:Lcoil3/disk/DiskLruCache$Editor;",
+              "constructor_arguments": [
+                {
+                  "expr": "parameter:arg0",
+                  "type": "com.linkedin.android.upload.dynamic.tus.TusPhase"
+                },
+                {
+                  "expr": "parameter:arg1",
+                  "type": "org.chromium.net.zzn"
+                },
+                {
+                  "new": "Lkotlinx/coroutines/CancellableContinuationImpl;",
+                  "expr": "new:Lkotlinx/coroutines/CancellableContinuationImpl;",
+                  "constructor_arguments": [
+                    1,
+                    {
+                      "expr": "intercepted(parameter:arg2)",
+                      "result_of": "Lkotlin/coroutines/intrinsics/IntrinsicsKt__IntrinsicsJvmKt;->intercepted(Lkotlin/coroutines/Continuation;)Lkotlin/coroutines/Continuation;"
+                    }
+                  ]
+                },
+                {
+                  "expr": "equals(field:Lcom/linkedin/android/upload/dynamic/tus/TusChunkUploader;->version Ljava/lang/String;,2.0.0)",
+                  "result_of": "Ljava/lang/Object;->equals(Ljava/lang/Object;)Z"
+                },
+                19
+              ]
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/upload/dynamic/tus/TusChunkUploader;->context Landroid/content/Context;"
+            },
+            {
+              "expr": "parameter:arg1",
+              "type": "org.chromium.net.zzn"
+            }
+          ]
+        },
+        {
+          "offset": 98,
+          "target": "Lcom/linkedin/android/upload/dynamic/tus/TusClient$executeAsyncNetworkRequest$2$1;-><init>(Lcom/linkedin/android/networking/request/AbstractRequest; I)V",
+          "arguments": [
+            {
+              "new": "Lcom/linkedin/android/upload/dynamic/tus/TusClient$executeAsyncNetworkRequest$2$1;",
+              "expr": "new:Lcom/linkedin/android/upload/dynamic/tus/TusClient$executeAsyncNetworkRequest$2$1;"
+            },
+            {
+              "expr": "getAbsoluteRequest(field:Lcom/linkedin/android/upload/dynamic/tus/TusChunkUploader;->requestFactory Lcom/linkedin/android/upload/request/MediaUploadRequestFactory;,1,field:Lorg/chromium/net/zzn;->zzd Ljava/lang/Object;,new:Lcoil3/disk/DiskLruCache$Editor;,field:Lcom/linkedin/android/upload/dynamic/tus/TusChunkUploader;->context Landroid/content/Context;,parameter:arg1)",
+              "result_of": "Lcom/linkedin/android/upload/request/MediaUploadRequestFactory;->getAbsoluteRequest(I Ljava/lang/String; Lcom/linkedin/android/networking/interfaces/ResponseListener; Landroid/content/Context; Lcom/linkedin/android/networking/interfaces/RequestDelegate;)Lcom/linkedin/android/networking/request/AbstractRequest;"
+            },
+            2
+          ]
+        },
+        {
+          "offset": 114,
+          "target": "Lcom/linkedin/android/upload/networking/NetworkClient;->add(Lcom/linkedin/android/networking/request/AbstractRequest;)V",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/upload/dynamic/tus/TusChunkUploader;->networkClient Lcom/linkedin/android/upload/networking/NetworkClient;"
+            },
+            {
+              "expr": "getAbsoluteRequest(field:Lcom/linkedin/android/upload/dynamic/tus/TusChunkUploader;->requestFactory Lcom/linkedin/android/upload/request/MediaUploadRequestFactory;,1,field:Lorg/chromium/net/zzn;->zzd Ljava/lang/Object;,new:Lcoil3/disk/DiskLruCache$Editor;,field:Lcom/linkedin/android/upload/dynamic/tus/TusChunkUploader;->context Landroid/content/Context;,parameter:arg1)",
+              "result_of": "Lcom/linkedin/android/upload/request/MediaUploadRequestFactory;->getAbsoluteRequest(I Ljava/lang/String; Lcom/linkedin/android/networking/interfaces/ResponseListener; Landroid/content/Context; Lcom/linkedin/android/networking/interfaces/RequestDelegate;)Lcom/linkedin/android/networking/request/AbstractRequest;"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "276c440813e4b85b",
+      "signature": "Lcom/linkedin/android/upload/dynamic/tus/TusClient$$ExternalSyntheticLambda0;->invoke()Ljava/lang/Object;",
+      "owner": "Lcom/linkedin/android/upload/dynamic/tus/TusClient$$ExternalSyntheticLambda0;",
+      "name": "invoke",
+      "dex": "classes6.dex",
+      "parameters": [],
+      "return_type": "java.lang.Object",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 58,
+          "target": "Lcom/linkedin/android/upload/dynamic/tus/TusChunkUploader;-><init>(Landroid/content/Context; Lcom/linkedin/android/upload/networking/NetworkClient; Lcom/linkedin/android/upload/request/MediaUploadRequestFactory; Ljava/lang/String;)V",
+          "arguments": [
+            {
+              "new": "Lcom/linkedin/android/upload/dynamic/tus/TusChunkUploader;",
+              "expr": "new:Lcom/linkedin/android/upload/dynamic/tus/TusChunkUploader;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/upload/dynamic/tus/TusClient;->context Landroid/content/Context;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/upload/dynamic/tus/TusClient;->networkClient Lcom/linkedin/android/upload/networking/NetworkClient;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/upload/dynamic/tus/TusClient;->requestFactory Lcom/linkedin/android/upload/request/MediaUploadRequestFactory;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/upload/dynamic/tus/TusClient;->version Ljava/lang/String;"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "1eb5e39d6d8a7406",
+      "signature": "Lcom/linkedin/android/upload/dynamic/tus/TusClient$executeAsyncNetworkRequest$2$1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;",
+      "owner": "Lcom/linkedin/android/upload/dynamic/tus/TusClient$executeAsyncNetworkRequest$2$1;",
+      "name": "invoke",
+      "dex": "classes6.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Ljava/lang/Object;",
+          "type": "java.lang.Object"
+        }
+      ],
+      "return_type": "java.lang.Object",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 18,
+          "target": "Lcom/linkedin/android/networking/request/AbstractRequest;->cancel()V",
+          "arguments": [
+            {
+              "expr": "register:v1"
+            }
+          ]
+        },
+        {
+          "offset": 34,
+          "target": "Lcom/linkedin/android/networking/request/AbstractRequest;->cancel()V",
+          "arguments": [
+            {
+              "expr": "field:Lkotlin/Unit;->INSTANCE Lkotlin/Unit;"
+            }
+          ]
+        },
+        {
+          "offset": 50,
+          "target": "Lcom/linkedin/android/networking/request/AbstractRequest;->cancel()V",
+          "arguments": [
+            {
+              "expr": "field:Lkotlin/Unit;->INSTANCE Lkotlin/Unit;"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "fff979854f563899",
+      "signature": "Lcom/linkedin/android/upload/dynamic/tus/TusClient;->executeAsyncNetworkRequest(Lcom/linkedin/android/upload/dynamic/tus/TusPhase;Lcom/linkedin/android/networking/interfaces/RequestDelegate;Lkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;",
+      "owner": "Lcom/linkedin/android/upload/dynamic/tus/TusClient;",
+      "name": "executeAsyncNetworkRequest",
+      "dex": "classes6.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/upload/dynamic/tus/TusPhase;",
+          "type": "com.linkedin.android.upload.dynamic.tus.TusPhase"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Lcom/linkedin/android/networking/interfaces/RequestDelegate;",
+          "type": "com.linkedin.android.networking.interfaces.RequestDelegate"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "Lkotlin/coroutines/jvm/internal/ContinuationImpl;",
+          "type": "kotlin.coroutines.jvm.internal.ContinuationImpl"
+        }
+      ],
+      "return_type": "java.lang.Object",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 40,
+          "target": "Lcom/linkedin/android/networking/interfaces/RequestDelegate;->getRequestMethodType()I",
+          "arguments": [
+            {
+              "expr": "parameter:arg1",
+              "type": "com.linkedin.android.networking.interfaces.RequestDelegate"
+            }
+          ]
+        },
+        {
+          "offset": 48,
+          "target": "Lcom/linkedin/android/networking/interfaces/RequestDelegate;->getUrl()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "parameter:arg1",
+              "type": "com.linkedin.android.networking.interfaces.RequestDelegate"
+            }
+          ]
+        },
+        {
+          "offset": 74,
+          "target": "Lcom/linkedin/android/upload/request/MediaUploadRequestFactory;->getAbsoluteRequest(I Ljava/lang/String; Lcom/linkedin/android/networking/interfaces/ResponseListener; Landroid/content/Context; Lcom/linkedin/android/networking/interfaces/RequestDelegate;)Lcom/linkedin/android/networking/request/AbstractRequest;",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/upload/dynamic/tus/TusClient;->requestFactory Lcom/linkedin/android/upload/request/MediaUploadRequestFactory;"
+            },
+            {
+              "expr": "getRequestMethodType(parameter:arg1)",
+              "result_of": "Lcom/linkedin/android/networking/interfaces/RequestDelegate;->getRequestMethodType()I"
+            },
+            {
+              "expr": "valueOf(getUrl(parameter:arg1))",
+              "result_of": "Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;"
+            },
+            {
+              "new": "Lorg/chromium/net/impl/zzes;",
+              "expr": "new:Lorg/chromium/net/impl/zzes;",
+              "constructor_arguments": [
+                {
+                  "new": "Lkotlinx/coroutines/CancellableContinuationImpl;",
+                  "expr": "new:Lkotlinx/coroutines/CancellableContinuationImpl;",
+                  "constructor_arguments": [
+                    1,
+                    {
+                      "expr": "intercepted(parameter:arg2)",
+                      "result_of": "Lkotlin/coroutines/intrinsics/IntrinsicsKt__IntrinsicsJvmKt;->intercepted(Lkotlin/coroutines/Continuation;)Lkotlin/coroutines/Continuation;"
+                    }
+                  ]
+                },
+                {
+                  "expr": "parameter:arg0",
+                  "type": "com.linkedin.android.upload.dynamic.tus.TusPhase"
+                },
+                0,
+                2
+              ]
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/upload/dynamic/tus/TusClient;->context Landroid/content/Context;"
+            },
+            {
+              "expr": "parameter:arg1",
+              "type": "com.linkedin.android.networking.interfaces.RequestDelegate"
+            }
+          ]
+        },
+        {
+          "offset": 86,
+          "target": "Lcom/linkedin/android/upload/dynamic/tus/TusClient$executeAsyncNetworkRequest$2$1;-><init>(Lcom/linkedin/android/networking/request/AbstractRequest; I)V",
+          "arguments": [
+            {
+              "new": "Lcom/linkedin/android/upload/dynamic/tus/TusClient$executeAsyncNetworkRequest$2$1;",
+              "expr": "new:Lcom/linkedin/android/upload/dynamic/tus/TusClient$executeAsyncNetworkRequest$2$1;"
+            },
+            {
+              "expr": "getAbsoluteRequest(field:Lcom/linkedin/android/upload/dynamic/tus/TusClient;->requestFactory Lcom/linkedin/android/upload/request/MediaUploadRequestFactory;,getRequestMethodType(parameter:arg1),valueOf(getUrl(parameter:arg1)),new:Lorg/chromium/net/impl/zzes;,field:Lcom/linkedin/android/upload/dynamic/tus/TusClient;->context Landroid/content/Context;,parameter:arg1)",
+              "result_of": "Lcom/linkedin/android/upload/request/MediaUploadRequestFactory;->getAbsoluteRequest(I Ljava/lang/String; Lcom/linkedin/android/networking/interfaces/ResponseListener; Landroid/content/Context; Lcom/linkedin/android/networking/interfaces/RequestDelegate;)Lcom/linkedin/android/networking/request/AbstractRequest;"
+            },
+            0
+          ]
+        },
+        {
+          "offset": 102,
+          "target": "Lcom/linkedin/android/upload/networking/NetworkClient;->add(Lcom/linkedin/android/networking/request/AbstractRequest;)V",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/upload/dynamic/tus/TusClient;->networkClient Lcom/linkedin/android/upload/networking/NetworkClient;"
+            },
+            {
+              "expr": "getAbsoluteRequest(field:Lcom/linkedin/android/upload/dynamic/tus/TusClient;->requestFactory Lcom/linkedin/android/upload/request/MediaUploadRequestFactory;,getRequestMethodType(parameter:arg1),valueOf(getUrl(parameter:arg1)),new:Lorg/chromium/net/impl/zzes;,field:Lcom/linkedin/android/upload/dynamic/tus/TusClient;->context Landroid/content/Context;,parameter:arg1)",
+              "result_of": "Lcom/linkedin/android/upload/request/MediaUploadRequestFactory;->getAbsoluteRequest(I Ljava/lang/String; Lcom/linkedin/android/networking/interfaces/ResponseListener; Landroid/content/Context; Lcom/linkedin/android/networking/interfaces/RequestDelegate;)Lcom/linkedin/android/networking/request/AbstractRequest;"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "843d1221903fbb3e",
+      "signature": "Lcom/linkedin/android/upload/dynamic/tus/TusClient;->finalizeSession$suspendImpl(Lcom/linkedin/android/upload/dynamic/tus/TusClient;Lkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;",
+      "owner": "Lcom/linkedin/android/upload/dynamic/tus/TusClient;",
+      "name": "finalizeSession$suspendImpl",
+      "dex": "classes6.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/upload/dynamic/tus/TusClient;",
+          "type": "com.linkedin.android.upload.dynamic.tus.TusClient"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Lkotlin/coroutines/jvm/internal/ContinuationImpl;",
+          "type": "kotlin.coroutines.jvm.internal.ContinuationImpl"
+        }
+      ],
+      "return_type": "java.lang.Object",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 244,
+          "target": "Lcom/linkedin/android/upload/dynamic/tus/TusClient;->executeAsyncNetworkRequest(Lcom/linkedin/android/upload/dynamic/tus/TusPhase; Lcom/linkedin/android/networking/interfaces/RequestDelegate; Lkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;",
+          "arguments": [
+            {
+              "expr": "register:v14"
+            },
+            {
+              "expr": "register:v4"
+            },
+            {
+              "new": "Landroidx/camera/core/FocusMeteringAction;",
+              "expr": "new:Landroidx/camera/core/FocusMeteringAction;",
+              "constructor_arguments": [
+                {
+                  "expr": "field:Lcom/linkedin/android/upload/dynamic/tus/TusUploadRequest;->finalizeSessionUrl Ljava/lang/String;"
+                },
+                {
+                  "expr": "get(field:Lcom/linkedin/android/upload/dynamic/tus/TusClient;->uploadSize Ljava/util/concurrent/atomic/AtomicLong;)",
+                  "result_of": "Ljava/util/concurrent/atomic/AtomicLong;->get()J"
+                },
+                {
+                  "expr": "register:v10"
+                },
+                {
+                  "expr": "field:Lcom/linkedin/android/upload/dynamic/tus/TusUploadRequest;->httpRequestHeaders Ljava/util/LinkedHashMap;"
+                },
+                {
+                  "expr": "field:Lcom/linkedin/android/upload/dynamic/tus/TusClient;->version Ljava/lang/String;"
+                }
+              ]
+            },
+            {
+              "expr": "register:v0"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "6909a4aa5466fef1",
+      "signature": "Lcom/linkedin/android/upload/dynamic/tus/TusClient;->initSession$suspendImpl(Lcom/linkedin/android/upload/dynamic/tus/TusClient;ZZLjava/util/LinkedHashMap;Lkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;",
+      "owner": "Lcom/linkedin/android/upload/dynamic/tus/TusClient;",
+      "name": "initSession$suspendImpl",
+      "dex": "classes6.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/upload/dynamic/tus/TusClient;",
+          "type": "com.linkedin.android.upload.dynamic.tus.TusClient"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Z",
+          "type": "boolean"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "Z",
+          "type": "boolean"
+        },
+        {
+          "name": "arg3",
+          "jvm_type": "Ljava/util/LinkedHashMap;",
+          "type": "java.util.LinkedHashMap"
+        },
+        {
+          "name": "arg4",
+          "jvm_type": "Lkotlin/coroutines/jvm/internal/ContinuationImpl;",
+          "type": "kotlin.coroutines.jvm.internal.ContinuationImpl"
+        }
+      ],
+      "return_type": "java.lang.Object",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 316,
+          "target": "Lcom/linkedin/android/upload/dynamic/tus/InitSessionRequestDelegate;-><init>(Ljava/lang/String; Z J Z Ljava/util/LinkedHashMap; Ljava/lang/String; Ljava/lang/String;)V",
+          "arguments": [
+            {
+              "new": "Lcom/linkedin/android/upload/dynamic/tus/InitSessionRequestDelegate;",
+              "expr": "new:Lcom/linkedin/android/upload/dynamic/tus/InitSessionRequestDelegate;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/upload/dynamic/tus/TusUploadRequest;->initSessionUrl Ljava/lang/String;"
+            },
+            {
+              "expr": "register:v15"
+            },
+            {
+              "expr": "get(field:Lcom/linkedin/android/upload/dynamic/tus/TusClient;->uploadSize Ljava/util/concurrent/atomic/AtomicLong;)",
+              "result_of": "Ljava/util/concurrent/atomic/AtomicLong;->get()J"
+            },
+            {
+              "expr": "register:v17"
+            },
+            {
+              "expr": "register:v18"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/upload/dynamic/tus/TusUploadRequest;->httpRequestHeaders Ljava/util/LinkedHashMap;"
+            },
+            {
+              "expr": "getAsPayload$media_ingester_upload_manager(register:v4)",
+              "result_of": "Lcom/linkedin/android/upload/dynamic/tus/TusProtocol$Metadata;->getAsPayload$media_ingester_upload_manager(Ljava/util/Map;)Ljava/lang/String;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/upload/dynamic/tus/TusClient;->version Ljava/lang/String;"
+            }
+          ]
+        },
+        {
+          "offset": 362,
+          "target": "Lcom/linkedin/android/upload/dynamic/tus/TusClient;->executeAsyncNetworkRequest(Lcom/linkedin/android/upload/dynamic/tus/TusPhase; Lcom/linkedin/android/networking/interfaces/RequestDelegate; Lkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;",
+          "arguments": [
+            {
+              "expr": "register:v12"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/upload/dynamic/tus/TusPhase;->INIT Lcom/linkedin/android/upload/dynamic/tus/TusPhase;"
+            },
+            {
+              "new": "Lcom/linkedin/android/upload/dynamic/tus/InitSessionRequestDelegate;",
+              "expr": "new:Lcom/linkedin/android/upload/dynamic/tus/InitSessionRequestDelegate;",
+              "constructor_arguments": [
+                {
+                  "expr": "field:Lcom/linkedin/android/upload/dynamic/tus/TusUploadRequest;->initSessionUrl Ljava/lang/String;"
+                },
+                {
+                  "expr": "register:v15"
+                },
+                {
+                  "expr": "get(field:Lcom/linkedin/android/upload/dynamic/tus/TusClient;->uploadSize Ljava/util/concurrent/atomic/AtomicLong;)",
+                  "result_of": "Ljava/util/concurrent/atomic/AtomicLong;->get()J"
+                },
+                {
+                  "expr": "register:v17"
+                },
+                {
+                  "expr": "register:v18"
+                },
+                {
+                  "expr": "field:Lcom/linkedin/android/upload/dynamic/tus/TusUploadRequest;->httpRequestHeaders Ljava/util/LinkedHashMap;"
+                },
+                {
+                  "expr": "getAsPayload$media_ingester_upload_manager(register:v4)",
+                  "result_of": "Lcom/linkedin/android/upload/dynamic/tus/TusProtocol$Metadata;->getAsPayload$media_ingester_upload_manager(Ljava/util/Map;)Ljava/lang/String;"
+                },
+                {
+                  "expr": "field:Lcom/linkedin/android/upload/dynamic/tus/TusClient;->version Ljava/lang/String;"
+                }
+              ]
+            },
+            {
+              "expr": "register:v2"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "31cbd5882f8a0598",
+      "signature": "Lcom/linkedin/android/upload/dynamic/tus/TusHttpResponse;-><init>(Lcom/linkedin/android/networking/interfaces/RawResponse;)V",
+      "owner": "Lcom/linkedin/android/upload/dynamic/tus/TusHttpResponse;",
+      "name": "<init>",
+      "dex": "classes6.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/networking/interfaces/RawResponse;",
+          "type": "com.linkedin.android.networking.interfaces.RawResponse"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "db525383052fdee5",
+      "signature": "Lcom/linkedin/android/upload/request/MediaUploadRequestFactory;->getAbsoluteRequest(ILjava/lang/String;Lcom/linkedin/android/networking/interfaces/ResponseListener;Landroid/content/Context;Lcom/linkedin/android/networking/interfaces/RequestDelegate;)Lcom/linkedin/android/networking/request/AbstractRequest;",
+      "owner": "Lcom/linkedin/android/upload/request/MediaUploadRequestFactory;",
+      "name": "getAbsoluteRequest",
+      "dex": "classes7.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "I",
+          "type": "int"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "Lcom/linkedin/android/networking/interfaces/ResponseListener;",
+          "type": "com.linkedin.android.networking.interfaces.ResponseListener"
+        },
+        {
+          "name": "arg3",
+          "jvm_type": "Landroid/content/Context;",
+          "type": "android.content.Context"
+        },
+        {
+          "name": "arg4",
+          "jvm_type": "Lcom/linkedin/android/networking/interfaces/RequestDelegate;",
+          "type": "com.linkedin.android.networking.interfaces.RequestDelegate"
+        }
+      ],
+      "return_type": "com.linkedin.android.networking.request.AbstractRequest",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 4,
+          "target": "Lcom/linkedin/android/networking/interfaces/RequestFactory;->getAbsoluteRequest(I Ljava/lang/String; Lcom/linkedin/android/networking/interfaces/ResponseListener; Landroid/content/Context; Lcom/linkedin/android/networking/interfaces/RequestDelegate;)Lcom/linkedin/android/networking/request/AbstractRequest;",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/upload/request/MediaUploadRequestFactory;->requestFactory Lcom/linkedin/android/networking/interfaces/RequestFactory;"
+            },
+            {
+              "expr": "parameter:arg0",
+              "type": "int"
+            },
+            {
+              "expr": "parameter:arg1",
+              "type": "java.lang.String"
+            },
+            {
+              "expr": "parameter:arg2",
+              "type": "com.linkedin.android.networking.interfaces.ResponseListener"
+            },
+            {
+              "expr": "parameter:arg3",
+              "type": "android.content.Context"
+            },
+            {
+              "expr": "parameter:arg4",
+              "type": "com.linkedin.android.networking.interfaces.RequestDelegate"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "7ba7e82cd6d91da2",
+      "signature": "Lcom/linkedin/android/upload/request/MediaUploadRequestFactory;->getRelativeRequest(ILjava/lang/String;Lcom/linkedin/android/networking/interfaces/ResponseListener;Landroid/content/Context;Lcom/linkedin/android/networking/interfaces/RequestDelegate;)Lcom/linkedin/android/networking/request/AbstractRequest;",
+      "owner": "Lcom/linkedin/android/upload/request/MediaUploadRequestFactory;",
+      "name": "getRelativeRequest",
+      "dex": "classes7.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "I",
+          "type": "int"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "Lcom/linkedin/android/networking/interfaces/ResponseListener;",
+          "type": "com.linkedin.android.networking.interfaces.ResponseListener"
+        },
+        {
+          "name": "arg3",
+          "jvm_type": "Landroid/content/Context;",
+          "type": "android.content.Context"
+        },
+        {
+          "name": "arg4",
+          "jvm_type": "Lcom/linkedin/android/networking/interfaces/RequestDelegate;",
+          "type": "com.linkedin.android.networking.interfaces.RequestDelegate"
+        }
+      ],
+      "return_type": "com.linkedin.android.networking.request.AbstractRequest",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 4,
+          "target": "Lcom/linkedin/android/networking/interfaces/RequestFactory;->getRelativeRequest(I Ljava/lang/String; Lcom/linkedin/android/networking/interfaces/ResponseListener; Landroid/content/Context; Lcom/linkedin/android/networking/interfaces/RequestDelegate;)Lcom/linkedin/android/networking/request/AbstractRequest;",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/upload/request/MediaUploadRequestFactory;->requestFactory Lcom/linkedin/android/networking/interfaces/RequestFactory;"
+            },
+            {
+              "expr": "parameter:arg0",
+              "type": "int"
+            },
+            {
+              "expr": "parameter:arg1",
+              "type": "java.lang.String"
+            },
+            {
+              "expr": "parameter:arg2",
+              "type": "com.linkedin.android.networking.interfaces.ResponseListener"
+            },
+            {
+              "expr": "parameter:arg3",
+              "type": "android.content.Context"
+            },
+            {
+              "expr": "parameter:arg4",
+              "type": "com.linkedin.android.networking.interfaces.RequestDelegate"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "529b78fc8364b3aa",
+      "signature": "Lcom/linkedin/android/upload/request/UploadRequestBody;->getType()Ljava/lang/String;",
+      "owner": "Lcom/linkedin/android/upload/request/UploadRequestBody;",
+      "name": "getType",
+      "dex": "classes7.dex",
+      "parameters": [],
+      "return_type": "java.lang.String",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "2df632b53fe261d7",
+      "signature": "Lcom/linkedin/android/upload/simple/SimpleUploader$UploadResultListener;->onFailure(ILjava/lang/Object;Ljava/util/Map;Ljava/io/IOException;)V",
+      "owner": "Lcom/linkedin/android/upload/simple/SimpleUploader$UploadResultListener;",
+      "name": "onFailure",
+      "dex": "classes6.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "I",
+          "type": "int"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Ljava/lang/Object;",
+          "type": "java.lang.Object"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "Ljava/util/Map;",
+          "type": "java.util.Map"
+        },
+        {
+          "name": "arg3",
+          "jvm_type": "Ljava/io/IOException;",
+          "type": "java.io.IOException"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 178,
+          "target": "Lcom/linkedin/android/webrouter/core/Request;->add(Lcom/linkedin/android/networking/request/AbstractRequest;)V",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/upload/simple/SimpleUploader;->networkClient Lcom/linkedin/android/webrouter/core/Request;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/upload/simple/UploadContext$NetworkRequestContext;->networkRequest Lcom/linkedin/android/networking/request/AbstractRequest;"
+            }
+          ]
+        },
+        {
+          "offset": 480,
+          "target": "Lcom/linkedin/android/networking/request/AbstractRequest;->cancel()V",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/upload/simple/UploadContext$NetworkRequestContext;->networkRequest Lcom/linkedin/android/networking/request/AbstractRequest;"
+            }
+          ]
+        },
+        {
+          "offset": 488,
+          "target": "Lcom/linkedin/android/upload/simple/UploadContext$NetworkRequestContext;->setPartUploadResponse(I Ljava/lang/String; Ljava/util/Map;)V",
+          "arguments": [
+            {
+              "expr": "register:v11"
+            },
+            {
+              "expr": "register:v6"
+            },
+            {
+              "expr": "register:v5"
+            },
+            {
+              "expr": "register:v0"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "765d8f1e59be3d8b",
+      "signature": "Lcom/linkedin/android/upload/simple/SimpleUploader$UploadResultListener;->parseErrorResponse(Lcom/linkedin/android/networking/interfaces/RawResponse;)Ljava/lang/Object;",
+      "owner": "Lcom/linkedin/android/upload/simple/SimpleUploader$UploadResultListener;",
+      "name": "parseErrorResponse",
+      "dex": "classes6.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/networking/interfaces/RawResponse;",
+          "type": "com.linkedin.android.networking.interfaces.RawResponse"
+        }
+      ],
+      "return_type": "java.lang.Object",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "3eef60fb83182d81",
+      "signature": "Lcom/linkedin/android/upload/simple/SimpleUploader$UploadResultListener;->parseSuccessResponse(Lcom/linkedin/android/networking/interfaces/RawResponse;)Ljava/lang/Object;",
+      "owner": "Lcom/linkedin/android/upload/simple/SimpleUploader$UploadResultListener;",
+      "name": "parseSuccessResponse",
+      "dex": "classes6.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/networking/interfaces/RawResponse;",
+          "type": "com.linkedin.android.networking.interfaces.RawResponse"
+        }
+      ],
+      "return_type": "java.lang.Object",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "5cfb8ea0126f8b0c",
+      "signature": "Lcom/linkedin/android/upload/simple/SimpleUploader;->cancel(Ljava/lang/String;)V",
+      "owner": "Lcom/linkedin/android/upload/simple/SimpleUploader;",
+      "name": "cancel",
+      "dex": "classes6.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 164,
+          "target": "Lcom/linkedin/android/networking/request/AbstractRequest;->cancel()V",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/upload/simple/UploadContext$NetworkRequestContext;->networkRequest Lcom/linkedin/android/networking/request/AbstractRequest;"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "04717bbab22ac213",
+      "signature": "Lcom/linkedin/android/upload/simple/SimpleUploader;->submit(Landroid/net/Uri;Ljava/util/ArrayList;Lcom/linkedin/android/upload/UploadListener;)Ljava/lang/String;",
+      "owner": "Lcom/linkedin/android/upload/simple/SimpleUploader;",
+      "name": "submit",
+      "dex": "classes6.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Landroid/net/Uri;",
+          "type": "android.net.Uri"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Ljava/util/ArrayList;",
+          "type": "java.util.ArrayList"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "Lcom/linkedin/android/upload/UploadListener;",
+          "type": "com.linkedin.android.upload.UploadListener"
+        }
+      ],
+      "return_type": "java.lang.String",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 184,
+          "target": "Lcom/linkedin/android/upload/request/CaptionsMultiPartFormDataRequestBody;-><init>(Landroid/content/ContentResolver; Landroid/net/Uri; Lcom/linkedin/android/upload/UploadParams$CaptionsMetadata; Lcom/linkedin/android/upload/simple/SimpleUploader$UploadResultListener;)V",
+          "arguments": [
+            {
+              "new": "Lcom/linkedin/android/upload/request/CaptionsMultiPartFormDataRequestBody;",
+              "expr": "new:Lcom/linkedin/android/upload/request/CaptionsMultiPartFormDataRequestBody;"
+            },
+            {
+              "expr": "getContentResolver(register:v15)",
+              "result_of": "Landroid/content/Context;->getContentResolver()Landroid/content/ContentResolver;"
+            },
+            {
+              "expr": "register:v3"
+            },
+            {
+              "expr": "register:v2"
+            },
+            {
+              "new": "Lcom/linkedin/android/upload/simple/SimpleUploader$UploadResultListener;",
+              "expr": "new:Lcom/linkedin/android/upload/simple/SimpleUploader$UploadResultListener;",
+              "constructor_arguments": [
+                {
+                  "expr": "register:v1"
+                },
+                {
+                  "expr": "register:v10"
+                },
+                {
+                  "expr": "register:v14"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "offset": 570,
+          "target": "Lcom/linkedin/android/upload/request/UploadRequestBody;-><init>(Landroid/net/Uri; Landroid/content/ContentResolver; J Lcom/linkedin/android/upload/UploadParams$Range; Lcom/linkedin/android/upload/simple/SimpleUploader$UploadResultListener;)V",
+          "arguments": [
+            {
+              "expr": "register:v8"
+            },
+            {
+              "expr": "register:v3"
+            },
+            {
+              "expr": "register:v16"
+            },
+            {
+              "expr": "register:v5"
+            },
+            {
+              "expr": "register:v6"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/upload/UploadParams;->range Lcom/linkedin/android/upload/UploadParams$Range;"
+            },
+            {
+              "new": "Lcom/linkedin/android/upload/simple/SimpleUploader$UploadResultListener;",
+              "expr": "new:Lcom/linkedin/android/upload/simple/SimpleUploader$UploadResultListener;",
+              "constructor_arguments": [
+                {
+                  "expr": "register:v1"
+                },
+                {
+                  "expr": "register:v10"
+                },
+                {
+                  "expr": "register:v14"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "offset": 582,
+          "target": "Lorg/chromium/net/impl/zzdv;-><init>(Lcom/linkedin/android/upload/UploadParams; Lcom/linkedin/android/upload/request/RangeRequestBody;)V",
+          "arguments": [
+            {
+              "new": "Lorg/chromium/net/impl/zzdv;",
+              "expr": "new:Lorg/chromium/net/impl/zzdv;"
+            },
+            {
+              "expr": "register:v13"
+            },
+            {
+              "expr": "register:v0"
+            }
+          ]
+        },
+        {
+          "offset": 610,
+          "target": "Lcom/linkedin/android/networking/interfaces/RequestFactory;->getAbsoluteRequest(I Ljava/lang/String; Lcom/linkedin/android/networking/interfaces/ResponseListener; Landroid/content/Context; Lcom/linkedin/android/networking/interfaces/RequestDelegate;)Lcom/linkedin/android/networking/request/AbstractRequest;",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/upload/simple/SimpleUploader;->requestFactory Lcom/linkedin/android/networking/interfaces/RequestFactory;"
+            },
+            2,
+            {
+              "expr": "field:Lcom/linkedin/android/upload/UploadParams;->uploadUrl Ljava/lang/String;"
+            },
+            {
+              "new": "Lcom/linkedin/android/upload/simple/SimpleUploader$UploadResultListener;",
+              "expr": "new:Lcom/linkedin/android/upload/simple/SimpleUploader$UploadResultListener;",
+              "constructor_arguments": [
+                {
+                  "expr": "register:v1"
+                },
+                {
+                  "expr": "register:v10"
+                },
+                {
+                  "expr": "register:v14"
+                }
+              ]
+            },
+            {
+              "expr": "register:v15"
+            },
+            {
+              "new": "Lorg/chromium/net/impl/zzdv;",
+              "expr": "new:Lorg/chromium/net/impl/zzdv;",
+              "constructor_arguments": [
+                {
+                  "expr": "register:v13"
+                },
+                {
+                  "expr": "register:v0"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "offset": 638,
+          "target": "Lcom/linkedin/android/upload/request/RangeRequestBody;->getStartByte()J",
+          "arguments": [
+            {
+              "expr": "register:v0"
+            }
+          ]
+        },
+        {
+          "offset": 646,
+          "target": "Lcom/linkedin/android/upload/request/RangeRequestBody;->getEndByte()J",
+          "arguments": [
+            {
+              "expr": "register:v0"
+            }
+          ]
+        },
+        {
+          "offset": 664,
+          "target": "Lcom/linkedin/android/upload/simple/UploadContext$NetworkRequestContext;-><init>(Ljava/lang/String; Lcom/linkedin/android/networking/request/AbstractRequest; Ljava/lang/String; Lcom/linkedin/android/upload/UploadParams$Range;)V",
+          "arguments": [
+            {
+              "new": "Lcom/linkedin/android/upload/simple/UploadContext$NetworkRequestContext;",
+              "expr": "new:Lcom/linkedin/android/upload/simple/UploadContext$NetworkRequestContext;"
+            },
+            {
+              "expr": "register:v14"
+            },
+            {
+              "expr": "getAbsoluteRequest(field:Lcom/linkedin/android/upload/simple/SimpleUploader;->requestFactory Lcom/linkedin/android/networking/interfaces/RequestFactory;,2,field:Lcom/linkedin/android/upload/UploadParams;->uploadUrl Ljava/lang/String;,new:Lcom/linkedin/android/upload/simple/SimpleUploader$UploadResultListener;,register:v15,new:Lorg/chromium/net/impl/zzdv;)",
+              "result_of": "Lcom/linkedin/android/networking/interfaces/RequestFactory;->getAbsoluteRequest(I Ljava/lang/String; Lcom/linkedin/android/networking/interfaces/ResponseListener; Landroid/content/Context; Lcom/linkedin/android/networking/interfaces/RequestDelegate;)Lcom/linkedin/android/networking/request/AbstractRequest;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/upload/UploadParams;->uploadUrl Ljava/lang/String;"
+            },
+            {
+              "new": "Lcom/linkedin/android/upload/UploadParams$Range;",
+              "expr": "new:Lcom/linkedin/android/upload/UploadParams$Range;",
+              "constructor_arguments": [
+                {
+                  "expr": "getStartByte(register:v0)",
+                  "result_of": "Lcom/linkedin/android/upload/request/RangeRequestBody;->getStartByte()J"
+                },
+                {
+                  "new": "Lcom/linkedin/android/upload/simple/SimpleUploader$UploadResultListener;",
+                  "expr": "new:Lcom/linkedin/android/upload/simple/SimpleUploader$UploadResultListener;",
+                  "constructor_arguments": [
+                    {
+                      "expr": "register:v1"
+                    },
+                    {
+                      "expr": "register:v10"
+                    },
+                    {
+                      "expr": "register:v14"
+                    }
+                  ]
+                },
+                {
+                  "expr": "getEndByte(register:v0)",
+                  "result_of": "Lcom/linkedin/android/upload/request/RangeRequestBody;->getEndByte()J"
+                },
+                {
+                  "new": "Lorg/chromium/net/impl/zzdv;",
+                  "expr": "new:Lorg/chromium/net/impl/zzdv;",
+                  "constructor_arguments": [
+                    {
+                      "expr": "register:v13"
+                    },
+                    {
+                      "expr": "register:v0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "offset": 758,
+          "target": "Lcom/linkedin/android/webrouter/core/Request;->add(Lcom/linkedin/android/networking/request/AbstractRequest;)V",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/upload/simple/SimpleUploader;->networkClient Lcom/linkedin/android/webrouter/core/Request;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/upload/simple/UploadContext$NetworkRequestContext;->networkRequest Lcom/linkedin/android/networking/request/AbstractRequest;"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "3cfd8f367733ace8",
+      "signature": "Lcom/linkedin/android/upload/simple/UploadContext;-><init>(Lcom/linkedin/android/upload/UploadListener;Ljava/util/ArrayList;)V",
+      "owner": "Lcom/linkedin/android/upload/simple/UploadContext;",
+      "name": "<init>",
+      "dex": "classes6.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/upload/UploadListener;",
+          "type": "com.linkedin.android.upload.UploadListener"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Ljava/util/ArrayList;",
+          "type": "java.util.ArrayList"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 66,
+          "target": "Lcom/linkedin/android/networking/request/AbstractRequest;->getBody()Lcom/linkedin/android/networking/interfaces/RequestBody;",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/upload/simple/UploadContext$NetworkRequestContext;->networkRequest Lcom/linkedin/android/networking/request/AbstractRequest;"
+            }
+          ]
+        },
+        {
+          "offset": 78,
+          "target": "Lcom/linkedin/android/networking/interfaces/RequestBody;->getContentLength()J",
+          "arguments": [
+            {
+              "expr": "register:v4"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    }
+  ]
+}

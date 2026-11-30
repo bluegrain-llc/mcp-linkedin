@@ -1,0 +1,268 @@
+{
+  "feature": "gdprnotice",
+  "methods": [
+    {
+      "id": "1911a56623c50205",
+      "signature": "Lcom/linkedin/android/gdprnotice/GdprNoticeManager;->checkDownloadUrlAndDownload(Lcom/linkedin/android/pegasus/merged/gen/documentcontent/Document;Landroid/content/Context;Lcom/linkedin/android/feed/framework/plugin/document/DocumentDownloader$DocumentDownloaderTrackingListener;Ljava/lang/String;)V",
+      "owner": "Lcom/linkedin/android/gdprnotice/GdprNoticeManager;",
+      "name": "checkDownloadUrlAndDownload",
+      "dex": "classes6.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/pegasus/merged/gen/documentcontent/Document;",
+          "type": "com.linkedin.android.pegasus.merged.gen.documentcontent.Document"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Landroid/content/Context;",
+          "type": "android.content.Context"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "Lcom/linkedin/android/feed/framework/plugin/document/DocumentDownloader$DocumentDownloaderTrackingListener;",
+          "type": "com.linkedin.android.feed.framework.plugin.document.DocumentDownloader$DocumentDownloaderTrackingListener"
+        },
+        {
+          "name": "arg3",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        }
+      ],
+      "return_type": "void",
+      "routes": [
+        "MEDIA_ASSET_STATUS_V2"
+      ],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/video/MediaAssetStatus;",
+        "Lcom/linkedin/android/pegasus/merged/gen/documentcontent/Document;"
+      ],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 174,
+          "target": "Lcom/linkedin/android/datamanager/DataRequest;->get()Lcom/linkedin/android/datamanager/DataRequest$Builder;",
+          "arguments": []
+        },
+        {
+          "offset": 198,
+          "target": "Lcom/linkedin/android/infra/shared/Routes;->buildUponRoot()Landroid/net/Uri;",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/infra/shared/Routes;->MEDIA_ASSET_STATUS_V2 Lcom/linkedin/android/infra/shared/Routes;"
+            }
+          ]
+        },
+        {
+          "offset": 232,
+          "target": "Landroid/net/Uri$Builder;->appendQueryParameter(Ljava/lang/String; Ljava/lang/String;)Landroid/net/Uri$Builder;",
+          "arguments": [
+            {
+              "expr": "buildUpon(buildUponRoot(field:Lcom/linkedin/android/infra/shared/Routes;->MEDIA_ASSET_STATUS_V2 Lcom/linkedin/android/infra/shared/Routes;)).appendPath(toString(field:Lcom/linkedin/android/pegasus/merged/gen/documentcontent/Document;->urn Lcom/linkedin/android/pegasus/gen/common/Urn;))",
+              "result_of": "Landroid/net/Uri;->buildUpon()Landroid/net/Uri$Builder;"
+            },
+            "mediaStatusType",
+            "DOCUMENT"
+          ]
+        },
+        {
+          "offset": 278,
+          "target": "Lcom/linkedin/android/infra/data/FlagshipDataManager;->submit(Lcom/linkedin/android/datamanager/DataRequest$Builder;)V",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/gdprnotice/GdprNoticeManager;->context Ljava/lang/Object;"
+            },
+            {
+              "expr": "get()",
+              "result_of": "Lcom/linkedin/android/datamanager/DataRequest;->get()Lcom/linkedin/android/datamanager/DataRequest$Builder;"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "ade03c37f8d2f12f",
+      "signature": "Lcom/linkedin/android/gdprnotice/GdprNoticeManager;->fetchUserId(Lcom/linkedin/android/liauthlib/network/HttpOperationListener;)V",
+      "owner": "Lcom/linkedin/android/gdprnotice/GdprNoticeManager;",
+      "name": "fetchUserId",
+      "dex": "classes6.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/liauthlib/network/HttpOperationListener;",
+          "type": "com.linkedin.android.liauthlib.network.HttpOperationListener"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [
+        "GET"
+      ],
+      "protocol_literals": [
+        "/uas/auth",
+        "https://www.linkedin.com"
+      ],
+      "call_evidence": [
+        {
+          "offset": 70,
+          "target": "Lcom/linkedin/android/liauthlib/network/impl/AuthHttpStackWrapper;->performGET(Ljava/lang/String; Ljava/util/Map; Lcom/linkedin/android/liauthlib/network/HttpOperationListener;)V",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/gdprnotice/GdprNoticeManager;->mainHandler Ljava/lang/Object;"
+            },
+            {
+              "expr": "toString(new:Ljava/lang/StringBuilder; + getString(field:Lcom/linkedin/android/gdprnotice/GdprNoticeManager;->context Ljava/lang/Object;,auth_selected_host,https://www.linkedin.com) + /uas/auth)",
+              "result_of": "Ljava/lang/StringBuilder;->toString()Ljava/lang/String;"
+            },
+            0,
+            {
+              "expr": "parameter:arg0",
+              "type": "com.linkedin.android.liauthlib.network.HttpOperationListener"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "2ab1bb273af7dd5f",
+      "signature": "Lcom/linkedin/android/gdprnotice/GdprNoticeManager;->handleAction(Lcom/linkedin/android/tracking/v2/event/PageInstance;Ljava/lang/String;Lcom/linkedin/android/infra/shared/statefulbutton/StatefulButtonUseCase;)Lcom/linkedin/android/infra/statefulbutton/StatefulButtonInfo;",
+      "owner": "Lcom/linkedin/android/gdprnotice/GdprNoticeManager;",
+      "name": "handleAction",
+      "dex": "classes6.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/tracking/v2/event/PageInstance;",
+          "type": "com.linkedin.android.tracking.v2.event.PageInstance"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "Lcom/linkedin/android/infra/shared/statefulbutton/StatefulButtonUseCase;",
+          "type": "com.linkedin.android.infra.shared.statefulbutton.StatefulButtonUseCase"
+        }
+      ],
+      "return_type": "com.linkedin.android.infra.statefulbutton.StatefulButtonInfo",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/relationships/DirectionalEntityRelationship$Builder;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/relationships/DirectionalEntityRelationship;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/relationships/DirectionalRelationshipDataUnion$Builder;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/relationships/DirectionalRelationshipDataUnion;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/relationships/FollowRelationship$Builder;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/relationships/FollowRelationship;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/relationships/invitation/Invitation;",
+        "Lcom/linkedin/android/pegasus/gen/voyager/relationships/genericinvitations/GenericInvitationType;"
+      ],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "1e405db6f56c0360",
+      "signature": "Lcom/linkedin/android/gdprnotice/GdprNoticeManager;->onCompleted()V",
+      "owner": "Lcom/linkedin/android/gdprnotice/GdprNoticeManager;",
+      "name": "onCompleted",
+      "dex": "classes6.dex",
+      "parameters": [],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "f0f5e2c8d542be56",
+      "signature": "Lcom/linkedin/android/gdprnotice/GdprNoticeManager;->onError(Lio/grpc/StatusRuntimeException;)V",
+      "owner": "Lcom/linkedin/android/gdprnotice/GdprNoticeManager;",
+      "name": "onError",
+      "dex": "classes6.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lio/grpc/StatusRuntimeException;",
+          "type": "io.grpc.StatusRuntimeException"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "c8e43fae1b17bffa",
+      "signature": "Lcom/linkedin/android/gdprnotice/GdprNoticeManager;->scanAndDownload(Ljava/lang/String;Lcom/linkedin/android/pegasus/merged/gen/documentcontent/Document;Landroid/content/Context;Lcom/linkedin/android/feed/framework/plugin/document/DocumentDownloader$DocumentDownloaderTrackingListener;Ljava/lang/String;)V",
+      "owner": "Lcom/linkedin/android/gdprnotice/GdprNoticeManager;",
+      "name": "scanAndDownload",
+      "dex": "classes6.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Lcom/linkedin/android/pegasus/merged/gen/documentcontent/Document;",
+          "type": "com.linkedin.android.pegasus.merged.gen.documentcontent.Document"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "Landroid/content/Context;",
+          "type": "android.content.Context"
+        },
+        {
+          "name": "arg3",
+          "jvm_type": "Lcom/linkedin/android/feed/framework/plugin/document/DocumentDownloader$DocumentDownloaderTrackingListener;",
+          "type": "com.linkedin.android.feed.framework.plugin.document.DocumentDownloader$DocumentDownloaderTrackingListener"
+        },
+        {
+          "name": "arg4",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [
+        "Lcom/linkedin/android/pegasus/merged/gen/documentcontent/Document;"
+      ],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    }
+  ]
+}

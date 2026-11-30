@@ -1,0 +1,2 @@
+# Optional offline APK analysis only; not a Go runtime dependency.
+androguard==4.1.4

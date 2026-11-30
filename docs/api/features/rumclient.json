@@ -1,0 +1,133 @@
+{
+  "feature": "rumclient",
+  "methods": [
+    {
+      "id": "e2cee3e02d7c7a71",
+      "signature": "Lcom/linkedin/android/rumclient/CedexisRUM$$ExternalSyntheticLambda0;->run()V",
+      "owner": "Lcom/linkedin/android/rumclient/CedexisRUM$$ExternalSyntheticLambda0;",
+      "name": "run",
+      "dex": "classes6.dex",
+      "parameters": [],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [
+        "https://radar.cedexis.com/0/0/radar.html"
+      ],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "c64f77857e71e4cc",
+      "signature": "Lcom/linkedin/android/rumclient/PulsarRUM$$ExternalSyntheticLambda1;->queueIdle()Z",
+      "owner": "Lcom/linkedin/android/rumclient/PulsarRUM$$ExternalSyntheticLambda1;",
+      "name": "queueIdle",
+      "dex": "classes4.dex",
+      "parameters": [],
+      "return_type": "boolean",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [
+        "https://cs.ns1p.net/u.html?a=1516sqc"
+      ],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "05068ffd3b8f7b47",
+      "signature": "Lcom/linkedin/android/rumclient/RUMClient$1;->onApplicationDidEnterBackground()V",
+      "owner": "Lcom/linkedin/android/rumclient/RUMClient$1;",
+      "name": "onApplicationDidEnterBackground",
+      "dex": "classes4.dex",
+      "parameters": [],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "4f62899e9533d64b",
+      "signature": "Lcom/linkedin/android/rumclient/RUMClient$1;->onApplicationDidEnterForeground()V",
+      "owner": "Lcom/linkedin/android/rumclient/RUMClient$1;",
+      "name": "onApplicationDidEnterForeground",
+      "dex": "classes4.dex",
+      "parameters": [],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "64bf6d079460921a",
+      "signature": "Lcom/linkedin/android/rumclient/RUMClient;->setHttpResponseHeaders(Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;)V",
+      "owner": "Lcom/linkedin/android/rumclient/RUMClient;",
+      "name": "setHttpResponseHeaders",
+      "dex": "classes6.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "Ljava/util/Map;",
+          "type": "java.util.Map"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "74d7c25781fd8fcd",
+      "signature": "Lcom/linkedin/android/rumclient/RUMResponseHeaderUtil;-><clinit>()V",
+      "owner": "Lcom/linkedin/android/rumclient/RUMResponseHeaderUtil;",
+      "name": "<clinit>",
+      "dex": "classes6.dex",
+      "parameters": [],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    }
+  ]
+}

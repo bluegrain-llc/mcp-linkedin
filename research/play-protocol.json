@@ -1,0 +1,57 @@
+{
+  "play_version": "4.1.1276",
+  "base_apk_sha256": "392506632957f74bc68c7491925d0a461979cb2154621d52b18c56ae5d2bee54",
+  "api_root": "/voyager/api/",
+  "headers": {
+    "X-RestLi-Protocol-Version": "2.0.0",
+    "Csrf-Token": "JSESSIONID cookie value",
+    "x-li-graphql-pegasus-client": "true for GraphQL"
+  },
+  "queries": {
+    "conversations": {
+      "query_id": "voyagerMessagingDashMessengerConversations.7dc50d3efc3953190125aca9c05f0af6",
+      "query_name": "FindConversationsByCategory",
+      "field": "messengerConversationsByCategory",
+      "variables": [
+        "category",
+        "mailboxUrn",
+        "count",
+        "lastUpdatedBefore",
+        "nextCursor"
+      ]
+    },
+    "messages": {
+      "query_id": "voyagerMessagingDashMessengerMessages.7cde5843a127bbecc3de900d3894a74a",
+      "query_name": "GetMessagesByConversation",
+      "field": "messengerMessagesByConversation",
+      "variables": [
+        "conversationUrn",
+        "count",
+        "nextCursor",
+        "prevCursor"
+      ]
+    }
+  },
+  "send": {
+    "method": "POST",
+    "path": "/voyager/api/voyagerMessagingDashMessengerMessages",
+    "action": "createMessage",
+    "observed_wrapper_fields": [
+      "mailboxUrn",
+      "message",
+      "trackingId",
+      "dedupeByClientGeneratedToken"
+    ],
+    "acknowledgement": "Message with entityUrn",
+    "minimal_message_body_note": "Text-only body is inferred from the generated Message model; acceptance requires live verification.",
+    "origin_token": "UUID string",
+    "tracking_id": "UUID bytes mapped to same-valued Unicode characters by BytesUtil"
+  },
+  "encoding": "Scalar Rest.li variables; reserved string punctuation is percent-escaped, structural map punctuation remains literal. No second URL-encoding pass.",
+  "extra_evidence_files": {
+    "com/linkedin/data/lite/restli/DataCodecConstants.java": "24bfc272645b2c9f2852a18fa85d65c0c95374d3e8054b56f9d0b4e3ae2a4e42",
+    "com/linkedin/data/lite/restli/DataEncoder.java": "a9e7d91c33fd60ce2657aab52787b7620c36b539d2c77e99d6618be977a80439",
+    "com/linkedin/data/lite/BytesUtil.java": "77792149002d2dd00f7a27b008f30bc42eb24a98db8ff0913b49c47afd2dd95e"
+  },
+  "live_verified": false
+}

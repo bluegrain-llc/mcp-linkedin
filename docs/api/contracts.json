@@ -1,0 +1,205 @@
+{
+  "spec_version": "1.0.0",
+  "app": {
+    "package": "com.linkedin.android",
+    "version": "4.1.1276",
+    "version_code": 218400,
+    "cronet_version": "151.0.7922.47",
+    "base_apk_sha256": "392506632957f74bc68c7491925d0a461979cb2154621d52b18c56ae5d2bee54"
+  },
+  "origins": {
+    "primary": "https://www.linkedin.com",
+    "voyager_prefix": "/voyager/api/"
+  },
+  "user_agents": {
+    "auth": "ANDROID OS",
+    "auth_library": "LIAuthLibrary:0.0.3 com.linkedin.android:{version} {manufacturer}_{model}:android_{android_version}",
+    "voyager": "com.linkedin.android/218400 (Linux; U; Android {android_version}; {locale}; {model}; Build/{build_id}; Cronet/151.0.7922.47)",
+    "voyager_phone_example": "com.linkedin.android/218400 (Linux; U; Android 16; en_US; 24116RACCG; Build/BP2A.250605.031.A3; Cronet/151.0.7922.47)",
+    "auth_phone_example": "LIAuthLibrary:0.0.3 com.linkedin.android:4.1.1276 Xiaomi_24116RACCG:android_16",
+    "webview": "{webview_default} com.linkedin.android/218400 [LinkedInApp]/{mp_version}",
+    "third_party_authorize_webview": "ANDROID OS LINKEDIN",
+    "third_party_sdui_webview": "{webview_default} LinkedInApp/1.0",
+    "media": "{application_name}/{version_name} (Linux;Android {android_version}) AndroidXMedia3/1.9.3"
+  },
+  "headers": {
+    "restli_protocol": {
+      "name": "X-RestLi-Protocol-Version",
+      "value": "2.0.0"
+    },
+    "csrf": {
+      "name": "Csrf-Token",
+      "source": "unquoted JSESSIONID value"
+    },
+    "installation_id": {
+      "name": "X-UDID",
+      "format": "persisted UUID string"
+    },
+    "locale": {
+      "name": "X-LI-Lang",
+      "example": "en_US"
+    },
+    "language": {
+      "name": "Accept-Language",
+      "example": "en-US"
+    },
+    "graphql": {
+      "name": "x-li-graphql-pegasus-client",
+      "value": "true"
+    },
+    "symbol_table": {
+      "name": "x-restli-symbol-table-name",
+      "value": "voyager-22259"
+    }
+  },
+  "requests": {
+    "native_login": {
+      "method": "POST",
+      "path": "/uas/authenticate",
+      "encoding": "application/x-www-form-urlencoded",
+      "user_agent_profile": "auth",
+      "fields": [
+        "session_key",
+        "session_password",
+        "rememberMeOptIn",
+        "JSESSIONID"
+      ],
+      "remember_me": "false",
+      "csrf_pattern": "^ajax:[0-9]{19}$",
+      "bootstrap_get_required": false
+    },
+    "me": {
+      "method": "GET",
+      "path": "/voyager/api/me"
+    },
+    "profile": {
+      "method": "GET",
+      "path": "/voyager/api/identity/profiles/{public_id}/profileView"
+    },
+    "feed": {
+      "method": "GET",
+      "path": "/voyager/api/feed/updates",
+      "query": [
+        "start",
+        "count"
+      ]
+    },
+    "legacy_conversations": {
+      "method": "GET",
+      "path": "/voyager/api/messaging/conversations",
+      "query": [
+        "start",
+        "count"
+      ]
+    },
+    "legacy_messages": {
+      "method": "GET",
+      "path": "/voyager/api/messaging/conversations/{conversation_id}/events",
+      "query": [
+        "createdBefore"
+      ]
+    },
+    "legacy_send": {
+      "method": "POST",
+      "path": "/voyager/api/messaging/conversations/{conversation_id}/events",
+      "query": {
+        "action": "create"
+      },
+      "acknowledgement_field": "eventUrn"
+    },
+    "graphql_query": {
+      "method": "GET",
+      "path": "/voyager/api/graphql",
+      "query": [
+        "queryId",
+        "queryName",
+        "variables"
+      ],
+      "variables_encoding": "Rest.li"
+    },
+    "graphql_mutation": {
+      "method": "POST",
+      "path": "/voyager/api/graphql",
+      "encoding": "application/json",
+      "body_fields": [
+        "queryId",
+        "queryName",
+        "variables"
+      ]
+    },
+    "messenger_send": {
+      "method": "POST",
+      "path": "/voyager/api/voyagerMessagingDashMessengerMessages",
+      "query": {
+        "action": "createMessage"
+      },
+      "body_fields": [
+        "mailboxUrn",
+        "message",
+        "trackingId",
+        "dedupeByClientGeneratedToken"
+      ],
+      "message_fields": [
+        "conversationUrn",
+        "originToken",
+        "body",
+        "renderContentUnions"
+      ],
+      "acknowledgement_field": "entityUrn",
+      "minimal_text_body_status": "inferred, not live verified"
+    }
+  },
+  "messenger": {
+    "conversations": {
+      "query_id": "voyagerMessagingDashMessengerConversations.7dc50d3efc3953190125aca9c05f0af6",
+      "query_name": "FindConversationsByCategory",
+      "response_field": "messengerConversationsByCategory",
+      "variables": [
+        "category",
+        "count",
+        "mailboxUrn",
+        "lastUpdatedBefore",
+        "nextCursor"
+      ]
+    },
+    "messages": {
+      "query_id": "voyagerMessagingDashMessengerMessages.7cde5843a127bbecc3de900d3894a74a",
+      "query_name": "GetMessagesByConversation",
+      "response_field": "messengerMessagesByConversation",
+      "variables": [
+        "conversationUrn",
+        "count",
+        "nextCursor",
+        "prevCursor"
+      ]
+    }
+  },
+  "client_requirements": {
+    "HTTP-01": "Only the fixed HTTPS LinkedIn origin is permitted; reject arbitrary authenticated URLs and path traversal.",
+    "HTTP-02": "Do not follow redirects or automatically retry account operations.",
+    "HTTP-03": "Bound decoded response bodies to 5000000 bytes and native authentication responses to 1000000 bytes.",
+    "HTTP-04": "Never include credentials, private response bodies, or challenge URLs in returned errors.",
+    "UA-01": "Use the authentication user agent only for authentication; use the Cronet profile for ordinary API requests.",
+    "UA-02": "Use the persisted installation identity and matching device fields across requests and process restarts.",
+    "AUTH-01": "Generate the Android CSRF token locally; submit one native authentication POST without browser automation.",
+    "AUTH-02": "Retain new session credentials only after the independent me request returns a recognized member identity.",
+    "AUTH-03": "Preserve previous session credentials if replacement authentication or verification fails.",
+    "AUTH-04": "A staged password is private, expires after 900 seconds, is consumed once before network dispatch, and never crosses MCP arguments or results.",
+    "ENC-01": "Escape string punctuation once; preserve structural Rest.li map/list punctuation and opaque cursor values.",
+    "READ-01": "Recognize both embedded and normalized member identities, retaining included records in responses.",
+    "READ-02": "A GraphQL errors envelope or missing expected response collection is not a successful Messenger read.",
+    "WRITE-01": "Commit a durable dispatch claim before network access; never automatically resend a claimed action after restart or uncertain failure.",
+    "WRITE-02": "Bind prepared actions to account session and exact payload; expire them after 900 seconds.",
+    "WRITE-03": "Require recognized acknowledgement and matching conversation before marking a Messenger send successful.",
+    "MCP-01": "Serve the documented account, read, preparation, dispatch, and action-status tools over stdio; disable dispatch by default."
+  },
+  "live_verified": false,
+  "content_negotiation": {
+    "mode": "mobile-debug-json",
+    "api_accept": "application/vnd.linkedin.mobile.debug+json",
+    "graphql_accept": "application/vnd.linkedin.mobile.debug+json+gql",
+    "native_api_accept": "application/vnd.linkedin.deduped+x-protobuf",
+    "native_graphql_accept": "application/vnd.linkedin.deduped+x-protobuf+2.0+gql",
+    "symbol_table_size": 22259
+  }
+}

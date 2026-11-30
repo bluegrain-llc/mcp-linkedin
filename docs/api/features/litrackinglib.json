@@ -1,0 +1,234 @@
+{
+  "feature": "litrackinglib",
+  "methods": [
+    {
+      "id": "291b786eb2a3715c",
+      "signature": "Lcom/linkedin/android/litrackinglib/media/tracking/MediaMeta;->access$1700(Lcom/linkedin/android/litrackinglib/media/tracking/MediaMeta;)Z",
+      "owner": "Lcom/linkedin/android/litrackinglib/media/tracking/MediaMeta;",
+      "name": "access$1700",
+      "dex": "classes.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/litrackinglib/media/tracking/MediaMeta;",
+          "type": "com.linkedin.android.litrackinglib.media.tracking.MediaMeta"
+        }
+      ],
+      "return_type": "boolean",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "4900a90a65ad2b9e",
+      "signature": "Lcom/linkedin/android/litrackinglib/metric/Tracker;->createPageInstanceHeader(Lcom/linkedin/android/tracking/v2/event/PageInstance;)Landroidx/collection/ArrayMap;",
+      "owner": "Lcom/linkedin/android/litrackinglib/metric/Tracker;",
+      "name": "createPageInstanceHeader",
+      "dex": "classes4.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/tracking/v2/event/PageInstance;",
+          "type": "com.linkedin.android.tracking.v2.event.PageInstance"
+        }
+      ],
+      "return_type": "androidx.collection.ArrayMap",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "e499a2fc373592b3",
+      "signature": "Lcom/linkedin/android/litrackinglib/metric/Tracker;->setUpAdsTracking()V",
+      "owner": "Lcom/linkedin/android/litrackinglib/metric/Tracker;",
+      "name": "setUpAdsTracking",
+      "dex": "classes4.dex",
+      "parameters": [],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [
+        "https://www.linkedin.com/px/pushmaid"
+      ],
+      "call_evidence": [
+        {
+          "offset": 264,
+          "target": "Lcom/linkedin/android/litrackingcomponents/utils/DataUtils;->getRequestHeaders(Z)Ljava/util/TreeMap;",
+          "arguments": [
+            0
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "1b687919846a18b3",
+      "signature": "Lcom/linkedin/android/litrackinglib/network/MetricQueue;->getPeriodicSyncEventQueueService()Lcom/google/firebase/components/Component$Builder;",
+      "owner": "Lcom/linkedin/android/litrackinglib/network/MetricQueue;",
+      "name": "getPeriodicSyncEventQueueService",
+      "dex": "classes4.dex",
+      "parameters": [],
+      "return_type": "com.google.firebase.components.Component$Builder",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [
+        "http://localhost:8080/li/track",
+        "https://www.linkedin-ei.cn/li/track",
+        "https://www.linkedin-ei.com/li/track",
+        "https://www.linkedin-ei2.cn/li/track",
+        "https://www.linkedin-ei2.com/li/track",
+        "https://www.linkedin.cn/li/track",
+        "https://www.linkedin.com/li/track"
+      ],
+      "call_evidence": [
+        {
+          "offset": 336,
+          "target": "Landroidx/work/PeriodicWorkRequest$Builder;-><init>(Ljava/lang/Class; J J Ljava/util/concurrent/TimeUnit;)V",
+          "arguments": [
+            {
+              "new": "Landroidx/work/PeriodicWorkRequest$Builder;",
+              "expr": "new:Landroidx/work/PeriodicWorkRequest$Builder;"
+            },
+            {
+              "expr": "class:Lcom/linkedin/android/litrackinglib/network/SendTrackingEventWorker;"
+            },
+            15,
+            {
+              "expr": "register:v8"
+            },
+            300000,
+            {
+              "expr": "register:v10"
+            },
+            {
+              "expr": "field:Ljava/util/concurrent/TimeUnit;->MILLISECONDS Ljava/util/concurrent/TimeUnit;"
+            }
+          ]
+        },
+        {
+          "offset": 342,
+          "target": "Landroidx/work/WorkRequest$Builder;->addTag(Ljava/lang/String;)Landroidx/work/WorkRequest$Builder;",
+          "arguments": [
+            {
+              "new": "Landroidx/work/PeriodicWorkRequest$Builder;",
+              "expr": "new:Landroidx/work/PeriodicWorkRequest$Builder;",
+              "constructor_arguments": [
+                {
+                  "expr": "class:Lcom/linkedin/android/litrackinglib/network/SendTrackingEventWorker;"
+                },
+                15,
+                {
+                  "expr": "register:v8"
+                },
+                300000,
+                {
+                  "expr": "register:v10"
+                },
+                {
+                  "expr": "field:Ljava/util/concurrent/TimeUnit;->MILLISECONDS Ljava/util/concurrent/TimeUnit;"
+                }
+              ]
+            },
+            "period_sync_work"
+          ]
+        },
+        {
+          "offset": 366,
+          "target": "Landroidx/work/WorkRequest$Builder;->setBackoffCriteria(Landroidx/work/BackoffPolicy; J Ljava/util/concurrent/TimeUnit;)Landroidx/work/WorkRequest$Builder;",
+          "arguments": [
+            {
+              "expr": "addTag(new:Landroidx/work/PeriodicWorkRequest$Builder;,period_sync_work)",
+              "result_of": "Landroidx/work/WorkRequest$Builder;->addTag(Ljava/lang/String;)Landroidx/work/WorkRequest$Builder;"
+            },
+            {
+              "expr": "field:Landroidx/work/BackoffPolicy;->LINEAR Landroidx/work/BackoffPolicy;"
+            },
+            10,
+            {
+              "expr": "register:v8"
+            },
+            {
+              "expr": "field:Ljava/util/concurrent/TimeUnit;->SECONDS Ljava/util/concurrent/TimeUnit;"
+            }
+          ]
+        },
+        {
+          "offset": 420,
+          "target": "Landroidx/work/WorkRequest$Builder;->setInputData(Landroidx/work/Data;)Landroidx/work/WorkRequest$Builder;",
+          "arguments": [
+            {
+              "expr": "setBackoffCriteria(addTag(new:Landroidx/work/PeriodicWorkRequest$Builder;,period_sync_work),field:Landroidx/work/BackoffPolicy;->LINEAR Landroidx/work/BackoffPolicy;,10,register:v8,field:Ljava/util/concurrent/TimeUnit;->SECONDS Ljava/util/concurrent/TimeUnit;)",
+              "result_of": "Landroidx/work/WorkRequest$Builder;->setBackoffCriteria(Landroidx/work/BackoffPolicy; J Ljava/util/concurrent/TimeUnit;)Landroidx/work/WorkRequest$Builder;"
+            },
+            {
+              "expr": "build(new:Landroidx/work/Data$Builder;)",
+              "result_of": "Landroidx/work/Data$Builder;->build()Landroidx/work/Data;"
+            }
+          ]
+        },
+        {
+          "offset": 432,
+          "target": "Landroidx/work/WorkRequest$Builder;->setConstraints(Landroidx/work/Constraints;)Landroidx/work/WorkRequest$Builder;",
+          "arguments": [
+            {
+              "expr": "setInputData(setBackoffCriteria(addTag(new:Landroidx/work/PeriodicWorkRequest$Builder;,period_sync_work),field:Landroidx/work/BackoffPolicy;->LINEAR Landroidx/work/BackoffPolicy;,10,register:v8,field:Ljava/util/concurrent/TimeUnit;->SECONDS Ljava/util/concurrent/TimeUnit;),build(new:Landroidx/work/Data$Builder;))",
+              "result_of": "Landroidx/work/WorkRequest$Builder;->setInputData(Landroidx/work/Data;)Landroidx/work/WorkRequest$Builder;"
+            },
+            {
+              "expr": "build(new:Landroidx/work/Constraints$Builder;)",
+              "result_of": "Landroidx/work/Constraints$Builder;->build()Landroidx/work/Constraints;"
+            }
+          ]
+        },
+        {
+          "offset": 444,
+          "target": "Landroidx/work/WorkRequest$Builder;->build()Landroidx/work/WorkRequest;",
+          "arguments": [
+            {
+              "expr": "setConstraints(setInputData(setBackoffCriteria(addTag(new:Landroidx/work/PeriodicWorkRequest$Builder;,period_sync_work),field:Landroidx/work/BackoffPolicy;->LINEAR Landroidx/work/BackoffPolicy;,10,register:v8,field:Ljava/util/concurrent/TimeUnit;->SECONDS Ljava/util/concurrent/TimeUnit;),build(new:Landroidx/work/D,build(new:Landroidx/work/Constraints$Builder;))",
+              "result_of": "Landroidx/work/WorkRequest$Builder;->setConstraints(Landroidx/work/Constraints;)Landroidx/work/WorkRequest$Builder;"
+            }
+          ]
+        },
+        {
+          "offset": 456,
+          "target": "Landroidx/work/impl/WorkManagerImpl;->enqueueUniquePeriodicWork(Ljava/lang/String; Landroidx/work/ExistingPeriodicWorkPolicy; Landroidx/work/PeriodicWorkRequest;)Landroidx/work/Operation;",
+          "arguments": [
+            {
+              "expr": "field:Lcom/google/firebase/components/Component$Builder;->publishedEvents Ljava/lang/Object;"
+            },
+            "period_sync_work",
+            {
+              "expr": "field:Landroidx/work/ExistingPeriodicWorkPolicy;->KEEP Landroidx/work/ExistingPeriodicWorkPolicy;"
+            },
+            {
+              "expr": "build(setConstraints(setInputData(setBackoffCriteria(addTag(new:Landroidx/work/PeriodicWorkRequest$Builder;,period_sync_work),field:Landroidx/work/BackoffPolicy;->LINEAR Landroidx/work/BackoffPolicy;,10,register:v8,field:Ljava/util/concurrent/TimeUnit;->SECONDS Ljava/util/concurrent/TimeUnit;),build(new:L)",
+              "result_of": "Landroidx/work/WorkRequest$Builder;->build()Landroidx/work/WorkRequest;"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    }
+  ]
+}

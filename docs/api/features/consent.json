@@ -1,0 +1,154 @@
+{
+  "feature": "consent",
+  "methods": [
+    {
+      "id": "d2b5e3d30abf089c",
+      "signature": "Lcom/linkedin/android/consent/TakeoverFeature$$ExternalSyntheticLambda1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;",
+      "owner": "Lcom/linkedin/android/consent/TakeoverFeature$$ExternalSyntheticLambda1;",
+      "name": "invoke",
+      "dex": "classes3.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Ljava/lang/Object;",
+          "type": "java.lang.Object"
+        }
+      ],
+      "return_type": "java.lang.Object",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [
+        "Lcom/linkedin/android/conversations/comments/threading/ReplyingToCommentData;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/common/coach/CoachAiResponse;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/common/coach/CoachRealtimeResponse;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/common/coach/CoachRealtimeResponseUnion;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/common/coach/CoachResponseV2Union;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/common/coach/CoachStreamingResponse;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/common/coach/StreamingResponseComponents;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/feed/Update;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/feed/component/interstitial/InterstitialComponent;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/feed/component/interstitial/InterstitialViewModel;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/social/NormComment;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/social/SocialContent;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/social/SocialDetail;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/social/SocialPermissions;",
+        "Lcom/linkedin/android/pegasus/gen/actionresponse/ActionResponse$Builder;",
+        "Lcom/linkedin/android/pegasus/gen/actionresponse/ActionResponse;",
+        "Lcom/linkedin/android/pegasus/gen/collection/CollectionTemplate;",
+        "Lcom/linkedin/android/pegasus/gen/graphql/GraphQLEntityResponse;",
+        "Lcom/linkedin/android/pegasus/gen/graphql/GraphQLResultResponse;"
+      ],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "e5929e46f1f87976",
+      "signature": "Lcom/linkedin/android/consent/TakeoverFeature;->batchUpdateSettings(Ljava/util/List;Z)V",
+      "owner": "Lcom/linkedin/android/consent/TakeoverFeature;",
+      "name": "batchUpdateSettings",
+      "dex": "classes3.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Ljava/util/List;",
+          "type": "java.util.List"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Z",
+          "type": "boolean"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "640f7df5693f2f99",
+      "signature": "Lcom/linkedin/android/consent/TakeoverFragment$sam$androidx_lifecycle_Observer$0;->onChanged(Ljava/lang/Object;)V",
+      "owner": "Lcom/linkedin/android/consent/TakeoverFragment$sam$androidx_lifecycle_Observer$0;",
+      "name": "onChanged",
+      "dex": "classes3.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Ljava/lang/Object;",
+          "type": "java.lang.Object"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "06ef9fef4c694081",
+      "signature": "Lcom/linkedin/android/consent/experience/view/DataBinderMapperImpl$InnerLayoutIdLookup;-><clinit>()V",
+      "owner": "Lcom/linkedin/android/consent/experience/view/DataBinderMapperImpl$InnerLayoutIdLookup;",
+      "name": "<clinit>",
+      "dex": "classes3.dex",
+      "parameters": [],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "11e5bbe25efebb0b",
+      "signature": "Lcom/linkedin/android/consent/experience/view/DataBinderMapperImpl;->getDataBinder(Landroidx/databinding/DataBindingComponent;Landroid/view/View;I)Landroidx/databinding/ViewDataBinding;",
+      "owner": "Lcom/linkedin/android/consent/experience/view/DataBinderMapperImpl;",
+      "name": "getDataBinder",
+      "dex": "classes3.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Landroidx/databinding/DataBindingComponent;",
+          "type": "androidx.databinding.DataBindingComponent"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Landroid/view/View;",
+          "type": "android.view.View"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "I",
+          "type": "int"
+        }
+      ],
+      "return_type": "androidx.databinding.ViewDataBinding",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    }
+  ]
+}

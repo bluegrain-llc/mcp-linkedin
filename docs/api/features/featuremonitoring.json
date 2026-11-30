@@ -1,0 +1,2249 @@
+{
+  "feature": "featuremonitoring",
+  "methods": [
+    {
+      "id": "4f7f9eb22d8c64b6",
+      "signature": "Lcom/linkedin/android/featuremonitoring/tracer/TracerListener;->cacheRequestEnqueued(Lcom/linkedin/android/datamanager/perf/DataRequestKey;)V",
+      "owner": "Lcom/linkedin/android/featuremonitoring/tracer/TracerListener;",
+      "name": "cacheRequestEnqueued",
+      "dex": "classes.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/datamanager/perf/DataRequestKey;",
+          "type": "com.linkedin.android.datamanager.perf.DataRequestKey"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 64,
+          "target": "Lcom/linkedin/android/featuremonitoring/tracer/TracerListener;->generateRequestInfo(Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;)Lcom/linkedin/android/tracer/resourceload/RequestInfo;",
+          "arguments": [
+            {
+              "expr": "parameter:arg0",
+              "type": "com.linkedin.android.datamanager.perf.DataRequestKey"
+            }
+          ]
+        },
+        {
+          "offset": 248,
+          "target": "Lcom/linkedin/android/featuremonitoring/tracer/TracerListener;->populateInitialResourceInfo(Lcom/linkedin/android/datamanager/perf/NetworkRequestKey; Lcom/linkedin/android/tracer/resourceload/RequestInfo; Z)V",
+          "arguments": [
+            {
+              "expr": "register:v10"
+            },
+            {
+              "expr": "register:v11"
+            },
+            {
+              "expr": "register:v0"
+            },
+            0
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "80049310c1ee8a42",
+      "signature": "Lcom/linkedin/android/featuremonitoring/tracer/TracerListener;->connectionDidTimeout(Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;J)V",
+      "owner": "Lcom/linkedin/android/featuremonitoring/tracer/TracerListener;",
+      "name": "connectionDidTimeout",
+      "dex": "classes.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;",
+          "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "J",
+          "type": "long"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 0,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->sessionId()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "parameter:arg0",
+              "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+            }
+          ]
+        },
+        {
+          "offset": 8,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->url()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "parameter:arg0",
+              "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+            }
+          ]
+        },
+        {
+          "offset": 88,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->sessionId()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "register:v3"
+            }
+          ]
+        },
+        {
+          "offset": 96,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->url()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "register:v3"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "7123c4495ef57dd6",
+      "signature": "Lcom/linkedin/android/featuremonitoring/tracer/TracerListener;->didReceiveFirstChunk(Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;J)V",
+      "owner": "Lcom/linkedin/android/featuremonitoring/tracer/TracerListener;",
+      "name": "didReceiveFirstChunk",
+      "dex": "classes.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;",
+          "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "J",
+          "type": "long"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 4,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->sessionId()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "parameter:arg0",
+              "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+            }
+          ]
+        },
+        {
+          "offset": 12,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->url()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "parameter:arg0",
+              "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+            }
+          ]
+        },
+        {
+          "offset": 26,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->sessionId()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "parameter:arg0",
+              "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+            }
+          ]
+        },
+        {
+          "offset": 34,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->url()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "parameter:arg0",
+              "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+            }
+          ]
+        },
+        {
+          "offset": 54,
+          "target": "Lcom/linkedin/android/featuremonitoring/tracer/TracerListener;->generateRequestInfo(Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;)Lcom/linkedin/android/tracer/resourceload/RequestInfo;",
+          "arguments": [
+            {
+              "expr": "parameter:arg0",
+              "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "b30dde7881cdcc2f",
+      "signature": "Lcom/linkedin/android/featuremonitoring/tracer/TracerListener;->dnsLookupDidEnd(Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;J)V",
+      "owner": "Lcom/linkedin/android/featuremonitoring/tracer/TracerListener;",
+      "name": "dnsLookupDidEnd",
+      "dex": "classes.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;",
+          "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "J",
+          "type": "long"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 4,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->sessionId()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "parameter:arg0",
+              "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+            }
+          ]
+        },
+        {
+          "offset": 12,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->url()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "parameter:arg0",
+              "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+            }
+          ]
+        },
+        {
+          "offset": 26,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->sessionId()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "parameter:arg0",
+              "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+            }
+          ]
+        },
+        {
+          "offset": 34,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->url()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "parameter:arg0",
+              "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+            }
+          ]
+        },
+        {
+          "offset": 52,
+          "target": "Lcom/linkedin/android/featuremonitoring/tracer/TracerListener;->generateRequestInfo(Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;)Lcom/linkedin/android/tracer/resourceload/RequestInfo;",
+          "arguments": [
+            {
+              "expr": "parameter:arg0",
+              "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "24c9cfc3a0f73c17",
+      "signature": "Lcom/linkedin/android/featuremonitoring/tracer/TracerListener;->dnsLookupWillStart(Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;J)V",
+      "owner": "Lcom/linkedin/android/featuremonitoring/tracer/TracerListener;",
+      "name": "dnsLookupWillStart",
+      "dex": "classes.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;",
+          "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "J",
+          "type": "long"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 4,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->sessionId()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "parameter:arg0",
+              "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+            }
+          ]
+        },
+        {
+          "offset": 12,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->url()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "parameter:arg0",
+              "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+            }
+          ]
+        },
+        {
+          "offset": 26,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->sessionId()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "parameter:arg0",
+              "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+            }
+          ]
+        },
+        {
+          "offset": 34,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->url()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "parameter:arg0",
+              "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+            }
+          ]
+        },
+        {
+          "offset": 52,
+          "target": "Lcom/linkedin/android/featuremonitoring/tracer/TracerListener;->generateRequestInfo(Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;)Lcom/linkedin/android/tracer/resourceload/RequestInfo;",
+          "arguments": [
+            {
+              "expr": "parameter:arg0",
+              "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "82f99e340be2b837",
+      "signature": "Lcom/linkedin/android/featuremonitoring/tracer/TracerListener;->generateRequestInfo(Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;)Lcom/linkedin/android/tracer/resourceload/RequestInfo;",
+      "owner": "Lcom/linkedin/android/featuremonitoring/tracer/TracerListener;",
+      "name": "generateRequestInfo",
+      "dex": "classes.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;",
+          "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+        }
+      ],
+      "return_type": "com.linkedin.android.tracer.resourceload.RequestInfo",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 6,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->requestExtras()Lcom/linkedin/android/datamanager/requestextra/RequestExtras;",
+          "arguments": [
+            {
+              "expr": "register:v4"
+            }
+          ]
+        },
+        {
+          "offset": 42,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->sessionId()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "register:v4"
+            }
+          ]
+        },
+        {
+          "offset": 66,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->sessionId()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "register:v4"
+            }
+          ]
+        },
+        {
+          "offset": 74,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->url()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "register:v4"
+            }
+          ]
+        },
+        {
+          "offset": 90,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->url()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "register:v4"
+            }
+          ]
+        },
+        {
+          "offset": 98,
+          "target": "Lcom/linkedin/android/tracer/resourceload/RequestInfo;-><init>(Ljava/util/UUID; Ljava/lang/String; Ljava/lang/String;)V",
+          "arguments": [
+            {
+              "new": "Lcom/linkedin/android/tracer/resourceload/RequestInfo;",
+              "expr": "new:Lcom/linkedin/android/tracer/resourceload/RequestInfo;"
+            },
+            {
+              "expr": "register:v1"
+            },
+            {
+              "expr": "url(register:v4)",
+              "result_of": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->url()Ljava/lang/String;"
+            },
+            {
+              "expr": "register:v2"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "2524d6f34e725855",
+      "signature": "Lcom/linkedin/android/featuremonitoring/tracer/TracerListener;->networkRequestDidEnd(Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;JJJLjava/lang/String;)V",
+      "owner": "Lcom/linkedin/android/featuremonitoring/tracer/TracerListener;",
+      "name": "networkRequestDidEnd",
+      "dex": "classes.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;",
+          "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "J",
+          "type": "long"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "J",
+          "type": "long"
+        },
+        {
+          "name": "arg3",
+          "jvm_type": "J",
+          "type": "long"
+        },
+        {
+          "name": "arg4",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 16,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->sessionId()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "parameter:arg0",
+              "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+            }
+          ]
+        },
+        {
+          "offset": 24,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->url()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "parameter:arg0",
+              "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+            }
+          ]
+        },
+        {
+          "offset": 286,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->sessionId()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "register:v15"
+            }
+          ]
+        },
+        {
+          "offset": 294,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->url()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "register:v15"
+            }
+          ]
+        },
+        {
+          "offset": 308,
+          "target": "Lcom/linkedin/android/featuremonitoring/tracer/TracerListener;->generateRequestInfo(Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;)Lcom/linkedin/android/tracer/resourceload/RequestInfo;",
+          "arguments": [
+            {
+              "expr": "register:v15"
+            }
+          ]
+        },
+        {
+          "offset": 336,
+          "target": "Lcom/linkedin/android/tracer/resourceload/ResourceLoadTracer;->networkRequestDidEnd$default(Lcom/linkedin/android/tracer/resourceload/ResourceLoadTracer; Lcom/linkedin/android/tracer/resourceload/RequestInfo; J J)V",
+          "arguments": [
+            {
+              "expr": "register:v0"
+            },
+            {
+              "expr": "register:v1"
+            },
+            {
+              "expr": "register:v2"
+            },
+            {
+              "expr": "register:v3"
+            },
+            {
+              "expr": "currentTimeMillis()",
+              "result_of": "Ljava/lang/System;->currentTimeMillis()J"
+            },
+            {
+              "expr": "register:v5"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "6033147d0c25aeab",
+      "signature": "Lcom/linkedin/android/featuremonitoring/tracer/TracerListener;->networkRequestDidEnd(Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;JJLjava/lang/String;)V",
+      "owner": "Lcom/linkedin/android/featuremonitoring/tracer/TracerListener;",
+      "name": "networkRequestDidEnd",
+      "dex": "classes.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;",
+          "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "J",
+          "type": "long"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "J",
+          "type": "long"
+        },
+        {
+          "name": "arg3",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 4,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->sessionId()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "parameter:arg0",
+              "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+            }
+          ]
+        },
+        {
+          "offset": 12,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->url()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "parameter:arg0",
+              "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+            }
+          ]
+        },
+        {
+          "offset": 50,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->sessionId()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "parameter:arg0",
+              "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+            }
+          ]
+        },
+        {
+          "offset": 58,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->url()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "parameter:arg0",
+              "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+            }
+          ]
+        },
+        {
+          "offset": 78,
+          "target": "Lcom/linkedin/android/featuremonitoring/tracer/TracerListener;->generateRequestInfo(Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;)Lcom/linkedin/android/tracer/resourceload/RequestInfo;",
+          "arguments": [
+            {
+              "expr": "parameter:arg0",
+              "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+            }
+          ]
+        },
+        {
+          "offset": 110,
+          "target": "Lcom/linkedin/android/tracer/resourceload/ResourceLoadTracer;->networkRequestDidEnd$default(Lcom/linkedin/android/tracer/resourceload/ResourceLoadTracer; Lcom/linkedin/android/tracer/resourceload/RequestInfo; J J)V",
+          "arguments": [
+            {
+              "expr": "register:v11"
+            },
+            {
+              "expr": "register:v12"
+            },
+            {
+              "expr": "register:v19"
+            },
+            {
+              "expr": "register:v14"
+            },
+            {
+              "expr": "currentTimeMillis()",
+              "result_of": "Ljava/lang/System;->currentTimeMillis()J"
+            },
+            {
+              "expr": "register:v16"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "c393bbaa778dbc95",
+      "signature": "Lcom/linkedin/android/featuremonitoring/tracer/TracerListener;->networkRequestEnqueued(Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;)V",
+      "owner": "Lcom/linkedin/android/featuremonitoring/tracer/TracerListener;",
+      "name": "networkRequestEnqueued",
+      "dex": "classes.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;",
+          "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 4,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->sessionId()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "parameter:arg0",
+              "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+            }
+          ]
+        },
+        {
+          "offset": 12,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->url()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "parameter:arg0",
+              "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+            }
+          ]
+        },
+        {
+          "offset": 72,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->requestExtras()Lcom/linkedin/android/datamanager/requestextra/RequestExtras;",
+          "arguments": [
+            {
+              "expr": "register:v11"
+            }
+          ]
+        },
+        {
+          "offset": 88,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->sessionId()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "register:v11"
+            }
+          ]
+        },
+        {
+          "offset": 96,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->url()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "register:v11"
+            }
+          ]
+        },
+        {
+          "offset": 286,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->sessionId()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "register:v11"
+            }
+          ]
+        },
+        {
+          "offset": 294,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->url()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "register:v11"
+            }
+          ]
+        },
+        {
+          "offset": 344,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->sessionId()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "register:v11"
+            }
+          ]
+        },
+        {
+          "offset": 368,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->url()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "register:v11"
+            }
+          ]
+        },
+        {
+          "offset": 402,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->sessionId()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "register:v11"
+            }
+          ]
+        },
+        {
+          "offset": 410,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->url()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "register:v11"
+            }
+          ]
+        },
+        {
+          "offset": 424,
+          "target": "Lcom/linkedin/android/featuremonitoring/tracer/TracerListener;->generateRequestInfo(Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;)Lcom/linkedin/android/tracer/resourceload/RequestInfo;",
+          "arguments": [
+            {
+              "expr": "register:v11"
+            }
+          ]
+        },
+        {
+          "offset": 608,
+          "target": "Lcom/linkedin/android/featuremonitoring/tracer/TracerListener;->populateInitialResourceInfo(Lcom/linkedin/android/datamanager/perf/NetworkRequestKey; Lcom/linkedin/android/tracer/resourceload/RequestInfo; Z)V",
+          "arguments": [
+            {
+              "expr": "register:v10"
+            },
+            {
+              "expr": "register:v11"
+            },
+            {
+              "expr": "register:v0"
+            },
+            1
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "a18e689836727434",
+      "signature": "Lcom/linkedin/android/featuremonitoring/tracer/TracerListener;->networkRequestWillStart(Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;J)V",
+      "owner": "Lcom/linkedin/android/featuremonitoring/tracer/TracerListener;",
+      "name": "networkRequestWillStart",
+      "dex": "classes.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;",
+          "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "J",
+          "type": "long"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 4,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->sessionId()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "parameter:arg0",
+              "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+            }
+          ]
+        },
+        {
+          "offset": 12,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->url()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "parameter:arg0",
+              "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+            }
+          ]
+        },
+        {
+          "offset": 180,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->sessionId()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "register:v7"
+            }
+          ]
+        },
+        {
+          "offset": 204,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->url()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "register:v7"
+            }
+          ]
+        },
+        {
+          "offset": 236,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->sessionId()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "register:v7"
+            }
+          ]
+        },
+        {
+          "offset": 244,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->url()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "register:v7"
+            }
+          ]
+        },
+        {
+          "offset": 264,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->sessionId()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "register:v7"
+            }
+          ]
+        },
+        {
+          "offset": 272,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->url()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "register:v7"
+            }
+          ]
+        },
+        {
+          "offset": 286,
+          "target": "Lcom/linkedin/android/featuremonitoring/tracer/TracerListener;->generateRequestInfo(Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;)Lcom/linkedin/android/tracer/resourceload/RequestInfo;",
+          "arguments": [
+            {
+              "expr": "register:v7"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "b9dc824a7962dd36",
+      "signature": "Lcom/linkedin/android/featuremonitoring/tracer/TracerListener;->populateInitialResourceInfo(Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;Lcom/linkedin/android/tracer/resourceload/RequestInfo;Z)V",
+      "owner": "Lcom/linkedin/android/featuremonitoring/tracer/TracerListener;",
+      "name": "populateInitialResourceInfo",
+      "dex": "classes.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;",
+          "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Lcom/linkedin/android/tracer/resourceload/RequestInfo;",
+          "type": "com.linkedin.android.tracer.resourceload.RequestInfo"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "Z",
+          "type": "boolean"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 0,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->requestExtras()Lcom/linkedin/android/datamanager/requestextra/RequestExtras;",
+          "arguments": [
+            {
+              "expr": "parameter:arg0",
+              "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+            }
+          ]
+        },
+        {
+          "offset": 48,
+          "target": "Lcom/linkedin/android/tracer/resourceload/ResourceLoadTracerImpl;->getResourceLoadInfo(Lcom/linkedin/android/tracer/resourceload/RequestInfo; Z)Lcom/linkedin/android/tracer/resourceload/ResourceLoadInfo;",
+          "arguments": [
+            {
+              "expr": "register:v1"
+            },
+            {
+              "expr": "register:v4"
+            },
+            {
+              "expr": "register:v5"
+            }
+          ]
+        },
+        {
+          "offset": 100,
+          "target": "Lcom/linkedin/android/tracer/resourceload/ResourceLoadTracerImpl;->getResourceLoadInfo(Lcom/linkedin/android/tracer/resourceload/RequestInfo; Z)Lcom/linkedin/android/tracer/resourceload/ResourceLoadInfo;",
+          "arguments": [
+            {
+              "expr": "register:v1"
+            },
+            {
+              "expr": "register:v4"
+            },
+            {
+              "expr": "register:v5"
+            }
+          ]
+        },
+        {
+          "offset": 152,
+          "target": "Lcom/linkedin/android/tracer/resourceload/ResourceLoadTracerImpl;->getResourceLoadInfo(Lcom/linkedin/android/tracer/resourceload/RequestInfo; Z)Lcom/linkedin/android/tracer/resourceload/ResourceLoadInfo;",
+          "arguments": [
+            {
+              "expr": "register:v1"
+            },
+            {
+              "expr": "register:v4"
+            },
+            {
+              "expr": "register:v5"
+            }
+          ]
+        },
+        {
+          "offset": 204,
+          "target": "Lcom/linkedin/android/tracer/resourceload/ResourceLoadTracerImpl;->getResourceLoadInfo(Lcom/linkedin/android/tracer/resourceload/RequestInfo; Z)Lcom/linkedin/android/tracer/resourceload/ResourceLoadInfo;",
+          "arguments": [
+            {
+              "expr": "register:v2"
+            },
+            {
+              "expr": "register:v4"
+            },
+            {
+              "expr": "register:v5"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "c45053ead67e6078",
+      "signature": "Lcom/linkedin/android/featuremonitoring/tracer/TracerListener;->requestCancelled(Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;)V",
+      "owner": "Lcom/linkedin/android/featuremonitoring/tracer/TracerListener;",
+      "name": "requestCancelled",
+      "dex": "classes.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;",
+          "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 0,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->sessionId()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "parameter:arg0",
+              "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+            }
+          ]
+        },
+        {
+          "offset": 8,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->url()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "parameter:arg0",
+              "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+            }
+          ]
+        },
+        {
+          "offset": 24,
+          "target": "Lcom/linkedin/android/rumclient/RUMClient;->markRequestStatus(Ljava/lang/String; Ljava/lang/String; Lcom/linkedin/gen/avro2pegasus/events/nativerum/requestStatus;)V",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/featuremonitoring/tracer/TracerListener;->rumClient Lcom/linkedin/android/rumclient/RUMClient;"
+            },
+            {
+              "expr": "sessionId(parameter:arg0)",
+              "result_of": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->sessionId()Ljava/lang/String;"
+            },
+            {
+              "expr": "url(parameter:arg0)",
+              "result_of": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->url()Ljava/lang/String;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/gen/avro2pegasus/events/nativerum/requestStatus;->CANCEL Lcom/linkedin/gen/avro2pegasus/events/nativerum/requestStatus;"
+            }
+          ]
+        },
+        {
+          "offset": 30,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->sessionId()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "parameter:arg0",
+              "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+            }
+          ]
+        },
+        {
+          "offset": 38,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->url()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "parameter:arg0",
+              "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "93ce49088fb4ae37",
+      "signature": "Lcom/linkedin/android/featuremonitoring/tracer/TracerListener;->requestFailed(Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;)V",
+      "owner": "Lcom/linkedin/android/featuremonitoring/tracer/TracerListener;",
+      "name": "requestFailed",
+      "dex": "classes.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;",
+          "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 4,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->sessionId()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "parameter:arg0",
+              "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+            }
+          ]
+        },
+        {
+          "offset": 12,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->url()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "parameter:arg0",
+              "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+            }
+          ]
+        },
+        {
+          "offset": 24,
+          "target": "Lcom/linkedin/android/rumclient/RUMClient;->markRequestStatus(Ljava/lang/String; Ljava/lang/String; Lcom/linkedin/gen/avro2pegasus/events/nativerum/requestStatus;)V",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/featuremonitoring/tracer/TracerListener;->rumClient Lcom/linkedin/android/rumclient/RUMClient;"
+            },
+            {
+              "expr": "sessionId(parameter:arg0)",
+              "result_of": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->sessionId()Ljava/lang/String;"
+            },
+            {
+              "expr": "url(parameter:arg0)",
+              "result_of": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->url()Ljava/lang/String;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/gen/avro2pegasus/events/nativerum/requestStatus;->FAIL Lcom/linkedin/gen/avro2pegasus/events/nativerum/requestStatus;"
+            }
+          ]
+        },
+        {
+          "offset": 30,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->sessionId()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "parameter:arg0",
+              "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+            }
+          ]
+        },
+        {
+          "offset": 38,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->url()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "parameter:arg0",
+              "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+            }
+          ]
+        },
+        {
+          "offset": 58,
+          "target": "Lcom/linkedin/android/featuremonitoring/tracer/TracerListener;->generateRequestInfo(Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;)Lcom/linkedin/android/tracer/resourceload/RequestInfo;",
+          "arguments": [
+            {
+              "expr": "parameter:arg0",
+              "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+            }
+          ]
+        },
+        {
+          "offset": 110,
+          "target": "Lcom/linkedin/android/tracer/resourceload/ResourceLoadTracerImpl;->flushCompletedNetworkRequest(Lcom/linkedin/android/tracer/resourceload/RequestInfo; Lcom/linkedin/android/tracer/resourceload/ResourceLoadInfo; Ljava/lang/String; Ljava/lang/String;)V",
+          "arguments": [
+            {
+              "expr": "register:v4"
+            },
+            {
+              "expr": "register:v5"
+            },
+            {
+              "expr": "register:v0"
+            },
+            0,
+            0
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "9f19122bf7bc1499",
+      "signature": "Lcom/linkedin/android/featuremonitoring/tracer/TracerListener;->requestSendingDidEnd(Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;J)V",
+      "owner": "Lcom/linkedin/android/featuremonitoring/tracer/TracerListener;",
+      "name": "requestSendingDidEnd",
+      "dex": "classes.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;",
+          "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "J",
+          "type": "long"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 4,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->sessionId()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "parameter:arg0",
+              "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+            }
+          ]
+        },
+        {
+          "offset": 12,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->url()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "parameter:arg0",
+              "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+            }
+          ]
+        },
+        {
+          "offset": 52,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->sessionId()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "register:v3"
+            }
+          ]
+        },
+        {
+          "offset": 60,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->url()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "register:v3"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "45c85f6d949ea3cd",
+      "signature": "Lcom/linkedin/android/featuremonitoring/tracer/TracerListener;->requestSendingWillStart(Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;J)V",
+      "owner": "Lcom/linkedin/android/featuremonitoring/tracer/TracerListener;",
+      "name": "requestSendingWillStart",
+      "dex": "classes.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;",
+          "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "J",
+          "type": "long"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 4,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->sessionId()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "parameter:arg0",
+              "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+            }
+          ]
+        },
+        {
+          "offset": 12,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->url()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "parameter:arg0",
+              "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+            }
+          ]
+        },
+        {
+          "offset": 52,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->sessionId()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "register:v4"
+            }
+          ]
+        },
+        {
+          "offset": 60,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->url()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "register:v4"
+            }
+          ]
+        },
+        {
+          "offset": 80,
+          "target": "Lcom/linkedin/android/featuremonitoring/tracer/TracerListener;->generateRequestInfo(Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;)Lcom/linkedin/android/tracer/resourceload/RequestInfo;",
+          "arguments": [
+            {
+              "expr": "register:v4"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "ac6ebf6ff590e5ae",
+      "signature": "Lcom/linkedin/android/featuremonitoring/tracer/TracerListener;->requestSuccess(Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;)V",
+      "owner": "Lcom/linkedin/android/featuremonitoring/tracer/TracerListener;",
+      "name": "requestSuccess",
+      "dex": "classes.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;",
+          "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 0,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->sessionId()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "parameter:arg0",
+              "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+            }
+          ]
+        },
+        {
+          "offset": 8,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->url()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "parameter:arg0",
+              "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+            }
+          ]
+        },
+        {
+          "offset": 24,
+          "target": "Lcom/linkedin/android/rumclient/RUMClient;->markRequestStatus(Ljava/lang/String; Ljava/lang/String; Lcom/linkedin/gen/avro2pegasus/events/nativerum/requestStatus;)V",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/featuremonitoring/tracer/TracerListener;->rumClient Lcom/linkedin/android/rumclient/RUMClient;"
+            },
+            {
+              "expr": "sessionId(parameter:arg0)",
+              "result_of": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->sessionId()Ljava/lang/String;"
+            },
+            {
+              "expr": "url(parameter:arg0)",
+              "result_of": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->url()Ljava/lang/String;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/gen/avro2pegasus/events/nativerum/requestStatus;->SUCCESS Lcom/linkedin/gen/avro2pegasus/events/nativerum/requestStatus;"
+            }
+          ]
+        },
+        {
+          "offset": 30,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->sessionId()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "parameter:arg0",
+              "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+            }
+          ]
+        },
+        {
+          "offset": 38,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->url()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "parameter:arg0",
+              "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "29f46b0aa886bd2b",
+      "signature": "Lcom/linkedin/android/featuremonitoring/tracer/TracerListener;->requestTimedOut(Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;)V",
+      "owner": "Lcom/linkedin/android/featuremonitoring/tracer/TracerListener;",
+      "name": "requestTimedOut",
+      "dex": "classes.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;",
+          "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 0,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->sessionId()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "parameter:arg0",
+              "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+            }
+          ]
+        },
+        {
+          "offset": 8,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->url()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "parameter:arg0",
+              "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+            }
+          ]
+        },
+        {
+          "offset": 24,
+          "target": "Lcom/linkedin/android/rumclient/RUMClient;->markRequestStatus(Ljava/lang/String; Ljava/lang/String; Lcom/linkedin/gen/avro2pegasus/events/nativerum/requestStatus;)V",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/featuremonitoring/tracer/TracerListener;->rumClient Lcom/linkedin/android/rumclient/RUMClient;"
+            },
+            {
+              "expr": "sessionId(parameter:arg0)",
+              "result_of": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->sessionId()Ljava/lang/String;"
+            },
+            {
+              "expr": "url(parameter:arg0)",
+              "result_of": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->url()Ljava/lang/String;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/gen/avro2pegasus/events/nativerum/requestStatus;->TIMEOUT Lcom/linkedin/gen/avro2pegasus/events/nativerum/requestStatus;"
+            }
+          ]
+        },
+        {
+          "offset": 30,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->sessionId()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "parameter:arg0",
+              "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+            }
+          ]
+        },
+        {
+          "offset": 38,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->url()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "parameter:arg0",
+              "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "a00caf99adbc0f05",
+      "signature": "Lcom/linkedin/android/featuremonitoring/tracer/TracerListener;->setCDNProvider(Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;)V",
+      "owner": "Lcom/linkedin/android/featuremonitoring/tracer/TracerListener;",
+      "name": "setCDNProvider",
+      "dex": "classes.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;",
+          "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 0,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->sessionId()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "parameter:arg0",
+              "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+            }
+          ]
+        },
+        {
+          "offset": 8,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->url()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "parameter:arg0",
+              "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "e6c0a6c3184efb35",
+      "signature": "Lcom/linkedin/android/featuremonitoring/tracer/TracerListener;->setFabricId(Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;Ljava/lang/String;)V",
+      "owner": "Lcom/linkedin/android/featuremonitoring/tracer/TracerListener;",
+      "name": "setFabricId",
+      "dex": "classes.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;",
+          "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 0,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->sessionId()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "parameter:arg0",
+              "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+            }
+          ]
+        },
+        {
+          "offset": 8,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->url()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "parameter:arg0",
+              "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+            }
+          ]
+        },
+        {
+          "offset": 74,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->sessionId()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "register:v3"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "c9bfb198c72563dd",
+      "signature": "Lcom/linkedin/android/featuremonitoring/tracer/TracerListener;->setPopId(Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;Ljava/lang/String;)V",
+      "owner": "Lcom/linkedin/android/featuremonitoring/tracer/TracerListener;",
+      "name": "setPopId",
+      "dex": "classes.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;",
+          "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 4,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->sessionId()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "parameter:arg0",
+              "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+            }
+          ]
+        },
+        {
+          "offset": 12,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->url()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "parameter:arg0",
+              "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+            }
+          ]
+        },
+        {
+          "offset": 78,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->sessionId()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "register:v3"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "24a6be609b7a2f02",
+      "signature": "Lcom/linkedin/android/featuremonitoring/tracer/TracerListener;->setRequestType(Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;I)V",
+      "owner": "Lcom/linkedin/android/featuremonitoring/tracer/TracerListener;",
+      "name": "setRequestType",
+      "dex": "classes.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;",
+          "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "I",
+          "type": "int"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 4,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->sessionId()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "parameter:arg0",
+              "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+            }
+          ]
+        },
+        {
+          "offset": 12,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->url()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "parameter:arg0",
+              "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+            }
+          ]
+        },
+        {
+          "offset": 130,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->sessionId()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "register:v6"
+            }
+          ]
+        },
+        {
+          "offset": 138,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->url()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "register:v6"
+            }
+          ]
+        },
+        {
+          "offset": 152,
+          "target": "Lcom/linkedin/android/featuremonitoring/tracer/TracerListener;->generateRequestInfo(Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;)Lcom/linkedin/android/tracer/resourceload/RequestInfo;",
+          "arguments": [
+            {
+              "expr": "register:v6"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "6b06d12ea1e641a8",
+      "signature": "Lcom/linkedin/android/featuremonitoring/tracer/TracerListener;->setResponseHeaders(Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;Ljava/util/Map;)V",
+      "owner": "Lcom/linkedin/android/featuremonitoring/tracer/TracerListener;",
+      "name": "setResponseHeaders",
+      "dex": "classes.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;",
+          "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Ljava/util/Map;",
+          "type": "java.util.Map"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 4,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->sessionId()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "parameter:arg0",
+              "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+            }
+          ]
+        },
+        {
+          "offset": 12,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->url()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "parameter:arg0",
+              "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+            }
+          ]
+        },
+        {
+          "offset": 26,
+          "target": "Lcom/linkedin/android/featuremonitoring/tracer/TracerListener;->generateRequestInfo(Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;)Lcom/linkedin/android/tracer/resourceload/RequestInfo;",
+          "arguments": [
+            {
+              "expr": "parameter:arg0",
+              "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "875175c4c45a9af7",
+      "signature": "Lcom/linkedin/android/featuremonitoring/tracer/TracerListener;->socketReuse(Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;Z)V",
+      "owner": "Lcom/linkedin/android/featuremonitoring/tracer/TracerListener;",
+      "name": "socketReuse",
+      "dex": "classes.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;",
+          "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Z",
+          "type": "boolean"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 4,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->sessionId()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "parameter:arg0",
+              "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+            }
+          ]
+        },
+        {
+          "offset": 12,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->url()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "parameter:arg0",
+              "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+            }
+          ]
+        },
+        {
+          "offset": 110,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->sessionId()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "register:v4"
+            }
+          ]
+        },
+        {
+          "offset": 118,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->url()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "register:v4"
+            }
+          ]
+        },
+        {
+          "offset": 132,
+          "target": "Lcom/linkedin/android/featuremonitoring/tracer/TracerListener;->generateRequestInfo(Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;)Lcom/linkedin/android/tracer/resourceload/RequestInfo;",
+          "arguments": [
+            {
+              "expr": "register:v4"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "20ecb7acedd0febe",
+      "signature": "Lcom/linkedin/android/featuremonitoring/tracer/TracerListener;->sslHandshakeDidEnd(Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;J)V",
+      "owner": "Lcom/linkedin/android/featuremonitoring/tracer/TracerListener;",
+      "name": "sslHandshakeDidEnd",
+      "dex": "classes.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;",
+          "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "J",
+          "type": "long"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 4,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->sessionId()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "parameter:arg0",
+              "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+            }
+          ]
+        },
+        {
+          "offset": 12,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->url()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "parameter:arg0",
+              "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+            }
+          ]
+        },
+        {
+          "offset": 26,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->sessionId()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "parameter:arg0",
+              "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+            }
+          ]
+        },
+        {
+          "offset": 34,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->url()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "parameter:arg0",
+              "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+            }
+          ]
+        },
+        {
+          "offset": 54,
+          "target": "Lcom/linkedin/android/featuremonitoring/tracer/TracerListener;->generateRequestInfo(Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;)Lcom/linkedin/android/tracer/resourceload/RequestInfo;",
+          "arguments": [
+            {
+              "expr": "parameter:arg0",
+              "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "56714dd2c3a8c157",
+      "signature": "Lcom/linkedin/android/featuremonitoring/tracer/TracerListener;->sslHandshakeWillStart(Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;J)V",
+      "owner": "Lcom/linkedin/android/featuremonitoring/tracer/TracerListener;",
+      "name": "sslHandshakeWillStart",
+      "dex": "classes.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;",
+          "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "J",
+          "type": "long"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 4,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->sessionId()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "parameter:arg0",
+              "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+            }
+          ]
+        },
+        {
+          "offset": 12,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->url()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "parameter:arg0",
+              "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+            }
+          ]
+        },
+        {
+          "offset": 26,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->sessionId()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "parameter:arg0",
+              "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+            }
+          ]
+        },
+        {
+          "offset": 34,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->url()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "parameter:arg0",
+              "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+            }
+          ]
+        },
+        {
+          "offset": 54,
+          "target": "Lcom/linkedin/android/featuremonitoring/tracer/TracerListener;->generateRequestInfo(Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;)Lcom/linkedin/android/tracer/resourceload/RequestInfo;",
+          "arguments": [
+            {
+              "expr": "parameter:arg0",
+              "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "2da779f086540bea",
+      "signature": "Lcom/linkedin/android/featuremonitoring/tracer/TracerListener;->tcpConnectionDidEnd(Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;J)V",
+      "owner": "Lcom/linkedin/android/featuremonitoring/tracer/TracerListener;",
+      "name": "tcpConnectionDidEnd",
+      "dex": "classes.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;",
+          "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "J",
+          "type": "long"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 4,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->sessionId()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "parameter:arg0",
+              "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+            }
+          ]
+        },
+        {
+          "offset": 12,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->url()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "parameter:arg0",
+              "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+            }
+          ]
+        },
+        {
+          "offset": 52,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->sessionId()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "register:v3"
+            }
+          ]
+        },
+        {
+          "offset": 60,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->url()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "register:v3"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "141bdba0802b8f4e",
+      "signature": "Lcom/linkedin/android/featuremonitoring/tracer/TracerListener;->tcpConnectionWillStart(Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;J)V",
+      "owner": "Lcom/linkedin/android/featuremonitoring/tracer/TracerListener;",
+      "name": "tcpConnectionWillStart",
+      "dex": "classes.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;",
+          "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "J",
+          "type": "long"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 4,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->sessionId()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "parameter:arg0",
+              "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+            }
+          ]
+        },
+        {
+          "offset": 12,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->url()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "parameter:arg0",
+              "type": "com.linkedin.android.datamanager.perf.NetworkRequestKey"
+            }
+          ]
+        },
+        {
+          "offset": 52,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->sessionId()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "register:v4"
+            }
+          ]
+        },
+        {
+          "offset": 60,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;->url()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "register:v4"
+            }
+          ]
+        },
+        {
+          "offset": 80,
+          "target": "Lcom/linkedin/android/featuremonitoring/tracer/TracerListener;->generateRequestInfo(Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;)Lcom/linkedin/android/tracer/resourceload/RequestInfo;",
+          "arguments": [
+            {
+              "expr": "register:v4"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    }
+  ]
+}

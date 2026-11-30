@@ -1,0 +1,205 @@
+{
+  "feature": "l2m",
+  "methods": [
+    {
+      "id": "e7a04fc2888ae926",
+      "signature": "Lcom/linkedin/android/l2m/deeplink/CommTrackerImpl;->track(Landroid/net/Uri;I)V",
+      "owner": "Lcom/linkedin/android/l2m/deeplink/CommTrackerImpl;",
+      "name": "track",
+      "dex": "classes4.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Landroid/net/Uri;",
+          "type": "android.net.Uri"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "I",
+          "type": "int"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [
+        "/",
+        "/comm/",
+        "/comm/tracking/",
+        "/tracking/"
+      ],
+      "call_evidence": [
+        {
+          "offset": 302,
+          "target": "Lcom/linkedin/android/networking/interfaces/RequestFactory;->getAbsoluteRequest(I Ljava/lang/String; Lcom/linkedin/android/networking/interfaces/ResponseListener; Landroid/content/Context; Lcom/linkedin/android/networking/interfaces/RequestDelegate;)Lcom/linkedin/android/networking/request/AbstractRequest;",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/l2m/deeplink/CommTrackerImpl;->requestFactory Lcom/linkedin/android/networking/interfaces/RequestFactory;"
+            },
+            1,
+            {
+              "expr": "register:v7"
+            },
+            0,
+            {
+              "expr": "field:Lcom/linkedin/android/l2m/deeplink/CommTrackerImpl;->appContext Landroid/content/Context;"
+            },
+            0
+          ]
+        },
+        {
+          "offset": 318,
+          "target": "Lcom/linkedin/android/networking/LinkedInNetwork;->performRequestAsync(Lcom/linkedin/android/networking/request/AbstractRequest;)V",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/networking/NetworkClient;->network Lcom/linkedin/android/networking/LinkedInNetwork;"
+            },
+            {
+              "expr": "getAbsoluteRequest(field:Lcom/linkedin/android/l2m/deeplink/CommTrackerImpl;->requestFactory Lcom/linkedin/android/networking/interfaces/RequestFactory;,1,register:v7,0,field:Lcom/linkedin/android/l2m/deeplink/CommTrackerImpl;->appContext Landroid/content/Context;,0)",
+              "result_of": "Lcom/linkedin/android/networking/interfaces/RequestFactory;->getAbsoluteRequest(I Ljava/lang/String; Lcom/linkedin/android/networking/interfaces/ResponseListener; Landroid/content/Context; Lcom/linkedin/android/networking/interfaces/RequestDelegate;)Lcom/linkedin/android/networking/request/AbstractRequest;"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "4d6324d47d65511b",
+      "signature": "Lcom/linkedin/android/l2m/shortlink/ShortlinkResolver;->resolveShortlink(Lcom/linkedin/android/sharing/ShareBundleBuilder;Ljava/lang/String;Lcom/linkedin/android/infra/network/InternetConnectionMonitor;Lcom/linkedin/android/l2m/shortlink/ShortlinkResolveFragment$2;)V",
+      "owner": "Lcom/linkedin/android/l2m/shortlink/ShortlinkResolver;",
+      "name": "resolveShortlink",
+      "dex": "classes4.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/sharing/ShareBundleBuilder;",
+          "type": "com.linkedin.android.sharing.ShareBundleBuilder"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "Lcom/linkedin/android/infra/network/InternetConnectionMonitor;",
+          "type": "com.linkedin.android.infra.network.InternetConnectionMonitor"
+        },
+        {
+          "name": "arg3",
+          "jvm_type": "Lcom/linkedin/android/l2m/shortlink/ShortlinkResolveFragment$2;",
+          "type": "com.linkedin.android.l2m.shortlink.ShortlinkResolveFragment$2"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [
+        "/slink"
+      ],
+      "call_evidence": [
+        {
+          "offset": 70,
+          "target": "Landroid/net/Uri$Builder;->appendQueryParameter(Ljava/lang/String; Ljava/lang/String;)Landroid/net/Uri$Builder;",
+          "arguments": [
+            {
+              "new": "Landroid/net/Uri$Builder;",
+              "expr": "new:Landroid/net/Uri$Builder;.path(/slink)",
+              "constructor_arguments": []
+            },
+            "code",
+            {
+              "expr": "register:v0"
+            }
+          ]
+        },
+        {
+          "offset": 136,
+          "target": "Lcom/linkedin/android/networking/interfaces/RequestFactory;->getRelativeRequest(I Ljava/lang/String; Lcom/linkedin/android/networking/interfaces/ResponseListener; Landroid/content/Context; Lcom/linkedin/android/networking/interfaces/RequestDelegate;)Lcom/linkedin/android/networking/request/AbstractRequest;",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/l2m/shortlink/ShortlinkResolver;->requestFactory Lcom/linkedin/android/networking/interfaces/RequestFactory;"
+            },
+            4,
+            {
+              "expr": "toString(build(new:Landroid/net/Uri$Builder;.path(/slink).appendQueryParameter(code,register:v0)))",
+              "result_of": "Landroid/net/Uri;->toString()Ljava/lang/String;"
+            },
+            {
+              "new": "Lcom/linkedin/android/liauthlib/sso/LiSSOHelper$1;",
+              "expr": "new:Lcom/linkedin/android/liauthlib/sso/LiSSOHelper$1;",
+              "constructor_arguments": [
+                20
+              ]
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/l2m/shortlink/ShortlinkResolver;->context Landroid/content/Context;"
+            },
+            0
+          ]
+        },
+        {
+          "offset": 200,
+          "target": "Lcom/linkedin/android/datamanager/perf/NetworkPerfEventListener;-><init>(Lcom/linkedin/android/datamanager/interfaces/EventListener; Lcom/linkedin/android/datamanager/perf/NetworkRequestKey;)V",
+          "arguments": [
+            {
+              "new": "Lcom/linkedin/android/datamanager/perf/NetworkPerfEventListener;",
+              "expr": "new:Lcom/linkedin/android/datamanager/perf/NetworkPerfEventListener;"
+            },
+            {
+              "new": "Lcom/linkedin/android/infra/performance/RUMListener;",
+              "expr": "new:Lcom/linkedin/android/infra/performance/RUMListener;",
+              "constructor_arguments": [
+                {
+                  "expr": "field:Lcom/linkedin/android/l2m/shortlink/ShortlinkResolver;->rumClient Lcom/linkedin/android/rumclient/RUMClient;"
+                },
+                {
+                  "expr": "register:v13"
+                },
+                {
+                  "expr": "field:Lcom/linkedin/android/l2m/shortlink/ShortlinkResolver;->networkResourceErrorClassifier Lcom/linkedin/android/tracer/resourceload/NetworkResourceErrorClassifier;"
+                },
+                {
+                  "expr": "register:v3"
+                }
+              ]
+            },
+            {
+              "new": "Lcom/linkedin/android/datamanager/perf/RumSessionUrlKey;",
+              "expr": "new:Lcom/linkedin/android/datamanager/perf/RumSessionUrlKey;",
+              "constructor_arguments": [
+                {
+                  "expr": "register:v12"
+                },
+                {
+                  "expr": "register:v6"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "offset": 224,
+          "target": "Lcom/linkedin/android/networking/LinkedInNetwork;->performRequestAsync(Lcom/linkedin/android/networking/request/AbstractRequest;)V",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/networking/NetworkClient;->network Lcom/linkedin/android/networking/LinkedInNetwork;"
+            },
+            {
+              "expr": "register:v3"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    }
+  ]
+}

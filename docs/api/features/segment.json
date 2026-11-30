@@ -1,0 +1,109 @@
+{
+  "feature": "segment",
+  "methods": [
+    {
+      "id": "906d2c588fd80a05",
+      "signature": "Lcom/linkedin/android/segment/ChameleonConfigFetcher;->fetchAsync(ZLcom/linkedin/android/segment/ChameleonConfigFetcher$ConfigFetchCallback;)V",
+      "owner": "Lcom/linkedin/android/segment/ChameleonConfigFetcher;",
+      "name": "fetchAsync",
+      "dex": "classes4.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Z",
+          "type": "boolean"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Lcom/linkedin/android/segment/ChameleonConfigFetcher$ConfigFetchCallback;",
+          "type": "com.linkedin.android.segment.ChameleonConfigFetcher$ConfigFetchCallback"
+        }
+      ],
+      "return_type": "void",
+      "routes": [
+        "LAUNCH_ALERT"
+      ],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/segments/chameleon/ChameleonConfigItem;",
+        "Lcom/linkedin/android/pegasus/gen/collection/CollectionTemplateBuilder;",
+        "Lcom/linkedin/android/pegasus/gen/voyager/common/CollectionMetadata;"
+      ],
+      "http_methods_observed": [],
+      "protocol_literals": [
+        "/voyager/api/"
+      ],
+      "call_evidence": [
+        {
+          "offset": 112,
+          "target": "Landroid/net/Uri$Builder;->appendQueryParameter(Ljava/lang/String; Ljava/lang/String;)Landroid/net/Uri$Builder;",
+          "arguments": [
+            {
+              "expr": "register:v8"
+            },
+            "preview",
+            "true"
+          ]
+        },
+        {
+          "offset": 130,
+          "target": "Landroid/net/Uri$Builder;->appendQueryParameter(Ljava/lang/String; Ljava/lang/String;)Landroid/net/Uri$Builder;",
+          "arguments": [
+            {
+              "expr": "register:v8.appendQueryParameter(preview,true)"
+            },
+            "q",
+            "configBySegmentId"
+          ]
+        },
+        {
+          "offset": 144,
+          "target": "Landroid/net/Uri$Builder;->appendQueryParameter(Ljava/lang/String; Ljava/lang/String;)Landroid/net/Uri$Builder;",
+          "arguments": [
+            {
+              "expr": "register:v8.appendQueryParameter(preview,true).appendQueryParameter(q,configBySegmentId)"
+            },
+            "segmentId",
+            {
+              "expr": "register:v1"
+            }
+          ]
+        },
+        {
+          "offset": 160,
+          "target": "Landroid/net/Uri$Builder;->appendQueryParameter(Ljava/lang/String; Ljava/lang/String;)Landroid/net/Uri$Builder;",
+          "arguments": [
+            {
+              "expr": "register:v8"
+            },
+            "isApiCopyFetch",
+            {
+              "expr": "register:v3"
+            }
+          ]
+        },
+        {
+          "offset": 166,
+          "target": "Lcom/linkedin/android/datamanager/DataRequest;->get()Lcom/linkedin/android/datamanager/DataRequest$Builder;",
+          "arguments": []
+        },
+        {
+          "offset": 396,
+          "target": "Lcom/linkedin/android/infra/data/FlagshipDataManager;->submit(Lcom/linkedin/android/datamanager/DataRequest$Builder;)V",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/segment/ChameleonConfigFetcher;->dataManager Lcom/linkedin/android/infra/data/FlagshipDataManager;"
+            },
+            {
+              "expr": "get()",
+              "result_of": "Lcom/linkedin/android/datamanager/DataRequest;->get()Lcom/linkedin/android/datamanager/DataRequest$Builder;"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    }
+  ]
+}

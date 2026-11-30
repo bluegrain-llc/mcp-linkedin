@@ -1,0 +1,237 @@
+{
+  "feature": "trust",
+  "methods": [
+    {
+      "id": "2ff5f43937a25957",
+      "signature": "Lcom/linkedin/android/trust/graphql/TrustGraphQLClient;-><clinit>()V",
+      "owner": "Lcom/linkedin/android/trust/graphql/TrustGraphQLClient;",
+      "name": "<clinit>",
+      "dex": "classes3.dex",
+      "parameters": [],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [
+        "voyagerTrustDashContentReportingForm.81c2d0758203ee565e1b1c776c39ccb3",
+        "voyagerTrustDashContentReportingForm.8be2393b9814098acb70d8111fa219ff",
+        "voyagerTrustDashInterventionPage.3b0c7c6813e06079c8d5952acb469bf6",
+        "voyagerTrustDashInterventionPage.8fc775d4296d6fdee6237c914ac56bb3",
+        "voyagerTrustDashPolicyEducation.933c22ec49003e37a7c5667f18821235"
+      ],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "6fe34aab760c63e7",
+      "signature": "Lcom/linkedin/android/trust/graphql/TrustGraphQLClient;-><init>()V",
+      "owner": "Lcom/linkedin/android/trust/graphql/TrustGraphQLClient;",
+      "name": "<init>",
+      "dex": "classes3.dex",
+      "parameters": [],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "7b3db2a3a926287a",
+      "signature": "Lcom/linkedin/android/trust/intervention/InterventionFeature;-><init>(Landroid/os/Bundle;Lcom/linkedin/android/trust/intervention/InterventionPageTransformer;Lcom/linkedin/android/trust/intervention/InterventionRepository;Lcom/linkedin/android/trust/intervention/InterventionToolbarTransformer;Lcom/linkedin/android/trust/intervention/InterventionTrackingTransformer;Lcom/linkedin/android/infra/CachedModelStore;Lcom/linkedin/android/infra/tracking/PageInstanceRegistry;Lcom/linkedin/android/litrackinglib/metric/Tracker;Ljava/lang/String;)V",
+      "owner": "Lcom/linkedin/android/trust/intervention/InterventionFeature;",
+      "name": "<init>",
+      "dex": "classes6.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Landroid/os/Bundle;",
+          "type": "android.os.Bundle"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Lcom/linkedin/android/trust/intervention/InterventionPageTransformer;",
+          "type": "com.linkedin.android.trust.intervention.InterventionPageTransformer"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "Lcom/linkedin/android/trust/intervention/InterventionRepository;",
+          "type": "com.linkedin.android.trust.intervention.InterventionRepository"
+        },
+        {
+          "name": "arg3",
+          "jvm_type": "Lcom/linkedin/android/trust/intervention/InterventionToolbarTransformer;",
+          "type": "com.linkedin.android.trust.intervention.InterventionToolbarTransformer"
+        },
+        {
+          "name": "arg4",
+          "jvm_type": "Lcom/linkedin/android/trust/intervention/InterventionTrackingTransformer;",
+          "type": "com.linkedin.android.trust.intervention.InterventionTrackingTransformer"
+        },
+        {
+          "name": "arg5",
+          "jvm_type": "Lcom/linkedin/android/infra/CachedModelStore;",
+          "type": "com.linkedin.android.infra.CachedModelStore"
+        },
+        {
+          "name": "arg6",
+          "jvm_type": "Lcom/linkedin/android/infra/tracking/PageInstanceRegistry;",
+          "type": "com.linkedin.android.infra.tracking.PageInstanceRegistry"
+        },
+        {
+          "name": "arg7",
+          "jvm_type": "Lcom/linkedin/android/litrackinglib/metric/Tracker;",
+          "type": "com.linkedin.android.litrackinglib.metric.Tracker"
+        },
+        {
+          "name": "arg8",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/trust/interventions/TrustInterventionPage;"
+      ],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "e2c3512b08b5d690",
+      "signature": "Lcom/linkedin/android/trust/reporting/ReportingStepFragment$setupActionObservers$2;->onEvent(Ljava/lang/Object;)Z",
+      "owner": "Lcom/linkedin/android/trust/reporting/ReportingStepFragment$setupActionObservers$2;",
+      "name": "onEvent",
+      "dex": "classes6.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Ljava/lang/Object;",
+          "type": "java.lang.Object"
+        }
+      ],
+      "return_type": "boolean",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [
+        "Lcom/linkedin/android/trust/reporting/StepFeature;"
+      ],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "dc793e6ff78e202c",
+      "signature": "Lcom/linkedin/android/trust/reporting/ReportingStepFragment$setupActionObservers$8;->onEvent(Ljava/lang/Object;)Z",
+      "owner": "Lcom/linkedin/android/trust/reporting/ReportingStepFragment$setupActionObservers$8;",
+      "name": "onEvent",
+      "dex": "classes6.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Ljava/lang/Object;",
+          "type": "java.lang.Object"
+        }
+      ],
+      "return_type": "boolean",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [
+        "Lcom/linkedin/android/trust/reporting/StepFeature;"
+      ],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "d1b2bfa8b6449ea0",
+      "signature": "Lcom/linkedin/android/trust/reporting/StepFeature$stepResourceLiveData$1;->onRefresh()Landroidx/lifecycle/LiveData;",
+      "owner": "Lcom/linkedin/android/trust/reporting/StepFeature$stepResourceLiveData$1;",
+      "name": "onRefresh",
+      "dex": "classes6.dex",
+      "parameters": [],
+      "return_type": "androidx.lifecycle.LiveData",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [
+        "Lcom/linkedin/android/trust/reporting/StepFeature;"
+      ],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "f53efae6544407c4",
+      "signature": "Lcom/linkedin/android/trust/reporting/view/DataBinderMapperImpl$InnerLayoutIdLookup;-><clinit>()V",
+      "owner": "Lcom/linkedin/android/trust/reporting/view/DataBinderMapperImpl$InnerLayoutIdLookup;",
+      "name": "<clinit>",
+      "dex": "classes6.dex",
+      "parameters": [],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "c5ff4b7b54120d81",
+      "signature": "Lcom/linkedin/android/trust/reporting/view/DataBinderMapperImpl;->getDataBinder(Landroidx/databinding/DataBindingComponent;Landroid/view/View;I)Landroidx/databinding/ViewDataBinding;",
+      "owner": "Lcom/linkedin/android/trust/reporting/view/DataBinderMapperImpl;",
+      "name": "getDataBinder",
+      "dex": "classes6.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Landroidx/databinding/DataBindingComponent;",
+          "type": "androidx.databinding.DataBindingComponent"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Landroid/view/View;",
+          "type": "android.view.View"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "I",
+          "type": "int"
+        }
+      ],
+      "return_type": "androidx.databinding.ViewDataBinding",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    }
+  ]
+}

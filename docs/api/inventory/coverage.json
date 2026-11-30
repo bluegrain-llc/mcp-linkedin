@@ -1,0 +1,1256 @@
+{
+  "scope": "All declared DEX methods and fields in every supplied APK; network evidence is static and may include wrappers and false positives.",
+  "artifacts": [
+    {
+      "name": "00-base.apk",
+      "sha256": "392506632957f74bc68c7491925d0a461979cb2154621d52b18c56ae5d2bee54",
+      "bytes": 98515442
+    },
+    {
+      "name": "01-split_config.arm64_v8a.apk",
+      "sha256": "378497ce9a07d6a542133709b97717901c848b4260d90b75e6ddd297c006f83e",
+      "bytes": 8061978
+    },
+    {
+      "name": "02-split_config.en.apk",
+      "sha256": "612f6998a93fa94c525a44126fb76a38fccc25e9a740df1820d6068fe24e4364",
+      "bytes": 20897
+    },
+    {
+      "name": "03-split_config.xxhdpi.apk",
+      "sha256": "f0c2638587ef37345f79c3d1dc0b8ba52bd344a76628c9e3b5f85d827a080fe0",
+      "bytes": 8476418
+    }
+  ],
+  "dex": [
+    {
+      "apk": "00-base.apk",
+      "name": "classes.dex",
+      "sha256": "7e9656bd83df2a6ba006b48d5864df997e2a1ff781c986ac66728b45e94f14b1",
+      "bytes": 12212212,
+      "classes": 12451,
+      "methods": 53056,
+      "errors": 0
+    },
+    {
+      "apk": "00-base.apk",
+      "name": "classes2.dex",
+      "sha256": "1fdf3e4807db790795dd4544ff75d5b6478b043a69413be261108a6008f7db81",
+      "bytes": 8231860,
+      "classes": 8606,
+      "methods": 56770,
+      "errors": 0
+    },
+    {
+      "apk": "00-base.apk",
+      "name": "classes3.dex",
+      "sha256": "e9ace5c9744e43760614fccb0d756c5c70a8820605f017d15479697998bc1e46",
+      "bytes": 11626104,
+      "classes": 10535,
+      "methods": 46248,
+      "errors": 0
+    },
+    {
+      "apk": "00-base.apk",
+      "name": "classes4.dex",
+      "sha256": "9e7faaf859603e5e5cb4ebce00cd7ae1e8a2d7c87c64367d545925e9192fc284",
+      "bytes": 13232908,
+      "classes": 10197,
+      "methods": 45934,
+      "errors": 0
+    },
+    {
+      "apk": "00-base.apk",
+      "name": "classes5.dex",
+      "sha256": "19a000d3183b9c17f5674500a09868a7441f5ce33cd197f95b9ee186f6cb0dd6",
+      "bytes": 11819760,
+      "classes": 10401,
+      "methods": 41834,
+      "errors": 0
+    },
+    {
+      "apk": "00-base.apk",
+      "name": "classes6.dex",
+      "sha256": "bb51196f1af7602b9518ffa53d2ae66633c0fe59cbecd346dbbce4ebd30f0224",
+      "bytes": 13935032,
+      "classes": 10757,
+      "methods": 45580,
+      "errors": 0
+    },
+    {
+      "apk": "00-base.apk",
+      "name": "classes7.dex",
+      "sha256": "007ed6880211b1a37a0c015a9efaad99d706d26e0ebe2c41145d309e92eebd77",
+      "bytes": 8172648,
+      "classes": 6714,
+      "methods": 53535,
+      "errors": 0
+    },
+    {
+      "apk": "00-base.apk",
+      "name": "classes8.dex",
+      "sha256": "6c870f851c0f6f41be9891e2739fe037ddf8641fc82ad45b70e790be95a2f229",
+      "bytes": 7777788,
+      "classes": 5216,
+      "methods": 55910,
+      "errors": 0
+    }
+  ],
+  "counts": {
+    "methods": 398867,
+    "classes": 74877,
+    "fields": 368041,
+    "network-methods": 4280,
+    "network-calls": 11334,
+    "user-agent-calls": 35
+  },
+  "own_methods": 278748,
+  "native_methods": 252,
+  "analysis_errors": [],
+  "features": [
+    {
+      "feature": "ConfirmEmailAddress",
+      "classes": 6,
+      "methods": 8,
+      "network_candidates": 2
+    },
+    {
+      "feature": "DataBinderMapperImpl",
+      "classes": 2,
+      "methods": 8,
+      "network_candidates": 0
+    },
+    {
+      "feature": "LibraPemHelper",
+      "classes": 1,
+      "methods": 2,
+      "network_candidates": 0
+    },
+    {
+      "feature": "LibraRepositoryImpl",
+      "classes": 1,
+      "methods": 3,
+      "network_candidates": 0
+    },
+    {
+      "feature": "NotificationsHomeFragment",
+      "classes": 4,
+      "methods": 20,
+      "network_candidates": 0
+    },
+    {
+      "feature": "ads",
+      "classes": 293,
+      "methods": 963,
+      "network_candidates": 31
+    },
+    {
+      "feature": "antiabuse",
+      "classes": 18,
+      "methods": 56,
+      "network_candidates": 3
+    },
+    {
+      "feature": "app",
+      "classes": 21,
+      "methods": 194,
+      "network_candidates": 41
+    },
+    {
+      "feature": "appactivations",
+      "classes": 4,
+      "methods": 12,
+      "network_candidates": 1
+    },
+    {
+      "feature": "applaunch",
+      "classes": 12,
+      "methods": 67,
+      "network_candidates": 0
+    },
+    {
+      "feature": "appwidget",
+      "classes": 1,
+      "methods": 1,
+      "network_candidates": 0
+    },
+    {
+      "feature": "architecture",
+      "classes": 50,
+      "methods": 190,
+      "network_candidates": 1
+    },
+    {
+      "feature": "artdeco",
+      "classes": 104,
+      "methods": 677,
+      "network_candidates": 0
+    },
+    {
+      "feature": "assessments",
+      "classes": 453,
+      "methods": 1429,
+      "network_candidates": 22
+    },
+    {
+      "feature": "autoplay",
+      "classes": 15,
+      "methods": 50,
+      "network_candidates": 0
+    },
+    {
+      "feature": "avro2pegasus",
+      "classes": 2,
+      "methods": 4,
+      "network_candidates": 0
+    },
+    {
+      "feature": "batterystatus",
+      "classes": 1,
+      "methods": 3,
+      "network_candidates": 0
+    },
+    {
+      "feature": "bionic",
+      "classes": 97,
+      "methods": 320,
+      "network_candidates": 6
+    },
+    {
+      "feature": "brand",
+      "classes": 1,
+      "methods": 3,
+      "network_candidates": 0
+    },
+    {
+      "feature": "careers",
+      "classes": 1911,
+      "methods": 6972,
+      "network_candidates": 204
+    },
+    {
+      "feature": "challenge",
+      "classes": 9,
+      "methods": 22,
+      "network_candidates": 2
+    },
+    {
+      "feature": "coach",
+      "classes": 175,
+      "methods": 819,
+      "network_candidates": 105
+    },
+    {
+      "feature": "commando",
+      "classes": 1,
+      "methods": 1,
+      "network_candidates": 0
+    },
+    {
+      "feature": "comments",
+      "classes": 1,
+      "methods": 7,
+      "network_candidates": 0
+    },
+    {
+      "feature": "commerce",
+      "classes": 9,
+      "methods": 36,
+      "network_candidates": 0
+    },
+    {
+      "feature": "common",
+      "classes": 5,
+      "methods": 17,
+      "network_candidates": 0
+    },
+    {
+      "feature": "compose",
+      "classes": 38,
+      "methods": 98,
+      "network_candidates": 0
+    },
+    {
+      "feature": "conferencing",
+      "classes": 45,
+      "methods": 181,
+      "network_candidates": 0
+    },
+    {
+      "feature": "consent",
+      "classes": 30,
+      "methods": 129,
+      "network_candidates": 5
+    },
+    {
+      "feature": "consentexperience",
+      "classes": 53,
+      "methods": 170,
+      "network_candidates": 7
+    },
+    {
+      "feature": "consistency",
+      "classes": 21,
+      "methods": 80,
+      "network_candidates": 2
+    },
+    {
+      "feature": "contentexperience",
+      "classes": 2,
+      "methods": 4,
+      "network_candidates": 2
+    },
+    {
+      "feature": "conversations",
+      "classes": 597,
+      "methods": 2146,
+      "network_candidates": 74
+    },
+    {
+      "feature": "courier",
+      "classes": 1,
+      "methods": 1,
+      "network_candidates": 0
+    },
+    {
+      "feature": "creator",
+      "classes": 277,
+      "methods": 1150,
+      "network_candidates": 34
+    },
+    {
+      "feature": "creatoranalytics",
+      "classes": 43,
+      "methods": 180,
+      "network_candidates": 5
+    },
+    {
+      "feature": "cropphotoview",
+      "classes": 11,
+      "methods": 80,
+      "network_candidates": 1
+    },
+    {
+      "feature": "data",
+      "classes": 90,
+      "methods": 732,
+      "network_candidates": 0
+    },
+    {
+      "feature": "datamanager",
+      "classes": 80,
+      "methods": 424,
+      "network_candidates": 170
+    },
+    {
+      "feature": "deco",
+      "classes": 2,
+      "methods": 2,
+      "network_candidates": 0
+    },
+    {
+      "feature": "deeplink",
+      "classes": 13,
+      "methods": 45,
+      "network_candidates": 4
+    },
+    {
+      "feature": "delux",
+      "classes": 161,
+      "methods": 7838,
+      "network_candidates": 0
+    },
+    {
+      "feature": "dev",
+      "classes": 138,
+      "methods": 491,
+      "network_candidates": 13
+    },
+    {
+      "feature": "developer",
+      "classes": 9,
+      "methods": 26,
+      "network_candidates": 1
+    },
+    {
+      "feature": "directcalling",
+      "classes": 8,
+      "methods": 28,
+      "network_candidates": 1
+    },
+    {
+      "feature": "diskusage",
+      "classes": 5,
+      "methods": 13,
+      "network_candidates": 1
+    },
+    {
+      "feature": "documentviewer",
+      "classes": 110,
+      "methods": 417,
+      "network_candidates": 12
+    },
+    {
+      "feature": "dynamicfeatures",
+      "classes": 16,
+      "methods": 49,
+      "network_candidates": 0
+    },
+    {
+      "feature": "entities",
+      "classes": 33,
+      "methods": 123,
+      "network_candidates": 5
+    },
+    {
+      "feature": "entrawallet",
+      "classes": 6,
+      "methods": 19,
+      "network_candidates": 0
+    },
+    {
+      "feature": "events",
+      "classes": 417,
+      "methods": 1535,
+      "network_candidates": 74
+    },
+    {
+      "feature": "eventsdash",
+      "classes": 6,
+      "methods": 19,
+      "network_candidates": 0
+    },
+    {
+      "feature": "fastscroll",
+      "classes": 7,
+      "methods": 51,
+      "network_candidates": 0
+    },
+    {
+      "feature": "featuremonitoring",
+      "classes": 8,
+      "methods": 41,
+      "network_candidates": 27
+    },
+    {
+      "feature": "feed",
+      "classes": 1308,
+      "methods": 4756,
+      "network_candidates": 166
+    },
+    {
+      "feature": "fission",
+      "classes": 21,
+      "methods": 127,
+      "network_candidates": 8
+    },
+    {
+      "feature": "flow",
+      "classes": 3,
+      "methods": 5,
+      "network_candidates": 1
+    },
+    {
+      "feature": "forms",
+      "classes": 245,
+      "methods": 1272,
+      "network_candidates": 51
+    },
+    {
+      "feature": "fpm",
+      "classes": 3,
+      "methods": 12,
+      "network_candidates": 0
+    },
+    {
+      "feature": "frametracker",
+      "classes": 12,
+      "methods": 31,
+      "network_candidates": 1
+    },
+    {
+      "feature": "games",
+      "classes": 3,
+      "methods": 13,
+      "network_candidates": 0
+    },
+    {
+      "feature": "gdprnotice",
+      "classes": 2,
+      "methods": 57,
+      "network_candidates": 6
+    },
+    {
+      "feature": "gen",
+      "classes": 508,
+      "methods": 1406,
+      "network_candidates": 3
+    },
+    {
+      "feature": "graphql",
+      "classes": 1,
+      "methods": 5,
+      "network_candidates": 0
+    },
+    {
+      "feature": "graphqldatamanager",
+      "classes": 14,
+      "methods": 85,
+      "network_candidates": 27
+    },
+    {
+      "feature": "groups",
+      "classes": 550,
+      "methods": 2101,
+      "network_candidates": 50
+    },
+    {
+      "feature": "growth",
+      "classes": 932,
+      "methods": 2962,
+      "network_candidates": 98
+    },
+    {
+      "feature": "guide",
+      "classes": 272,
+      "methods": 1153,
+      "network_candidates": 53
+    },
+    {
+      "feature": "health",
+      "classes": 30,
+      "methods": 72,
+      "network_candidates": 2
+    },
+    {
+      "feature": "hiring",
+      "classes": 1720,
+      "methods": 6372,
+      "network_candidates": 174
+    },
+    {
+      "feature": "home",
+      "classes": 161,
+      "methods": 679,
+      "network_candidates": 12
+    },
+    {
+      "feature": "hue",
+      "classes": 2,
+      "methods": 8,
+      "network_candidates": 0
+    },
+    {
+      "feature": "i18n",
+      "classes": 4,
+      "methods": 17,
+      "network_candidates": 0
+    },
+    {
+      "feature": "identity",
+      "classes": 62,
+      "methods": 207,
+      "network_candidates": 2
+    },
+    {
+      "feature": "idverification",
+      "classes": 1,
+      "methods": 2,
+      "network_candidates": 0
+    },
+    {
+      "feature": "image",
+      "classes": 59,
+      "methods": 158,
+      "network_candidates": 1
+    },
+    {
+      "feature": "imagefilter",
+      "classes": 1,
+      "methods": 2,
+      "network_candidates": 0
+    },
+    {
+      "feature": "imageloader",
+      "classes": 62,
+      "methods": 287,
+      "network_candidates": 9
+    },
+    {
+      "feature": "imageviewer",
+      "classes": 3,
+      "methods": 17,
+      "network_candidates": 0
+    },
+    {
+      "feature": "infra",
+      "classes": 3897,
+      "methods": 15959,
+      "network_candidates": 725
+    },
+    {
+      "feature": "internal",
+      "classes": 10,
+      "methods": 54,
+      "network_candidates": 2
+    },
+    {
+      "feature": "internalmobility",
+      "classes": 1,
+      "methods": 2,
+      "network_candidates": 2
+    },
+    {
+      "feature": "internationalization",
+      "classes": 15,
+      "methods": 36,
+      "network_candidates": 0
+    },
+    {
+      "feature": "l2m",
+      "classes": 52,
+      "methods": 162,
+      "network_candidates": 2
+    },
+    {
+      "feature": "landingpages",
+      "classes": 65,
+      "methods": 279,
+      "network_candidates": 7
+    },
+    {
+      "feature": "lcp",
+      "classes": 172,
+      "methods": 821,
+      "network_candidates": 8
+    },
+    {
+      "feature": "learning",
+      "classes": 284,
+      "methods": 1027,
+      "network_candidates": 79
+    },
+    {
+      "feature": "liauthlib",
+      "classes": 130,
+      "methods": 543,
+      "network_candidates": 39
+    },
+    {
+      "feature": "libra",
+      "classes": 52,
+      "methods": 163,
+      "network_candidates": 1
+    },
+    {
+      "feature": "licensing",
+      "classes": 4,
+      "methods": 9,
+      "network_candidates": 0
+    },
+    {
+      "feature": "lieventobservability",
+      "classes": 45,
+      "methods": 149,
+      "network_candidates": 4
+    },
+    {
+      "feature": "lioneclicklogin",
+      "classes": 1,
+      "methods": 4,
+      "network_candidates": 0
+    },
+    {
+      "feature": "litr",
+      "classes": 67,
+      "methods": 210,
+      "network_candidates": 3
+    },
+    {
+      "feature": "litrackingcomponents",
+      "classes": 270,
+      "methods": 559,
+      "network_candidates": 5
+    },
+    {
+      "feature": "litrackingcompose",
+      "classes": 26,
+      "methods": 86,
+      "network_candidates": 0
+    },
+    {
+      "feature": "litrackingdatabinding",
+      "classes": 7,
+      "methods": 21,
+      "network_candidates": 0
+    },
+    {
+      "feature": "litrackinggrpc",
+      "classes": 369,
+      "methods": 8115,
+      "network_candidates": 9
+    },
+    {
+      "feature": "litrackinglib",
+      "classes": 91,
+      "methods": 318,
+      "network_candidates": 4
+    },
+    {
+      "feature": "litrackingqueue",
+      "classes": 3,
+      "methods": 13,
+      "network_candidates": 0
+    },
+    {
+      "feature": "live",
+      "classes": 128,
+      "methods": 444,
+      "network_candidates": 22
+    },
+    {
+      "feature": "liveness",
+      "classes": 5,
+      "methods": 20,
+      "network_candidates": 0
+    },
+    {
+      "feature": "lix",
+      "classes": 2,
+      "methods": 4,
+      "network_candidates": 0
+    },
+    {
+      "feature": "lixclient",
+      "classes": 63,
+      "methods": 218,
+      "network_candidates": 8
+    },
+    {
+      "feature": "lmdb",
+      "classes": 39,
+      "methods": 236,
+      "network_candidates": 0
+    },
+    {
+      "feature": "logger",
+      "classes": 13,
+      "methods": 54,
+      "network_candidates": 0
+    },
+    {
+      "feature": "marketplaces",
+      "classes": 824,
+      "methods": 3319,
+      "network_candidates": 75
+    },
+    {
+      "feature": "media",
+      "classes": 1740,
+      "methods": 7082,
+      "network_candidates": 136
+    },
+    {
+      "feature": "mercado",
+      "classes": 92,
+      "methods": 555,
+      "network_candidates": 0
+    },
+    {
+      "feature": "messaging",
+      "classes": 2000,
+      "methods": 7506,
+      "network_candidates": 152
+    },
+    {
+      "feature": "messenger",
+      "classes": 639,
+      "methods": 2241,
+      "network_candidates": 36
+    },
+    {
+      "feature": "mocks",
+      "classes": 6,
+      "methods": 14,
+      "network_candidates": 3
+    },
+    {
+      "feature": "monitoring",
+      "classes": 6,
+      "methods": 22,
+      "network_candidates": 0
+    },
+    {
+      "feature": "mynetwork",
+      "classes": 807,
+      "methods": 3134,
+      "network_candidates": 107
+    },
+    {
+      "feature": "nav",
+      "classes": 1,
+      "methods": 2,
+      "network_candidates": 2
+    },
+    {
+      "feature": "networking",
+      "classes": 154,
+      "methods": 650,
+      "network_candidates": 108
+    },
+    {
+      "feature": "news",
+      "classes": 151,
+      "methods": 589,
+      "network_candidates": 17
+    },
+    {
+      "feature": "notifications",
+      "classes": 478,
+      "methods": 1747,
+      "network_candidates": 59
+    },
+    {
+      "feature": "onboarding",
+      "classes": 191,
+      "methods": 994,
+      "network_candidates": 7
+    },
+    {
+      "feature": "opentelemetry",
+      "classes": 26,
+      "methods": 67,
+      "network_candidates": 1
+    },
+    {
+      "feature": "otel",
+      "classes": 1,
+      "methods": 2,
+      "network_candidates": 0
+    },
+    {
+      "feature": "pageload",
+      "classes": 2,
+      "methods": 4,
+      "network_candidates": 0
+    },
+    {
+      "feature": "pages",
+      "classes": 2258,
+      "methods": 8905,
+      "network_candidates": 284
+    },
+    {
+      "feature": "payments",
+      "classes": 12,
+      "methods": 34,
+      "network_candidates": 0
+    },
+    {
+      "feature": "paymentscheckout",
+      "classes": 1,
+      "methods": 3,
+      "network_candidates": 0
+    },
+    {
+      "feature": "paymentslibrary",
+      "classes": 69,
+      "methods": 237,
+      "network_candidates": 2
+    },
+    {
+      "feature": "pca",
+      "classes": 76,
+      "methods": 284,
+      "network_candidates": 0
+    },
+    {
+      "feature": "pegasus",
+      "classes": 11857,
+      "methods": 55709,
+      "network_candidates": 4
+    },
+    {
+      "feature": "pem",
+      "classes": 18,
+      "methods": 58,
+      "network_candidates": 19
+    },
+    {
+      "feature": "pemberly",
+      "classes": 90,
+      "methods": 443,
+      "network_candidates": 0
+    },
+    {
+      "feature": "perf",
+      "classes": 61,
+      "methods": 264,
+      "network_candidates": 0
+    },
+    {
+      "feature": "playground",
+      "classes": 2,
+      "methods": 8,
+      "network_candidates": 0
+    },
+    {
+      "feature": "premium",
+      "classes": 2127,
+      "methods": 8800,
+      "network_candidates": 134
+    },
+    {
+      "feature": "presencesettings",
+      "classes": 1,
+      "methods": 1,
+      "network_candidates": 0
+    },
+    {
+      "feature": "profile",
+      "classes": 2400,
+      "methods": 9608,
+      "network_candidates": 281
+    },
+    {
+      "feature": "promo",
+      "classes": 37,
+      "methods": 141,
+      "network_candidates": 8
+    },
+    {
+      "feature": "props",
+      "classes": 58,
+      "methods": 223,
+      "network_candidates": 44
+    },
+    {
+      "feature": "protobuf",
+      "classes": 2338,
+      "methods": 63085,
+      "network_candidates": 3
+    },
+    {
+      "feature": "publishing",
+      "classes": 409,
+      "methods": 1642,
+      "network_candidates": 31
+    },
+    {
+      "feature": "qrcode",
+      "classes": 32,
+      "methods": 144,
+      "network_candidates": 2
+    },
+    {
+      "feature": "realtime",
+      "classes": 79,
+      "methods": 275,
+      "network_candidates": 12
+    },
+    {
+      "feature": "resourceusage",
+      "classes": 1,
+      "methods": 2,
+      "network_candidates": 0
+    },
+    {
+      "feature": "restli",
+      "classes": 3,
+      "methods": 14,
+      "network_candidates": 0
+    },
+    {
+      "feature": "revenue",
+      "classes": 182,
+      "methods": 643,
+      "network_candidates": 19
+    },
+    {
+      "feature": "richmediaviewer",
+      "classes": 2,
+      "methods": 15,
+      "network_candidates": 0
+    },
+    {
+      "feature": "rumclient",
+      "classes": 17,
+      "methods": 99,
+      "network_candidates": 6
+    },
+    {
+      "feature": "rumtrack",
+      "classes": 18,
+      "methods": 78,
+      "network_candidates": 0
+    },
+    {
+      "feature": "salesnavigator",
+      "classes": 7,
+      "methods": 24,
+      "network_candidates": 0
+    },
+    {
+      "feature": "sdui",
+      "classes": 1171,
+      "methods": 4908,
+      "network_candidates": 11
+    },
+    {
+      "feature": "search",
+      "classes": 681,
+      "methods": 2825,
+      "network_candidates": 60
+    },
+    {
+      "feature": "security",
+      "classes": 2,
+      "methods": 7,
+      "network_candidates": 0
+    },
+    {
+      "feature": "segment",
+      "classes": 19,
+      "methods": 57,
+      "network_candidates": 1
+    },
+    {
+      "feature": "semaphore",
+      "classes": 178,
+      "methods": 677,
+      "network_candidates": 11
+    },
+    {
+      "feature": "sensors",
+      "classes": 1,
+      "methods": 7,
+      "network_candidates": 0
+    },
+    {
+      "feature": "settings",
+      "classes": 105,
+      "methods": 456,
+      "network_candidates": 19
+    },
+    {
+      "feature": "shaky",
+      "classes": 72,
+      "methods": 321,
+      "network_candidates": 1
+    },
+    {
+      "feature": "shared",
+      "classes": 6,
+      "methods": 13,
+      "network_candidates": 0
+    },
+    {
+      "feature": "sharing",
+      "classes": 632,
+      "methods": 2400,
+      "network_candidates": 51
+    },
+    {
+      "feature": "skills",
+      "classes": 121,
+      "methods": 673,
+      "network_candidates": 2
+    },
+    {
+      "feature": "spyglass",
+      "classes": 26,
+      "methods": 132,
+      "network_candidates": 1
+    },
+    {
+      "feature": "symbols",
+      "classes": 113,
+      "methods": 230,
+      "network_candidates": 18
+    },
+    {
+      "feature": "time",
+      "classes": 3,
+      "methods": 12,
+      "network_candidates": 0
+    },
+    {
+      "feature": "tos",
+      "classes": 10,
+      "methods": 20,
+      "network_candidates": 2
+    },
+    {
+      "feature": "tourguide",
+      "classes": 2,
+      "methods": 8,
+      "network_candidates": 0
+    },
+    {
+      "feature": "tracer",
+      "classes": 10,
+      "methods": 24,
+      "network_candidates": 3
+    },
+    {
+      "feature": "tracking",
+      "classes": 138,
+      "methods": 3088,
+      "network_candidates": 9
+    },
+    {
+      "feature": "trust",
+      "classes": 147,
+      "methods": 545,
+      "network_candidates": 8
+    },
+    {
+      "feature": "typeahead",
+      "classes": 162,
+      "methods": 646,
+      "network_candidates": 38
+    },
+    {
+      "feature": "uaparser",
+      "classes": 1,
+      "methods": 4,
+      "network_candidates": 0
+    },
+    {
+      "feature": "uimonitor",
+      "classes": 25,
+      "methods": 70,
+      "network_candidates": 0
+    },
+    {
+      "feature": "upload",
+      "classes": 86,
+      "methods": 266,
+      "network_candidates": 19
+    },
+    {
+      "feature": "urls",
+      "classes": 43,
+      "methods": 158,
+      "network_candidates": 10
+    },
+    {
+      "feature": "util",
+      "classes": 1,
+      "methods": 2,
+      "network_candidates": 1
+    },
+    {
+      "feature": "verification",
+      "classes": 134,
+      "methods": 453,
+      "network_candidates": 11
+    },
+    {
+      "feature": "video",
+      "classes": 168,
+      "methods": 1255,
+      "network_candidates": 3
+    },
+    {
+      "feature": "view",
+      "classes": 11,
+      "methods": 74,
+      "network_candidates": 3
+    },
+    {
+      "feature": "webrouter",
+      "classes": 34,
+      "methods": 149,
+      "network_candidates": 5
+    },
+    {
+      "feature": "workshop",
+      "classes": 2,
+      "methods": 15,
+      "network_candidates": 0
+    },
+    {
+      "feature": "xmsg",
+      "classes": 265,
+      "methods": 1318,
+      "network_candidates": 1
+    }
+  ],
+  "native_libraries": [
+    {
+      "apk": "01-split_config.arm64_v8a.apk",
+      "path": "lib/arm64-v8a/libBitmapUtils.so",
+      "sha256": "fcca827cde206868a3e8c6cb90c4bf8d4fd7d21731fbdebdf430ce40bdf24ffc",
+      "bytes": 4136
+    },
+    {
+      "apk": "01-split_config.arm64_v8a.apk",
+      "path": "lib/arm64-v8a/libLMDBAndroid.so",
+      "sha256": "d15ba22fdfadbd36ec7a310e2eef2b738fed559626ed6555d9238ba89298adf5",
+      "bytes": 91056
+    },
+    {
+      "apk": "01-split_config.arm64_v8a.apk",
+      "path": "lib/arm64-v8a/libandroidx.graphics.path.so",
+      "sha256": "41e9a793c43a0f4fddb19e33f346bace464f30f888ba7b9eaf96294ea115bfb6",
+      "bytes": 10096
+    },
+    {
+      "apk": "01-split_config.arm64_v8a.apk",
+      "path": "lib/arm64-v8a/libanrDetector.so",
+      "sha256": "d48c70b792b57780f896fad30d0724b96422b971fcc33ae2e80550ac2abba5dc",
+      "bytes": 9704
+    },
+    {
+      "apk": "01-split_config.arm64_v8a.apk",
+      "path": "lib/arm64-v8a/libcronet.151.0.7922.47.so",
+      "sha256": "da7a6ecd12da5cb5e3e897a10a1ab27aa892637dd4dd795d3e12809ca5c29204",
+      "bytes": 7147648
+    },
+    {
+      "apk": "01-split_config.arm64_v8a.apk",
+      "path": "lib/arm64-v8a/libdatastore_shared_counter.so",
+      "sha256": "178f89a2c6c9234ddf980dd4cd1f3616186a46b2b932aafa6707abd04c5fd76a",
+      "bytes": 7784
+    },
+    {
+      "apk": "01-split_config.arm64_v8a.apk",
+      "path": "lib/arm64-v8a/libimage_processing_util_jni.so",
+      "sha256": "0292b063fafccf734472cbb59588e756c2dbca907c72021ba6fbf126385508a2",
+      "bytes": 32528
+    },
+    {
+      "apk": "01-split_config.arm64_v8a.apk",
+      "path": "lib/arm64-v8a/liblitr-jni.so",
+      "sha256": "0dfed63c152f36aa190068e327a8262d2382d8efb8ae2965e4324187b9c71d2d",
+      "bytes": 253704
+    },
+    {
+      "apk": "01-split_config.arm64_v8a.apk",
+      "path": "lib/arm64-v8a/libndkCrashReporter.so",
+      "sha256": "7c94dae178e579e05babc6e18a0e4c72fa5543a58577b3638946cb8ec69425f4",
+      "bytes": 385032
+    },
+    {
+      "apk": "01-split_config.arm64_v8a.apk",
+      "path": "lib/arm64-v8a/librusage_jni.so",
+      "sha256": "47332123b1a67d0643a614b1302121267fe4b71ab71af6e786f3f58f80cfd902",
+      "bytes": 4232
+    },
+    {
+      "apk": "01-split_config.arm64_v8a.apk",
+      "path": "lib/arm64-v8a/libsurface_util_jni.so",
+      "sha256": "a5c9d1928ea92ec7a94dff8cf666e7739cd734198b9f0ae1d4e28ea3c86516ba",
+      "bytes": 4896
+    }
+  ],
+  "limitations": [
+    "A method inventory is not an endpoint inventory.",
+    "Network candidates use request-builder call sites and protocol literals; not all are callable endpoints.",
+    "Register traces are local, branch-sensitive evidence and do not substitute for interprocedural data-flow or runtime validation.",
+    "DEX type declarations do not determine JSON field requiredness or server permissions.",
+    "Native exported symbols do not recover stripped native implementations or dynamically loaded code.",
+    "No authenticated LinkedIn requests are performed by this extractor."
+  ]
+}

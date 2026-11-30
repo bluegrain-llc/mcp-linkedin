@@ -1,0 +1,93 @@
+{
+  "feature": "appactivations",
+  "methods": [
+    {
+      "id": "37a3bd8f02db3ed9",
+      "signature": "Lcom/linkedin/android/appactivations/AppIconUpdatePeriodicWork;->doWork()Landroidx/work/ListenableWorker$Result;",
+      "owner": "Lcom/linkedin/android/appactivations/AppIconUpdatePeriodicWork;",
+      "name": "doWork",
+      "dex": "classes.dex",
+      "parameters": [],
+      "return_type": "androidx.work.ListenableWorker$Result",
+      "routes": [],
+      "query_ids": [
+        "voyagerOnboardingDashDynamicAppIcon.3efaddda9a0c4bb80823cda4f24e9cae"
+      ],
+      "variables": [],
+      "response_fields": [
+        "onboardingDashDynamicAppIcon"
+      ],
+      "model_types": [
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/onboarding/appactivations/DynamicAppIconInfo;"
+      ],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 254,
+          "target": "Lcom/linkedin/android/infra/graphql/BaseGraphQLClient;->generateRequestBuilder(Lcom/linkedin/graphql/client/Query;)Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/infra/appactivations/AppIconUpdateManagerRepository;->infraGraphQLClient Lcom/linkedin/android/infra/graphql/InfraGraphQLClient;"
+            },
+            {
+              "new": "Lcom/linkedin/graphql/client/Query;",
+              "expr": "new:Lcom/linkedin/graphql/client/Query;.setQueryName(InfraDynamicAppIcon)",
+              "constructor_arguments": []
+            }
+          ]
+        },
+        {
+          "offset": 272,
+          "target": "Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;->withToplevelField(Ljava/lang/String; Lcom/linkedin/data/lite/DataTemplateBuilder;)V",
+          "arguments": [
+            {
+              "expr": "generateRequestBuilder(field:Lcom/linkedin/android/infra/appactivations/AppIconUpdateManagerRepository;->infraGraphQLClient Lcom/linkedin/android/infra/graphql/InfraGraphQLClient;,new:Lcom/linkedin/graphql/client/Query;.setQueryName(InfraDynamicAppIcon))",
+              "result_of": "Lcom/linkedin/android/infra/graphql/BaseGraphQLClient;->generateRequestBuilder(Lcom/linkedin/graphql/client/Query;)Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;"
+            },
+            "onboardingDashDynamicAppIcon",
+            {
+              "expr": "field:Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/onboarding/appactivations/DynamicAppIconInfo;->BUILDER Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/onboarding/appactivations/DynamicAppIconInfoBuilder;"
+            }
+          ]
+        },
+        {
+          "offset": 314,
+          "target": "Lcom/linkedin/android/infra/metrics/PemReporterUtil;->attachToRequestBuilder(Lcom/linkedin/android/datamanager/DataRequest$Builder; Lcom/linkedin/android/pem/PemTracker; Ljava/util/Set; Lcom/linkedin/android/tracking/v2/event/PageInstance; Ljava/util/List;)V",
+          "arguments": [
+            {
+              "expr": "generateRequestBuilder(field:Lcom/linkedin/android/infra/appactivations/AppIconUpdateManagerRepository;->infraGraphQLClient Lcom/linkedin/android/infra/graphql/InfraGraphQLClient;,new:Lcom/linkedin/graphql/client/Query;.setQueryName(InfraDynamicAppIcon))",
+              "result_of": "Lcom/linkedin/android/infra/graphql/BaseGraphQLClient;->generateRequestBuilder(Lcom/linkedin/graphql/client/Query;)Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/infra/appactivations/AppIconUpdateManagerRepository;->pemTracker Lcom/linkedin/android/pem/PemTracker;"
+            },
+            {
+              "expr": "singleton(getPemMetadata(15))",
+              "result_of": "Ljava/util/Collections;->singleton(Ljava/lang/Object;)Ljava/util/Set;"
+            },
+            {
+              "expr": "getCurrentPageInstance(register:v3)",
+              "result_of": "Lcom/linkedin/android/litrackinglib/metric/Tracker;->getCurrentPageInstance()Lcom/linkedin/android/tracking/v2/event/PageInstance;"
+            },
+            0
+          ]
+        },
+        {
+          "offset": 320,
+          "target": "Lcom/linkedin/android/infra/data/FlagshipDataManager;->submit(Lcom/linkedin/android/datamanager/DataRequest$Builder;)V",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/infra/appactivations/AppIconUpdateManagerRepository;->flagshipDataManager Lcom/linkedin/android/infra/data/FlagshipDataManager;"
+            },
+            {
+              "expr": "generateRequestBuilder(field:Lcom/linkedin/android/infra/appactivations/AppIconUpdateManagerRepository;->infraGraphQLClient Lcom/linkedin/android/infra/graphql/InfraGraphQLClient;,new:Lcom/linkedin/graphql/client/Query;.setQueryName(InfraDynamicAppIcon))",
+              "result_of": "Lcom/linkedin/android/infra/graphql/BaseGraphQLClient;->generateRequestBuilder(Lcom/linkedin/graphql/client/Query;)Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    }
+  ]
+}

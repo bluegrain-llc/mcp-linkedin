@@ -1,0 +1,475 @@
+{
+  "feature": "bionic",
+  "methods": [
+    {
+      "id": "67f84179216fd50d",
+      "signature": "Lcom/linkedin/bionic/messaging/impl/BionicMessagingRealtimeManagerImpl$subscribe$1;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;",
+      "owner": "Lcom/linkedin/bionic/messaging/impl/BionicMessagingRealtimeManagerImpl$subscribe$1;",
+      "name": "invokeSuspend",
+      "dex": "classes5.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Ljava/lang/Object;",
+          "type": "java.lang.Object"
+        }
+      ],
+      "return_type": "java.lang.Object",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [
+        "Lcom/linkedin/android/pegasus/gen/graphql/GraphQLResultResponseBuilder;"
+      ],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "9d01f41f35234c7d",
+      "signature": "Lcom/linkedin/bionic/messaging/impl/BionicMessagingRealtimeManagerImpl;->emitEvent$bionic_messaging_sdk_api_impl(Lcom/linkedin/android/bionic/messaging/models/BionicUseCase;Lcom/linkedin/android/bionic/messaging/models/RealtimeTopic;Lcom/linkedin/android/realtime/internal/RealTimeOnlineManager$4;Lkotlin/jvm/functions/Function1;Lkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;",
+      "owner": "Lcom/linkedin/bionic/messaging/impl/BionicMessagingRealtimeManagerImpl;",
+      "name": "emitEvent$bionic_messaging_sdk_api_impl",
+      "dex": "classes7.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/bionic/messaging/models/BionicUseCase;",
+          "type": "com.linkedin.android.bionic.messaging.models.BionicUseCase"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Lcom/linkedin/android/bionic/messaging/models/RealtimeTopic;",
+          "type": "com.linkedin.android.bionic.messaging.models.RealtimeTopic"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "Lcom/linkedin/android/realtime/internal/RealTimeOnlineManager$4;",
+          "type": "com.linkedin.android.realtime.internal.RealTimeOnlineManager$4"
+        },
+        {
+          "name": "arg3",
+          "jvm_type": "Lkotlin/jvm/functions/Function1;",
+          "type": "kotlin.jvm.functions.Function1"
+        },
+        {
+          "name": "arg4",
+          "jvm_type": "Lkotlin/coroutines/jvm/internal/ContinuationImpl;",
+          "type": "kotlin.coroutines.jvm.internal.ContinuationImpl"
+        }
+      ],
+      "return_type": "java.lang.Object",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [
+        "Lcom/linkedin/android/pegasus/gen/graphql/GraphQLResultResponse;"
+      ],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 284,
+          "target": "Lcom/linkedin/android/architecture/data/Resource$Companion;->error(Ljava/lang/Throwable; Lcom/linkedin/android/architecture/data/RequestMetadata;)Lcom/linkedin/android/architecture/data/Resource$Error;",
+          "arguments": [
+            {
+              "expr": "register:v5"
+            },
+            {
+              "expr": "register:v5"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "bd34b50f11efc796",
+      "signature": "Lcom/linkedin/bionic/messaging/impl/BionicMessagingRealtimeManagerImpl;->requestJWTAndSubscribe$bionic_messaging_sdk_api_impl(Lcom/linkedin/android/guide/bionic/GuideBionicMailboxProvider;Lcom/google/firebase/messaging/GmsRpc;Ljava/util/List;Lkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;",
+      "owner": "Lcom/linkedin/bionic/messaging/impl/BionicMessagingRealtimeManagerImpl;",
+      "name": "requestJWTAndSubscribe$bionic_messaging_sdk_api_impl",
+      "dex": "classes7.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/guide/bionic/GuideBionicMailboxProvider;",
+          "type": "com.linkedin.android.guide.bionic.GuideBionicMailboxProvider"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Lcom/google/firebase/messaging/GmsRpc;",
+          "type": "com.google.firebase.messaging.GmsRpc"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "Ljava/util/List;",
+          "type": "java.util.List"
+        },
+        {
+          "name": "arg3",
+          "jvm_type": "Lkotlin/coroutines/jvm/internal/ContinuationImpl;",
+          "type": "kotlin.coroutines.jvm.internal.ContinuationImpl"
+        }
+      ],
+      "return_type": "java.lang.Object",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [
+        "Lcom/linkedin/android/bionic/messaging/models/RealtimeBroadcastTopic;",
+        "Lcom/linkedin/android/pegasus/gen/realtimefrontend/GraphQLQueryParams$Builder;",
+        "Lcom/linkedin/android/realtime/api/model/RealTimeTopic;"
+      ],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "aeaef29996220a2d",
+      "signature": "Lcom/linkedin/bionic/messaging/local/utils/TemplateSerializationUtils;-><clinit>()V",
+      "owner": "Lcom/linkedin/bionic/messaging/local/utils/TemplateSerializationUtils;",
+      "name": "<clinit>",
+      "dex": "classes6.dex",
+      "parameters": [],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "dc9989271bd419c3",
+      "signature": "Lcom/linkedin/bionic/messaging/repository/BionicMessagingMessageRepositoryImpl$saveMessages$2;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;",
+      "owner": "Lcom/linkedin/bionic/messaging/repository/BionicMessagingMessageRepositoryImpl$saveMessages$2;",
+      "name": "invokeSuspend",
+      "dex": "classes5.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Ljava/lang/Object;",
+          "type": "java.lang.Object"
+        }
+      ],
+      "return_type": "java.lang.Object",
+      "routes": [],
+      "query_ids": [
+        "voyagerMessagingDashMessengerConversations.65296535474ccd714fa5df07972b69a4",
+        "voyagerMessagingDashMessengerMessages.24570c83ba4719dcebf3daa0f2fe7960"
+      ],
+      "variables": [
+        {
+          "name": "conversationUrn",
+          "binding": {
+            "expr": "toString(register:v13)",
+            "result_of": "Lcom/linkedin/android/pegasus/gen/common/Urn;->toString()Ljava/lang/String;"
+          },
+          "requiredness": "not established",
+          "offset": 1488
+        },
+        {
+          "name": "mailboxUrn",
+          "binding": {
+            "expr": "toString(register:v13)",
+            "result_of": "Lcom/linkedin/android/pegasus/gen/common/Urn;->toString()Ljava/lang/String;"
+          },
+          "requiredness": "not established",
+          "offset": 1978
+        }
+      ],
+      "response_fields": [],
+      "model_types": [
+        "Lcom/linkedin/android/messenger/data/model/ConversationItem;",
+        "Lcom/linkedin/android/pegasus/gen/collection/CollectionTemplate;",
+        "Lcom/linkedin/android/pegasus/gen/collection/CollectionTemplateBuilder;",
+        "Lcom/linkedin/android/pegasus/gen/messenger/Conversation;",
+        "Lcom/linkedin/android/pegasus/gen/messenger/ConversationCursorMetadata;",
+        "Lcom/linkedin/android/pegasus/gen/messenger/Message;",
+        "Lcom/linkedin/android/pegasus/gen/messenger/SyncMetadata;",
+        "Lcom/linkedin/bionic/messaging/local/room/models/BionicConversationData;"
+      ],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 1488,
+          "target": "Lcom/linkedin/graphql/client/Query;->setVariable(Ljava/lang/Object; Ljava/lang/String;)V",
+          "arguments": [
+            {
+              "expr": "m(field:Lcom/linkedin/android/messenger/data/networking/impl/MessageReadNetworkStoreImpl;->graphQLClient Lcom/linkedin/android/messenger/data/graphql/MessengerGraphQLClient;,voyagerMessagingDashMessengerMessages.24570c83ba4719dcebf3daa0f2fe7960,SyncMessages)",
+              "result_of": "Lcom/linkedin/android/news/StorylineType$EnumUnboxingLocalUtility;->m(Lcom/linkedin/android/messenger/data/graphql/MessengerGraphQLClient; Ljava/lang/String; Ljava/lang/String;)Lcom/linkedin/graphql/client/Query;"
+            },
+            {
+              "expr": "toString(register:v13)",
+              "result_of": "Lcom/linkedin/android/pegasus/gen/common/Urn;->toString()Ljava/lang/String;"
+            },
+            "conversationUrn"
+          ]
+        },
+        {
+          "offset": 1498,
+          "target": "Lcom/linkedin/graphql/client/Query;->setVariable(Ljava/lang/Object; Ljava/lang/String;)V",
+          "arguments": [
+            {
+              "expr": "register:v10"
+            },
+            {
+              "expr": "register:v12"
+            },
+            {
+              "expr": "register:v4"
+            }
+          ]
+        },
+        {
+          "offset": 1504,
+          "target": "Lcom/linkedin/android/infra/graphql/BaseGraphQLClient;->generateRequestBuilder(Lcom/linkedin/graphql/client/Query;)Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;",
+          "arguments": [
+            {
+              "expr": "register:v14"
+            },
+            {
+              "expr": "register:v10"
+            }
+          ]
+        },
+        {
+          "offset": 1534,
+          "target": "Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;->withToplevelField(Ljava/lang/String; Lcom/linkedin/data/lite/DataTemplateBuilder;)V",
+          "arguments": [
+            {
+              "expr": "generateRequestBuilder(register:v14,register:v10)",
+              "result_of": "Lcom/linkedin/android/infra/graphql/BaseGraphQLClient;->generateRequestBuilder(Lcom/linkedin/graphql/client/Query;)Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;"
+            },
+            {
+              "expr": "register:v7"
+            },
+            {
+              "new": "Lcom/linkedin/android/pegasus/gen/collection/CollectionTemplateBuilder;",
+              "expr": "new:Lcom/linkedin/android/pegasus/gen/collection/CollectionTemplateBuilder;",
+              "constructor_arguments": [
+                {
+                  "expr": "field:Lcom/linkedin/android/pegasus/gen/messenger/Message;->BUILDER Lcom/linkedin/android/pegasus/gen/messenger/MessageBuilder;"
+                },
+                {
+                  "expr": "field:Lcom/linkedin/android/pegasus/gen/messenger/SyncMetadata;->BUILDER Lcom/linkedin/android/pegasus/gen/messenger/SyncMetadataBuilder;"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "offset": 1560,
+          "target": "Lcom/linkedin/android/messenger/data/networking/infra/MessengerCoroutineApiClientImpl;->newGraphQLRequestConfig$default(Lcom/linkedin/android/messenger/data/networking/infra/MessengerCoroutineApiClientImpl; Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder; Ljava/lang/String; Landroidx/collection/ArrayMap; I)Lcom/linkedin/android/datamanager/GraphQLRequestConfig;",
+          "arguments": [
+            {
+              "expr": "register:v6"
+            },
+            {
+              "expr": "generateRequestBuilder(register:v14,register:v10)",
+              "result_of": "Lcom/linkedin/android/infra/graphql/BaseGraphQLClient;->generateRequestBuilder(Lcom/linkedin/graphql/client/Query;)Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;"
+            },
+            {
+              "expr": "register:v20"
+            },
+            {
+              "expr": "getCustomHeaders(register:v9,register:v11)",
+              "result_of": "Lcom/linkedin/android/messenger/data/tracking/TrackingManagerImpl;->getCustomHeaders(Lcom/linkedin/android/tracking/v2/event/PageInstance;)Landroidx/collection/ArrayMap;"
+            },
+            248
+          ]
+        },
+        {
+          "offset": 1588,
+          "target": "Lcom/google/android/gms/internal/mlkit_vision_subject_segmentation/zzpx;->addPemTracking(Lcom/linkedin/android/datamanager/GraphQLRequestConfig; Lcom/linkedin/android/messenger/data/tracking/TrackingManagerImpl; Lcom/linkedin/android/messenger/data/model/PemAvailabilityTrackingType; Lcom/linkedin/android/tracking/v2/event/PageInstance;)Lcom/linkedin/android/datamanager/GraphQLRequestConfig;",
+          "arguments": [
+            {
+              "expr": "register:v4"
+            },
+            {
+              "expr": "register:v9"
+            },
+            {
+              "expr": "register:v5"
+            },
+            {
+              "expr": "register:v11"
+            }
+          ]
+        },
+        {
+          "offset": 1602,
+          "target": "Lcom/linkedin/android/messenger/data/networking/infra/MessengerCoroutineApiClientImpl;->submit(Lcom/linkedin/android/datamanager/RequestConfig; Lkotlin/coroutines/Continuation;)Ljava/lang/Object;",
+          "arguments": [
+            {
+              "expr": "register:v6"
+            },
+            {
+              "expr": "addPemTracking(register:v4,register:v9,register:v5,register:v11)",
+              "result_of": "Lcom/google/android/gms/internal/mlkit_vision_subject_segmentation/zzpx;->addPemTracking(Lcom/linkedin/android/datamanager/GraphQLRequestConfig; Lcom/linkedin/android/messenger/data/tracking/TrackingManagerImpl; Lcom/linkedin/android/messenger/data/model/PemAvailabilityTrackingType; Lcom/linkedin/android/tracking/v2/event/PageInstance;)Lcom/linkedin/android/datamanager/GraphQLRequestConfig;"
+            },
+            {
+              "expr": "register:v0"
+            }
+          ]
+        },
+        {
+          "offset": 1978,
+          "target": "Lcom/linkedin/graphql/client/Query;->setVariable(Ljava/lang/Object; Ljava/lang/String;)V",
+          "arguments": [
+            {
+              "expr": "m(field:Lcom/linkedin/android/messenger/data/networking/impl/ConversationReadNetworkStoreImpl;->graphQLClient Lcom/linkedin/android/messenger/data/graphql/MessengerGraphQLClient;,voyagerMessagingDashMessengerConversations.65296535474ccd714fa5df07972b69a4,SyncConversationsWithLastMessage)",
+              "result_of": "Lcom/linkedin/android/news/StorylineType$EnumUnboxingLocalUtility;->m(Lcom/linkedin/android/messenger/data/graphql/MessengerGraphQLClient; Ljava/lang/String; Ljava/lang/String;)Lcom/linkedin/graphql/client/Query;"
+            },
+            {
+              "expr": "toString(register:v13)",
+              "result_of": "Lcom/linkedin/android/pegasus/gen/common/Urn;->toString()Ljava/lang/String;"
+            },
+            "mailboxUrn"
+          ]
+        },
+        {
+          "offset": 1988,
+          "target": "Lcom/linkedin/graphql/client/Query;->setVariable(Ljava/lang/Object; Ljava/lang/String;)V",
+          "arguments": [
+            {
+              "expr": "register:v14"
+            },
+            {
+              "expr": "register:v12"
+            },
+            {
+              "expr": "register:v4"
+            }
+          ]
+        },
+        {
+          "offset": 1994,
+          "target": "Lcom/linkedin/android/infra/graphql/BaseGraphQLClient;->generateRequestBuilder(Lcom/linkedin/graphql/client/Query;)Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;",
+          "arguments": [
+            {
+              "expr": "register:v9"
+            },
+            {
+              "expr": "register:v14"
+            }
+          ]
+        },
+        {
+          "offset": 2024,
+          "target": "Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;->withToplevelField(Ljava/lang/String; Lcom/linkedin/data/lite/DataTemplateBuilder;)V",
+          "arguments": [
+            {
+              "expr": "generateRequestBuilder(register:v9,register:v14)",
+              "result_of": "Lcom/linkedin/android/infra/graphql/BaseGraphQLClient;->generateRequestBuilder(Lcom/linkedin/graphql/client/Query;)Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;"
+            },
+            {
+              "expr": "register:v7"
+            },
+            {
+              "new": "Lcom/linkedin/android/pegasus/gen/collection/CollectionTemplateBuilder;",
+              "expr": "new:Lcom/linkedin/android/pegasus/gen/collection/CollectionTemplateBuilder;",
+              "constructor_arguments": [
+                {
+                  "expr": "field:Lcom/linkedin/android/pegasus/gen/messenger/Conversation;->BUILDER Lcom/linkedin/android/pegasus/gen/messenger/ConversationBuilder;"
+                },
+                {
+                  "expr": "field:Lcom/linkedin/android/pegasus/gen/messenger/SyncMetadata;->BUILDER Lcom/linkedin/android/pegasus/gen/messenger/SyncMetadataBuilder;"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "offset": 2050,
+          "target": "Lcom/linkedin/android/messenger/data/networking/infra/MessengerCoroutineApiClientImpl;->newGraphQLRequestConfig$default(Lcom/linkedin/android/messenger/data/networking/infra/MessengerCoroutineApiClientImpl; Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder; Ljava/lang/String; Landroidx/collection/ArrayMap; I)Lcom/linkedin/android/datamanager/GraphQLRequestConfig;",
+          "arguments": [
+            {
+              "expr": "register:v6"
+            },
+            {
+              "expr": "generateRequestBuilder(register:v9,register:v14)",
+              "result_of": "Lcom/linkedin/android/infra/graphql/BaseGraphQLClient;->generateRequestBuilder(Lcom/linkedin/graphql/client/Query;)Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;"
+            },
+            {
+              "expr": "register:v20"
+            },
+            {
+              "expr": "getCustomHeaders(register:v8,register:v11)",
+              "result_of": "Lcom/linkedin/android/messenger/data/tracking/TrackingManagerImpl;->getCustomHeaders(Lcom/linkedin/android/tracking/v2/event/PageInstance;)Landroidx/collection/ArrayMap;"
+            },
+            248
+          ]
+        },
+        {
+          "offset": 2078,
+          "target": "Lcom/google/android/gms/internal/mlkit_vision_subject_segmentation/zzpx;->addPemTracking(Lcom/linkedin/android/datamanager/GraphQLRequestConfig; Lcom/linkedin/android/messenger/data/tracking/TrackingManagerImpl; Lcom/linkedin/android/messenger/data/model/PemAvailabilityTrackingType; Lcom/linkedin/android/tracking/v2/event/PageInstance;)Lcom/linkedin/android/datamanager/GraphQLRequestConfig;",
+          "arguments": [
+            {
+              "expr": "register:v4"
+            },
+            {
+              "expr": "register:v8"
+            },
+            {
+              "expr": "register:v5"
+            },
+            {
+              "expr": "register:v11"
+            }
+          ]
+        },
+        {
+          "offset": 2092,
+          "target": "Lcom/linkedin/android/messenger/data/networking/infra/MessengerCoroutineApiClientImpl;->submit(Lcom/linkedin/android/datamanager/RequestConfig; Lkotlin/coroutines/Continuation;)Ljava/lang/Object;",
+          "arguments": [
+            {
+              "expr": "register:v6"
+            },
+            {
+              "expr": "addPemTracking(register:v4,register:v8,register:v5,register:v11)",
+              "result_of": "Lcom/google/android/gms/internal/mlkit_vision_subject_segmentation/zzpx;->addPemTracking(Lcom/linkedin/android/datamanager/GraphQLRequestConfig; Lcom/linkedin/android/messenger/data/tracking/TrackingManagerImpl; Lcom/linkedin/android/messenger/data/model/PemAvailabilityTrackingType; Lcom/linkedin/android/tracking/v2/event/PageInstance;)Lcom/linkedin/android/datamanager/GraphQLRequestConfig;"
+            },
+            {
+              "expr": "register:v0"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "ebf4b3150c09dcb0",
+      "signature": "Lcom/linkedin/bionic/messaging/utils/ResourceMapperExtensionKt;->mapError(Lcom/linkedin/android/graphqldatamanager/GraphQLResponse;)Lcom/linkedin/android/architecture/data/Resource$Error;",
+      "owner": "Lcom/linkedin/bionic/messaging/utils/ResourceMapperExtensionKt;",
+      "name": "mapError",
+      "dex": "classes2.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/graphqldatamanager/GraphQLResponse;",
+          "type": "com.linkedin.android.graphqldatamanager.GraphQLResponse"
+        }
+      ],
+      "return_type": "com.linkedin.android.architecture.data.Resource$Error",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+[
+  {
+    "file": "00-base.apk",
+    "sha256": "392506632957f74bc68c7491925d0a461979cb2154621d52b18c56ae5d2bee54",
+    "verified_schemes": [
+      "v3 scheme (APK Signature Scheme v3)"
+    ],
+    "signer_sha256": [
+      "3b6a403ca91d56ab854517720203176640816d3f923f92cca16138f5cc3d0727"
+    ],
+    "source_stamp_certificate_sha256": [
+      "3257d599a49d2c961a471ca9843f59d341a405884583fc087df4237b733bbd6d"
+    ]
+  },
+  {
+    "file": "01-split_config.arm64_v8a.apk",
+    "sha256": "378497ce9a07d6a542133709b97717901c848b4260d90b75e6ddd297c006f83e",
+    "verified_schemes": [
+      "v3 scheme (APK Signature Scheme v3)"
+    ],
+    "signer_sha256": [
+      "3b6a403ca91d56ab854517720203176640816d3f923f92cca16138f5cc3d0727"
+    ],
+    "source_stamp_certificate_sha256": [
+      "3257d599a49d2c961a471ca9843f59d341a405884583fc087df4237b733bbd6d"
+    ]
+  },
+  {
+    "file": "02-split_config.en.apk",
+    "sha256": "612f6998a93fa94c525a44126fb76a38fccc25e9a740df1820d6068fe24e4364",
+    "verified_schemes": [
+      "v3 scheme (APK Signature Scheme v3)"
+    ],
+    "signer_sha256": [
+      "3b6a403ca91d56ab854517720203176640816d3f923f92cca16138f5cc3d0727"
+    ],
+    "source_stamp_certificate_sha256": [
+      "3257d599a49d2c961a471ca9843f59d341a405884583fc087df4237b733bbd6d"
+    ]
+  },
+  {
+    "file": "03-split_config.xxhdpi.apk",
+    "sha256": "f0c2638587ef37345f79c3d1dc0b8ba52bd344a76628c9e3b5f85d827a080fe0",
+    "verified_schemes": [
+      "v3 scheme (APK Signature Scheme v3)"
+    ],
+    "signer_sha256": [
+      "3b6a403ca91d56ab854517720203176640816d3f923f92cca16138f5cc3d0727"
+    ],
+    "source_stamp_certificate_sha256": [
+      "3257d599a49d2c961a471ca9843f59d341a405884583fc087df4237b733bbd6d"
+    ]
+  }
+]

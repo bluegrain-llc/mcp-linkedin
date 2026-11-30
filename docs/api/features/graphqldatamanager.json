@@ -1,0 +1,787 @@
+{
+  "feature": "graphqldatamanager",
+  "methods": [
+    {
+      "id": "b7e005425e3649be",
+      "signature": "Lcom/linkedin/android/graphqldatamanager/GraphQLDataManagerException$1;->discardResponseStream()V",
+      "owner": "Lcom/linkedin/android/graphqldatamanager/GraphQLDataManagerException$1;",
+      "name": "discardResponseStream",
+      "dex": "classes8.dex",
+      "parameters": [],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "596ae07fa033abe9",
+      "signature": "Lcom/linkedin/android/graphqldatamanager/GraphQLDataManagerException;-><init>(Lcom/linkedin/android/graphqldatamanager/GraphQLErrorPayload;Ljava/io/ByteArrayInputStream;Ljava/util/HashMap;Ljava/lang/Integer;)V",
+      "owner": "Lcom/linkedin/android/graphqldatamanager/GraphQLDataManagerException;",
+      "name": "<init>",
+      "dex": "classes3.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/graphqldatamanager/GraphQLErrorPayload;",
+          "type": "com.linkedin.android.graphqldatamanager.GraphQLErrorPayload"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Ljava/io/ByteArrayInputStream;",
+          "type": "java.io.ByteArrayInputStream"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "Ljava/util/HashMap;",
+          "type": "java.util.HashMap"
+        },
+        {
+          "name": "arg3",
+          "jvm_type": "Ljava/lang/Integer;",
+          "type": "java.lang.Integer"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "37eddff7ccad9be8",
+      "signature": "Lcom/linkedin/android/graphqldatamanager/GraphQLErrorCoercer;->coerceToCustomType(Lcom/linkedin/data/lite/DataReader;)Ljava/lang/Object;",
+      "owner": "Lcom/linkedin/android/graphqldatamanager/GraphQLErrorCoercer;",
+      "name": "coerceToCustomType",
+      "dex": "classes3.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/data/lite/DataReader;",
+          "type": "com.linkedin.data.lite.DataReader"
+        }
+      ],
+      "return_type": "java.lang.Object",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "105434808bd7241c",
+      "signature": "Lcom/linkedin/android/graphqldatamanager/GraphQLErrorCoercer;->coerceToCustomType(Ljava/lang/Object;)Ljava/lang/Object;",
+      "owner": "Lcom/linkedin/android/graphqldatamanager/GraphQLErrorCoercer;",
+      "name": "coerceToCustomType",
+      "dex": "classes3.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Ljava/lang/Object;",
+          "type": "java.lang.Object"
+        }
+      ],
+      "return_type": "java.lang.Object",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "a10790fc66f1fd80",
+      "signature": "Lcom/linkedin/android/graphqldatamanager/GraphQLErrorCoercer;->coerceToCustomType(Ljava/util/Map;)Lcom/linkedin/android/graphqldatamanager/GraphQLErrorPayload;",
+      "owner": "Lcom/linkedin/android/graphqldatamanager/GraphQLErrorCoercer;",
+      "name": "coerceToCustomType",
+      "dex": "classes3.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Ljava/util/Map;",
+          "type": "java.util.Map"
+        }
+      ],
+      "return_type": "com.linkedin.android.graphqldatamanager.GraphQLErrorPayload",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "f83608af116a78d8",
+      "signature": "Lcom/linkedin/android/graphqldatamanager/GraphQLErrorPayload;->toDataManagerException()Lcom/linkedin/android/graphqldatamanager/GraphQLDataManagerException;",
+      "owner": "Lcom/linkedin/android/graphqldatamanager/GraphQLErrorPayload;",
+      "name": "toDataManagerException",
+      "dex": "classes3.dex",
+      "parameters": [],
+      "return_type": "com.linkedin.android.graphqldatamanager.GraphQLDataManagerException",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "1d05d31629608527",
+      "signature": "Lcom/linkedin/android/graphqldatamanager/GraphQLQueryRequestBuilder;->build()Lcom/linkedin/android/datamanager/DataRequest;",
+      "owner": "Lcom/linkedin/android/graphqldatamanager/GraphQLQueryRequestBuilder;",
+      "name": "build",
+      "dex": "classes3.dex",
+      "parameters": [],
+      "return_type": "com.linkedin.android.datamanager.DataRequest",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 182,
+          "target": "Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;->build()Lcom/linkedin/android/datamanager/DataRequest;",
+          "arguments": [
+            {
+              "expr": "register:v5"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "681585e1645afc5f",
+      "signature": "Lcom/linkedin/android/graphqldatamanager/GraphQLQueryRequestBuilder;->fillInQueryParams()V",
+      "owner": "Lcom/linkedin/android/graphqldatamanager/GraphQLQueryRequestBuilder;",
+      "name": "fillInQueryParams",
+      "dex": "classes3.dex",
+      "parameters": [],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "867b4d33827cd309",
+      "signature": "Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;-><init>(ILcom/linkedin/graphql/client/Query;)V",
+      "owner": "Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;",
+      "name": "<init>",
+      "dex": "classes3.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "I",
+          "type": "int"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Lcom/linkedin/graphql/client/Query;",
+          "type": "com.linkedin.graphql.client.Query"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 0,
+          "target": "Lcom/linkedin/android/datamanager/DataRequest$Builder;-><init>(I)V",
+          "arguments": [
+            {
+              "expr": "this"
+            },
+            {
+              "expr": "parameter:arg0",
+              "type": "int"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "822f7ce4fb72985d",
+      "signature": "Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;->attachReactiveParseListener(ZLcom/linkedin/android/liauthlib/sso/LiSSOHelper$1;)V",
+      "owner": "Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;",
+      "name": "attachReactiveParseListener",
+      "dex": "classes3.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Z",
+          "type": "boolean"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Lcom/linkedin/android/liauthlib/sso/LiSSOHelper$1;",
+          "type": "com.linkedin.android.liauthlib.sso.LiSSOHelper$1"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [
+        "Lcom/linkedin/android/pegasus/gen/collection/CollectionTemplateBuilder;"
+      ],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "fdb07fb66c3ded4f",
+      "signature": "Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;->build()Lcom/linkedin/android/datamanager/DataRequest;",
+      "owner": "Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;",
+      "name": "build",
+      "dex": "classes3.dex",
+      "parameters": [],
+      "return_type": "com.linkedin.android.datamanager.DataRequest",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 0,
+          "target": "Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;->getUrl()Ljava/lang/String;",
+          "arguments": [
+            {
+              "expr": "this"
+            }
+          ]
+        },
+        {
+          "offset": 8,
+          "target": "Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;->url(Ljava/lang/String;)V",
+          "arguments": [
+            {
+              "expr": "this"
+            },
+            {
+              "expr": "getUrl(this)",
+              "result_of": "Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;->getUrl()Ljava/lang/String;"
+            }
+          ]
+        },
+        {
+          "offset": 82,
+          "target": "Lcom/linkedin/android/datamanager/DataRequest$Builder;->addExtra(Lcom/linkedin/android/datamanager/requestextra/RequestExtras$Key; Ljava/lang/Object;)V",
+          "arguments": [
+            {
+              "expr": "register:v3"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/datamanager/requestextra/GraphQLRequestExtras;->GraphQLOperationType Lcom/linkedin/android/datamanager/requestextra/GraphQLRequestExtras$GraphQLOperationType$1;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/graphql/client/Query;->operationType Ljava/lang/String;"
+            }
+          ]
+        },
+        {
+          "offset": 134,
+          "target": "Lcom/linkedin/android/datamanager/DataRequest;-><init>(Lcom/linkedin/android/datamanager/DataRequest$Builder;)V",
+          "arguments": [
+            {
+              "new": "Lcom/linkedin/android/datamanager/DataRequest;",
+              "expr": "new:Lcom/linkedin/android/datamanager/DataRequest;"
+            },
+            {
+              "expr": "register:v3"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "3fb14517e7204ba2",
+      "signature": "Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;->getUrl()Ljava/lang/String;",
+      "owner": "Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;",
+      "name": "getUrl",
+      "dex": "classes3.dex",
+      "parameters": [],
+      "return_type": "java.lang.String",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 12,
+          "target": "Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;->fillInQueryParams()V",
+          "arguments": [
+            {
+              "expr": "register:v5"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "29267eb8806331e1",
+      "signature": "Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;->requestType(Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;)Lcom/linkedin/android/datamanager/DataRequest$Builder;",
+      "owner": "Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;",
+      "name": "requestType",
+      "dex": "classes3.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;",
+          "type": "com.linkedin.android.datamanager.resources.DataManagerRequestType"
+        }
+      ],
+      "return_type": "com.linkedin.android.datamanager.DataRequest$Builder",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 0,
+          "target": "Lcom/linkedin/android/datamanager/DataRequest$Builder;->requestType(Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;)Lcom/linkedin/android/datamanager/DataRequest$Builder;",
+          "arguments": [
+            {
+              "expr": "this"
+            },
+            {
+              "expr": "parameter:arg0",
+              "type": "com.linkedin.android.datamanager.resources.DataManagerRequestType"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "c67142c11933f0c1",
+      "signature": "Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;->requestType(Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;)V",
+      "owner": "Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;",
+      "name": "requestType",
+      "dex": "classes3.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;",
+          "type": "com.linkedin.android.datamanager.resources.DataManagerRequestType"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 0,
+          "target": "Lcom/linkedin/android/datamanager/DataRequest$Builder;->requestType(Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;)Lcom/linkedin/android/datamanager/DataRequest$Builder;",
+          "arguments": [
+            {
+              "expr": "this"
+            },
+            {
+              "expr": "parameter:arg0",
+              "type": "com.linkedin.android.datamanager.resources.DataManagerRequestType"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "75b89727e9e58c3d",
+      "signature": "Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;->trackingSessionId(Ljava/lang/String;)Lcom/linkedin/android/datamanager/DataRequest$Builder;",
+      "owner": "Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;",
+      "name": "trackingSessionId",
+      "dex": "classes3.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        }
+      ],
+      "return_type": "com.linkedin.android.datamanager.DataRequest$Builder",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 0,
+          "target": "Lcom/linkedin/android/datamanager/DataRequest$Builder;->trackingSessionId(Ljava/lang/String;)Lcom/linkedin/android/datamanager/DataRequest$Builder;",
+          "arguments": [
+            {
+              "expr": "this"
+            },
+            {
+              "expr": "parameter:arg0",
+              "type": "java.lang.String"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "ac6edd0c452b82a5",
+      "signature": "Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;->trackingSessionId(Ljava/lang/String;)V",
+      "owner": "Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;",
+      "name": "trackingSessionId",
+      "dex": "classes3.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 0,
+          "target": "Lcom/linkedin/android/datamanager/DataRequest$Builder;->trackingSessionId(Ljava/lang/String;)Lcom/linkedin/android/datamanager/DataRequest$Builder;",
+          "arguments": [
+            {
+              "expr": "this"
+            },
+            {
+              "expr": "parameter:arg0",
+              "type": "java.lang.String"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "9d73de9734ef0226",
+      "signature": "Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;->withToplevelArrayField(Ljava/lang/String;Lcom/linkedin/data/lite/DataTemplateBuilder;)V",
+      "owner": "Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;",
+      "name": "withToplevelArrayField",
+      "dex": "classes3.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Lcom/linkedin/data/lite/DataTemplateBuilder;",
+          "type": "com.linkedin.data.lite.DataTemplateBuilder"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "85f555682506cc46",
+      "signature": "Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;->withToplevelField(Ljava/lang/String;Lcom/linkedin/data/lite/DataTemplateBuilder;)V",
+      "owner": "Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;",
+      "name": "withToplevelField",
+      "dex": "classes3.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Lcom/linkedin/data/lite/DataTemplateBuilder;",
+          "type": "com.linkedin.data.lite.DataTemplateBuilder"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "59e1b3b88e130fc0",
+      "signature": "Lcom/linkedin/android/graphqldatamanager/GraphQLResponse$Builder;->build(Lcom/linkedin/data/lite/RecordTemplate$Flavor;)Lcom/linkedin/data/lite/RecordTemplate;",
+      "owner": "Lcom/linkedin/android/graphqldatamanager/GraphQLResponse$Builder;",
+      "name": "build",
+      "dex": "classes3.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/data/lite/RecordTemplate$Flavor;",
+          "type": "com.linkedin.data.lite.RecordTemplate$Flavor"
+        }
+      ],
+      "return_type": "com.linkedin.data.lite.RecordTemplate",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "1ce3e5bcb51b3858",
+      "signature": "Lcom/linkedin/android/graphqldatamanager/GraphQLResponse;->accept(Lcom/linkedin/data/lite/DataProcessor;)Lcom/linkedin/data/lite/DataTemplate;",
+      "owner": "Lcom/linkedin/android/graphqldatamanager/GraphQLResponse;",
+      "name": "accept",
+      "dex": "classes3.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/data/lite/DataProcessor;",
+          "type": "com.linkedin.data.lite.DataProcessor"
+        }
+      ],
+      "return_type": "com.linkedin.data.lite.DataTemplate",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "4e350852f6773fb3",
+      "signature": "Lcom/linkedin/android/graphqldatamanager/GraphQLResponse;->findError(Ljava/lang/Integer;Ljava/lang/String;)Lcom/linkedin/android/graphqldatamanager/GraphQLErrorPayload;",
+      "owner": "Lcom/linkedin/android/graphqldatamanager/GraphQLResponse;",
+      "name": "findError",
+      "dex": "classes3.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Ljava/lang/Integer;",
+          "type": "java.lang.Integer"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        }
+      ],
+      "return_type": "com.linkedin.android.graphqldatamanager.GraphQLErrorPayload",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "6bdd4b95c73e9665",
+      "signature": "Lcom/linkedin/android/graphqldatamanager/GraphQLResponse;->getData()Ljava/lang/Object;",
+      "owner": "Lcom/linkedin/android/graphqldatamanager/GraphQLResponse;",
+      "name": "getData",
+      "dex": "classes3.dex",
+      "parameters": [],
+      "return_type": "java.lang.Object",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "ee775f60c3c41568",
+      "signature": "Lcom/linkedin/android/graphqldatamanager/GraphQLResponse;->getError()Lcom/linkedin/android/graphqldatamanager/GraphQLErrorPayload;",
+      "owner": "Lcom/linkedin/android/graphqldatamanager/GraphQLResponse;",
+      "name": "getError",
+      "dex": "classes3.dex",
+      "parameters": [],
+      "return_type": "com.linkedin.android.graphqldatamanager.GraphQLErrorPayload",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "8bd6abcd8780d01d",
+      "signature": "Lcom/linkedin/android/graphqldatamanager/GraphQLResponse;->getErrors()Ljava/util/ArrayList;",
+      "owner": "Lcom/linkedin/android/graphqldatamanager/GraphQLResponse;",
+      "name": "getErrors",
+      "dex": "classes3.dex",
+      "parameters": [],
+      "return_type": "java.util.ArrayList",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "9273d5a9823fc543",
+      "signature": "Lcom/linkedin/android/graphqldatamanager/GraphQLResponseBuilder;->build(Lcom/linkedin/data/lite/DataReader;)Ljava/lang/Object;",
+      "owner": "Lcom/linkedin/android/graphqldatamanager/GraphQLResponseBuilder;",
+      "name": "build",
+      "dex": "classes3.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/data/lite/DataReader;",
+          "type": "com.linkedin.data.lite.DataReader"
+        }
+      ],
+      "return_type": "java.lang.Object",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "94fd477c378f1a74",
+      "signature": "Lcom/linkedin/android/graphqldatamanager/GraphQLResponseBuilder;->withToplevelField(Ljava/lang/String;Lcom/linkedin/data/lite/DataTemplateBuilder;)V",
+      "owner": "Lcom/linkedin/android/graphqldatamanager/GraphQLResponseBuilder;",
+      "name": "withToplevelField",
+      "dex": "classes3.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Lcom/linkedin/data/lite/DataTemplateBuilder;",
+          "type": "com.linkedin.data.lite.DataTemplateBuilder"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "88abb7146a9c5ab0",
+      "signature": "Lcom/linkedin/android/graphqldatamanager/GraphQLTransformations;->createErrorResource(Lcom/linkedin/android/architecture/data/Resource;)Lcom/linkedin/android/architecture/data/Resource$Error;",
+      "owner": "Lcom/linkedin/android/graphqldatamanager/GraphQLTransformations;",
+      "name": "createErrorResource",
+      "dex": "classes3.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/architecture/data/Resource;",
+          "type": "com.linkedin.android.architecture.data.Resource"
+        }
+      ],
+      "return_type": "com.linkedin.android.architecture.data.Resource$Error",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    }
+  ]
+}

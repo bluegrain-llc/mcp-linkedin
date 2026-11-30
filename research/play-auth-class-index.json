@@ -1,0 +1,17 @@
+{
+  "classes.dex": [
+    "Lcom/linkedin/android/growth/passkey/CredentialLoginRequestData;"
+  ],
+  "classes3.dex": [
+    "Lcom/linkedin/android/growth/login/LoginRepository;",
+    "Lcom/linkedin/android/growth/onboarding/LoginRepository;",
+    "Lcom/linkedin/android/liauthlib/login/SoogleLoginRequestType;"
+  ],
+  "classes4.dex": [
+    "Lcom/linkedin/android/liauthlib/utils/UserAgentUtil;",
+    "Lcom/linkedin/uaparser/UserAgentSyntaxException;"
+  ],
+  "classes6.dex": [
+    "Lcom/linkedin/android/growth/login/LoginRepository$1;"
+  ]
+}

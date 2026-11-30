@@ -1,0 +1,237 @@
+{
+  "feature": "entities",
+  "methods": [
+    {
+      "id": "a2b72ea5a8ef1515",
+      "signature": "Lcom/linkedin/android/entities/CareersDashRouteUtils;->buildCreateJobAlertRoute(Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/jobs/JobAlertCreationChannel;Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/jobs/search/JobSearchQuery;)Landroid/net/Uri;",
+      "owner": "Lcom/linkedin/android/entities/CareersDashRouteUtils;",
+      "name": "buildCreateJobAlertRoute",
+      "dex": "classes3.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/jobs/JobAlertCreationChannel;",
+          "type": "com.linkedin.android.pegasus.dash.gen.voyager.dash.jobs.JobAlertCreationChannel"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/jobs/search/JobSearchQuery;",
+          "type": "com.linkedin.android.pegasus.dash.gen.voyager.dash.jobs.search.JobSearchQuery"
+        }
+      ],
+      "return_type": "android.net.Uri",
+      "routes": [
+        "JOBS_JOB_ALERTS"
+      ],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 58,
+          "target": "Lcom/linkedin/android/infra/shared/Routes;->buildUponRoot()Landroid/net/Uri;",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/infra/shared/Routes;->JOBS_JOB_ALERTS Lcom/linkedin/android/infra/shared/Routes;"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "548da1bb350bcdee",
+      "signature": "Lcom/linkedin/android/entities/CareersDashRouteUtils;->getOpenToWorkFormElementInputRoute(Ljava/lang/String;Z)Ljava/lang/String;",
+      "owner": "Lcom/linkedin/android/entities/CareersDashRouteUtils;",
+      "name": "getOpenToWorkFormElementInputRoute",
+      "dex": "classes3.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Z",
+          "type": "boolean"
+        }
+      ],
+      "return_type": "java.lang.String",
+      "routes": [
+        "OPEN_TO_WORK_FORM_ELEMENT_INPUT"
+      ],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 4,
+          "target": "Lcom/linkedin/android/infra/shared/Routes;->buildUponRoot()Landroid/net/Uri;",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/infra/shared/Routes;->OPEN_TO_WORK_FORM_ELEMENT_INPUT Lcom/linkedin/android/infra/shared/Routes;"
+            }
+          ]
+        },
+        {
+          "offset": 24,
+          "target": "Landroid/net/Uri$Builder;->appendQueryParameter(Ljava/lang/String; Ljava/lang/String;)Landroid/net/Uri$Builder;",
+          "arguments": [
+            {
+              "expr": "buildUpon(buildUponRoot(field:Lcom/linkedin/android/infra/shared/Routes;->OPEN_TO_WORK_FORM_ELEMENT_INPUT Lcom/linkedin/android/infra/shared/Routes;))",
+              "result_of": "Landroid/net/Uri;->buildUpon()Landroid/net/Uri$Builder;"
+            },
+            "action",
+            {
+              "expr": "parameter:arg0",
+              "type": "java.lang.String"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "9040ae7a4e5c79d6",
+      "signature": "Lcom/linkedin/android/entities/CareersDashRouteUtils;->updateDashJobSeekerPreferencesRoute()Ljava/lang/String;",
+      "owner": "Lcom/linkedin/android/entities/CareersDashRouteUtils;",
+      "name": "updateDashJobSeekerPreferencesRoute",
+      "dex": "classes3.dex",
+      "parameters": [],
+      "return_type": "java.lang.String",
+      "routes": [
+        "JOBS_DASH_JOB_SEEKER_PREFERENCES"
+      ],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 4,
+          "target": "Lcom/linkedin/android/infra/shared/Routes;->buildUponRoot()Landroid/net/Uri;",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/infra/shared/Routes;->JOBS_DASH_JOB_SEEKER_PREFERENCES Lcom/linkedin/android/infra/shared/Routes;"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "d8d946e90ec85b92",
+      "signature": "Lcom/linkedin/android/entities/job/controllers/JobActivity;->onCreate(Landroid/os/Bundle;)V",
+      "owner": "Lcom/linkedin/android/entities/job/controllers/JobActivity;",
+      "name": "onCreate",
+      "dex": "classes3.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Landroid/os/Bundle;",
+          "type": "android.os.Bundle"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/launchpad/LaunchpadView;",
+        "Lcom/linkedin/android/pegasus/gen/collection/CollectionTemplate;",
+        "Lcom/linkedin/android/pegasus/gen/collection/CollectionTemplateBuilder;",
+        "Lcom/linkedin/android/pegasus/gen/voyager/common/CollectionMetadata;"
+      ],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 158,
+          "target": "Lcom/linkedin/android/datamanager/DataRequest;->get()Lcom/linkedin/android/datamanager/DataRequest$Builder;",
+          "arguments": []
+        },
+        {
+          "offset": 222,
+          "target": "Lcom/linkedin/android/datamanager/DataRequest$Builder;->requestType(Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;)Lcom/linkedin/android/datamanager/DataRequest$Builder;",
+          "arguments": [
+            {
+              "expr": "get()",
+              "result_of": "Lcom/linkedin/android/datamanager/DataRequest;->get()Lcom/linkedin/android/datamanager/DataRequest$Builder;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;->NETWORK_ONLY Lcom/linkedin/android/datamanager/resources/DataManagerRequestType;"
+            }
+          ]
+        },
+        {
+          "offset": 232,
+          "target": "Lcom/linkedin/android/infra/data/FlagshipDataManager;->submit(Lcom/linkedin/android/datamanager/DataRequest$Builder;)V",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/growth/takeover/TakeoverManagerImpl;->dataManager Lcom/linkedin/android/infra/data/FlagshipDataManager;"
+            },
+            {
+              "expr": "get()",
+              "result_of": "Lcom/linkedin/android/datamanager/DataRequest;->get()Lcom/linkedin/android/datamanager/DataRequest$Builder;"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "2f736db55ae6a921",
+      "signature": "Lcom/linkedin/android/entities/utils/EntitiesApplicationModule;->provideJobCacheStore(Lcom/linkedin/android/infra/data/FlagshipDataManager;Lcom/linkedin/android/tracking/sensor/MetricsSensor;Lcom/linkedin/android/careers/graphql/CareersGraphQLClient;Lcom/linkedin/android/pem/PemTracker;Lcom/linkedin/android/infra/tracking/PageInstanceRegistry;)Lcom/linkedin/android/careers/jobdetail/JobCacheStore;",
+      "owner": "Lcom/linkedin/android/entities/utils/EntitiesApplicationModule;",
+      "name": "provideJobCacheStore",
+      "dex": "classes3.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/infra/data/FlagshipDataManager;",
+          "type": "com.linkedin.android.infra.data.FlagshipDataManager"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Lcom/linkedin/android/tracking/sensor/MetricsSensor;",
+          "type": "com.linkedin.android.tracking.sensor.MetricsSensor"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "Lcom/linkedin/android/careers/graphql/CareersGraphQLClient;",
+          "type": "com.linkedin.android.careers.graphql.CareersGraphQLClient"
+        },
+        {
+          "name": "arg3",
+          "jvm_type": "Lcom/linkedin/android/pem/PemTracker;",
+          "type": "com.linkedin.android.pem.PemTracker"
+        },
+        {
+          "name": "arg4",
+          "jvm_type": "Lcom/linkedin/android/infra/tracking/PageInstanceRegistry;",
+          "type": "com.linkedin.android.infra.tracking.PageInstanceRegistry"
+        }
+      ],
+      "return_type": "com.linkedin.android.careers.jobdetail.JobCacheStore",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    }
+  ]
+}

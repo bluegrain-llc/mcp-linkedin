@@ -1,0 +1,86 @@
+{
+  "feature": "paymentslibrary",
+  "methods": [
+    {
+      "id": "57795cbd0443441b",
+      "signature": "Lcom/linkedin/android/paymentslibrary/gpb/GPBConstants;-><clinit>()V",
+      "owner": "Lcom/linkedin/android/paymentslibrary/gpb/GPBConstants;",
+      "name": "<clinit>",
+      "dex": "classes5.dex",
+      "parameters": [],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "7a00d5684f902675",
+      "signature": "Lcom/linkedin/android/paymentslibrary/gpb/lbp/GpbProductDetailsResource$$ExternalSyntheticLambda0;->getRequestForPage(IILcom/linkedin/android/pegasus/gen/collection/CollectionTemplate;)Lcom/linkedin/android/datamanager/DataRequest$Builder;",
+      "owner": "Lcom/linkedin/android/paymentslibrary/gpb/lbp/GpbProductDetailsResource$$ExternalSyntheticLambda0;",
+      "name": "getRequestForPage",
+      "dex": "classes5.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "I",
+          "type": "int"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "I",
+          "type": "int"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "Lcom/linkedin/android/pegasus/gen/collection/CollectionTemplate;",
+          "type": "com.linkedin.android.pegasus.gen.collection.CollectionTemplate"
+        }
+      ],
+      "return_type": "com.linkedin.android.datamanager.DataRequest$Builder",
+      "routes": [
+        "RELATIONSHIPS_DASH_INVITATION_ACCEPTANCE_NOTIFICATION_CARDS"
+      ],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/relationships/invitation/InvitationAcceptanceNotificationCard;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/relationships/invitation/InvitationAcceptanceNotificationsMetadata;",
+        "Lcom/linkedin/android/pegasus/gen/collection/CollectionTemplate;",
+        "Lcom/linkedin/android/pegasus/gen/collection/CollectionTemplateBuilder;",
+        "Lcom/linkedin/android/pegasus/gen/voyager/relationships/shared/pymk/AggregatedPymkCollectionMetadata;",
+        "Lcom/linkedin/android/pegasus/gen/voyager/relationships/shared/pymk/PeopleYouMayKnow;"
+      ],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 34,
+          "target": "Lcom/linkedin/android/datamanager/DataRequest;->get()Lcom/linkedin/android/datamanager/DataRequest$Builder;",
+          "arguments": []
+        },
+        {
+          "offset": 134,
+          "target": "Lcom/linkedin/android/datamanager/DataRequest;->get()Lcom/linkedin/android/datamanager/DataRequest$Builder;",
+          "arguments": []
+        },
+        {
+          "offset": 246,
+          "target": "Lcom/linkedin/android/infra/shared/Routes;->buildUponRoot()Landroid/net/Uri;",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/infra/shared/Routes;->RELATIONSHIPS_DASH_INVITATION_ACCEPTANCE_NOTIFICATION_CARDS Lcom/linkedin/android/infra/shared/Routes;"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    }
+  ]
+}

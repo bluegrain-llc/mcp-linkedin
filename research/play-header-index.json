@@ -1,0 +1,455 @@
+[
+  {
+    "dex": "classes.dex",
+    "class": "Lcom/linkedin/android/antiabuse/AntiAbuseWebView$$ExternalSyntheticLambda5;",
+    "method": "onReceiveValue",
+    "strings": [
+      "v1, webView",
+      "v3, \"X-LI-Track\"",
+      "v10, \"The pre-login fingerprinting task has loaded.\"",
+      "v9, \"AntiAbuseWebView\"",
+      "v10, \"The anti-abuse task has loaded.\""
+    ]
+  },
+  {
+    "dex": "classes3.dex",
+    "class": "Lcom/linkedin/android/coach/CoachChatRepository$1$$ExternalSyntheticLambda0;",
+    "method": "onResponse",
+    "strings": [
+      "v5, \"\"",
+      "v0, \"DocumentDownloader\"",
+      "v5, \"Not able to refresh document transcribed url. Error : \"",
+      "v5, \" status code \"",
+      "v4, \"Error refreshing dash presence status for batch size: \"",
+      "v0, \"PresenceStatusManagerImpl\"",
+      "v1, \"GraphQL BatchGet response should not be null\"",
+      "v3, \"PresenceStatusManagerImpl\"",
+      "v1, serviceSkillUrn",
+      "v0, \"Failed to build service marketplace ShareMediaForCreateData\"",
+      "v2, \"Could not read model from cache: state key=\"",
+      "v2, \", cache key=\"",
+      "v3, \"company_employee_verification_email_input\"",
+      "v4, \"X-LI-UUID\"",
+      "v6, \"CoachChatRepository\"",
+      "v8, \"Got sync response for sessionId: \"",
+      "v9, \", interationId: \"",
+      "v10, \", uuid: \""
+    ]
+  },
+  {
+    "dex": "classes3.dex",
+    "class": "Lcom/linkedin/android/feed/framework/action/updateaction/UpdateActionHandler$$ExternalSyntheticLambda9;",
+    "method": "onResponse",
+    "strings": [
+      "v4, \"X-LI-UUID\"",
+      "v9, \", interactionId: \"",
+      "v10, \", uuid: \"",
+      "v11, \"Guide MessageV2: Got sync response for sessionId: \"",
+      "v9, \"Game widget fetch failed: widgetSize=\"",
+      "v8, \", statusCode=\"",
+      "v12, \"END_SOLVED\"",
+      "v13, \"END_FAILED\""
+    ]
+  },
+  {
+    "dex": "classes3.dex",
+    "class": "Lcom/linkedin/android/health/pem/PemAvailabilityReporterImpl;",
+    "method": "trackFeatureDegradations",
+    "strings": [
+      "v2, \"X-LI-UUID\"",
+      "v2, \"X-Li-Pop\"",
+      "v2, \"X-MSEdge-Ref\"",
+      "v2, \"X-Li-Fabric\"",
+      "v2, \"X-LI-PEM-Resp-Meta\"",
+      "v3, \"PemMetricIdentifier\"",
+      "v4, \"Exception when building FeatureDegradationMetricKey\"",
+      "v3, \", \"",
+      "v12, tr: ",
+      "v11, \"[PEM] Detected unclassified error: \"",
+      "v15, \"p: \"",
+      "v12, \"fk: \"",
+      "v10, \"dk: \"",
+      "v2, \", gql: \""
+    ]
+  },
+  {
+    "dex": "classes3.dex",
+    "class": "Lcom/linkedin/android/health/pem/PemDegradationEventUtil;",
+    "method": "classifyResponseErrorTypeAndRefineBasedOnHeaders",
+    "strings": [
+      "v3, \"X-LI-UUID\"",
+      "v4, \"X-Li-Pop\"",
+      "v5, \"X-MSEdge-Ref\"",
+      "v6, \"X-Li-Fabric\"",
+      "v7, \"X-LI-PEM-Resp-Meta\""
+    ]
+  },
+  {
+    "dex": "classes3.dex",
+    "class": "Lcom/linkedin/android/infra/performance/RUMListener;",
+    "method": "onDataResponseReceived",
+    "strings": [
+      "v15, \"X-LI-UUID\"",
+      "v10, \"X-Li-Pop\"",
+      "v10, \"X-MSEdge-Ref\"",
+      "v10, \"X-Li-Fabric\"",
+      "v10, \"X-LI-PEM-Resp-Meta\"",
+      "v12, \"[PEM] Unclassified response error.\"",
+      "v13, \" treeId: \"",
+      "v13, \" targetViewNames: \"",
+      "v22, \",\"",
+      "v12, \".\""
+    ]
+  },
+  {
+    "dex": "classes4.dex",
+    "class": "Lcom/linkedin/android/infra/network/ForbiddenStatusCodeHandler;",
+    "method": "handleStatusCode",
+    "strings": [
+      "v3, \"X-Li-Challenge-Url\"",
+      "v4, \"X-LI-UUID\"",
+      "v6, \"Cookie\"",
+      "v12, \"; \"",
+      "v15, \"=\"",
+      "v12, \"JSESSIONID\"",
+      "v12, \"SUPPRESSED\"",
+      "v9, \"Csrf-Token\"",
+      "v10, \"X-Li-Fabric\"",
+      "v11, \"X-Li-Pop\"",
+      "v9, \"\\A\"",
+      "v2, \"\"",
+      "v9, \"CSRF check failed.\"",
+      "v2, \"] TreeId is [\"",
+      "v9, \"] Cookie Header [\"",
+      "v11, \"User experienced CSRF Check Failure from [\"",
+      "v3, \"] CSRF Header [\"",
+      "v4, \"] Stored Cookies [\"",
+      "v3, \"] New CSRF [\"",
+      "v4, \"] Li-Fabric [\"",
+      "v3, \"] Li-Pop [\"",
+      "v1, \"]\""
+    ]
+  },
+  {
+    "dex": "classes4.dex",
+    "class": "Lcom/linkedin/android/infra/sdui/repo/SduiRepository$makeNetworkCall$2$createRequest$1$responseListener$1;",
+    "method": "onSuccess",
+    "strings": [
+      "v4, onSuccess: ",
+      "v6, \" treeId: \"",
+      "v6, \", statusCode: \"",
+      "v6, \", serverInfo: \"",
+      "v6, \"X-Li-Server-Info\"",
+      "v2, \"X-LI-UUID\"",
+      "v4, \"X-Li-Fabric\"",
+      "v4, \"Parsed response is null\""
+    ]
+  },
+  {
+    "dex": "classes4.dex",
+    "class": "Lcom/linkedin/android/infra/sdui/repo/SduiRepository$makeStreamingNetworkCall$2$responseListener$1;",
+    "method": "onFailure",
+    "strings": [
+      "v0, \"X-LI-UUID\""
+    ]
+  },
+  {
+    "dex": "classes4.dex",
+    "class": "Lcom/linkedin/android/infra/sdui/repo/SduiRepository$makeStreamingNetworkCall$2$responseListener$1;",
+    "method": "onSuccess",
+    "strings": [
+      "v14, \"X-LI-UUID\""
+    ]
+  },
+  {
+    "dex": "classes4.dex",
+    "class": "Lcom/linkedin/android/infra/sdui/repo/SduiRepositoryPerfListenerImpl;",
+    "method": "onEnd$default",
+    "strings": [
+      "v6, \"While parsing a protocol message, the input ended unexpectedly in the middle of a field.  This could mean either that the input has been truncated or that an embedded message misreported its own length.\"",
+      "v9, \"SERVER_ERROR\"",
+      "v4, \"X-LI-PEM-Resp-Meta\"",
+      "v8, \"DOWNSTREAM_GRACEFUL_DEGRADATION\"",
+      "v7, \"[PEM] SDUI hit \"",
+      "v7, \" error on viewNames: \"",
+      "v6, \" treeID: \"",
+      "v6, \" url: \"",
+      "v7, \"Parse error\"",
+      "v7, \"Unclassified error\"",
+      "v9, \"X-Li-Fabric\"",
+      "v19, \",\"",
+      "v9, \"X-Li-Pop\"",
+      "v19, \",\"",
+      "v9, \"X-MSEdge-Ref\"",
+      "v19, \",\"",
+      "v9, \"X-LI-UUID\"",
+      "v19, \",\"",
+      "v12, server-timing",
+      "v19, \",\"",
+      "v6, li.sdui.contributed_to_ttmd"
+    ]
+  },
+  {
+    "dex": "classes4.dex",
+    "class": "Lcom/linkedin/android/infra/tos/ToSHttpNetwork;",
+    "method": "onFailure",
+    "strings": [
+      "v5, \"X-LI-UUID\""
+    ]
+  },
+  {
+    "dex": "classes4.dex",
+    "class": "Lcom/linkedin/android/infra/webviewer/WebViewManagerImpl;",
+    "method": "setWebView",
+    "strings": [
+      "v0, \" com.linkedin.android/218400 [LinkedInApp]/\""
+    ]
+  },
+  {
+    "dex": "classes4.dex",
+    "class": "Lcom/linkedin/android/liauthlib/network/impl/AuthHttpStackWrapper;",
+    "method": "addDefaultHeaders",
+    "strings": [
+      "v1, \"X-LI-User-Agent\"",
+      "v1, \"User-Agent\"",
+      "v2, \"ANDROID OS\"",
+      "v1, \"_\"",
+      "v2, \"-\"",
+      "v1, \"Accept-Language\""
+    ]
+  },
+  {
+    "dex": "classes4.dex",
+    "class": "Lcom/linkedin/android/liauthlib/registration/RegistrationHelper;",
+    "method": "addRequestHeaders",
+    "strings": [
+      "v0, \"content-type\"",
+      "v1, \"application/json\"",
+      "v0, \"JSESSIONID\"",
+      "v4, \"Csrf-Token\"",
+      "v3, \"X-LI-Track\""
+    ]
+  },
+  {
+    "dex": "classes4.dex",
+    "class": "Lcom/linkedin/android/liauthlib/utils/LoginHelperUtil;",
+    "method": "getRequestHeaders",
+    "strings": [
+      "v1, \"content-type\"",
+      "v2, \"application/json\"",
+      "v1, \"JSESSIONID\"",
+      "v5, \"Csrf-Token\"",
+      "v4, \"X-LI-Track\""
+    ]
+  },
+  {
+    "dex": "classes4.dex",
+    "class": "Lcom/linkedin/sdui/viewdata/SplitViewViewData$$ExternalSyntheticLambda0;",
+    "method": "invoke",
+    "strings": [
+      "v3, \"Failed to parse breadcrumb content bytes; sending breadcrumb with empty content\"",
+      "v2, \"featureBreadcrumbType\"",
+      "v1, \"Unable to open input stream for URI: \"",
+      "v7, \"content\"",
+      "v5, \"_size\"",
+      "v5, r",
+      "v4, \"file\"",
+      "v5, \"X-UDID\"",
+      "v4, \"X-LI-Track\"",
+      "v0, \"Missing finalize url\"",
+      "v2, \"[Picked Traversal RootView] \"",
+      "v2, \": w: \"",
+      "v2, \", h:\"",
+      "v2, \", area: \""
+    ]
+  },
+  {
+    "dex": "classes5.dex",
+    "class": "Lcom/linkedin/android/messenger/data/tracking/TrackingManagerImpl;",
+    "method": "fireRecipientTrackingEvent",
+    "strings": [
+      "v2, \"X-LI-UUID\""
+    ]
+  },
+  {
+    "dex": "classes5.dex",
+    "class": "Lcom/linkedin/android/networking/util/HeaderUtil;",
+    "method": "getTreeId",
+    "strings": [
+      "v0, \"X-LI-UUID\""
+    ]
+  },
+  {
+    "dex": "classes5.dex",
+    "class": "Lcom/linkedin/android/networking/util/HeaderUtil;",
+    "method": "setDefaultHeaders",
+    "strings": [
+      "v0, \"X-UDID\"",
+      "v0, \"X-LI-Track\""
+    ]
+  },
+  {
+    "dex": "classes5.dex",
+    "class": "Lcom/linkedin/android/webrouter/core/Request;",
+    "method": "createRequestHeaders",
+    "strings": [
+      "v3, \"X-UDID\"",
+      "v1, \"X-LI-Track\"",
+      "v2, \"Content-Type\"",
+      "v1, \"Content-Length\"",
+      "v4, \"Connection\"",
+      "v1, \"Keep-Alive\""
+    ]
+  },
+  {
+    "dex": "classes6.dex",
+    "class": "Lcom/linkedin/android/gdprnotice/GdprNoticeManager;",
+    "method": "onCompleted",
+    "strings": [
+      "v6, \"Empty gRPC response\"",
+      "v3, \"X-LI-UUID\"",
+      "v7, gRPC ",
+      "v2, \" OK (treeId=\"",
+      "v6, \"GrpcNetworkClient\""
+    ]
+  },
+  {
+    "dex": "classes6.dex",
+    "class": "Lcom/linkedin/android/settings/SettingsWebViewContainerFragment;",
+    "method": "customRequestHeaderMap",
+    "strings": [
+      "v0, \"X-Li-Native-Settings\"",
+      "v3, \"X-LI-Lang\"",
+      "v3, \"Accept-Language\"",
+      "v2, showAppLock=enabled",
+      "v3, \"biometric not initialized from SettingsWebViewContainerFragment\"",
+      "v2, showDarkMode=enabled",
+      "v0, \"X-LI-Track\""
+    ]
+  },
+  {
+    "dex": "classes6.dex",
+    "class": "Lcom/linkedin/android/settings/SettingsWebViewContainerFragment;",
+    "method": "shouldInterceptRequest",
+    "strings": [
+      "v2, mypreferences",
+      "v2, \"User-Agent\"",
+      "v2, \"encoding\"",
+      "v1, \"An IO exception while trying to access \"",
+      "v1, \"An MalformedURLException occurred while trying to access \""
+    ]
+  },
+  {
+    "dex": "classes6.dex",
+    "class": "Lcom/linkedin/android/tracer/resourceload/ResourceLoadTracerImpl;",
+    "method": "<clinit>",
+    "strings": [
+      "v9, \"X-LI-PEM-Resp-Meta\"",
+      "v10, \"X-LI-Server-Info\"",
+      "v2, \"X-LI-UUID\"",
+      "v3, \"X-Li-Pop\"",
+      "v4, \"X-MSEdge-Ref\"",
+      "v5, \"X-Li-Fabric\"",
+      "v6, \"X-CDN\"",
+      "v7, \"X-Cache\"",
+      "v8, \"Content-Type\""
+    ]
+  },
+  {
+    "dex": "classes6.dex",
+    "class": "Lcom/linkedin/android/tracer/resourceload/ResourceLoadTracerImpl;",
+    "method": "sendResourceLoadEvent",
+    "strings": [
+      "v8, \"X-LI-UUID\"",
+      "v7, \"X-Li-Pop\"",
+      "v7, \"X-MSEdge-Ref\"",
+      "v7, \"X-Li-Fabric\"",
+      "v7, \"X-CDN\"",
+      "v7, \"X-Cache\"",
+      "v7, \"Content-Type\"",
+      "v7, \"X-LI-PEM-Resp-Meta\"",
+      "v8, nextHopProtocol",
+      "v8, transferSize",
+      "v8, \"encodedBodySize\"",
+      "v8, \"decodedBodySize\"",
+      "v8, resourceTreeId",
+      "v8, responseStatusCode",
+      "v8, networkResourceError",
+      "v8, pointOfPresenceId",
+      "v8, msEdgeReference",
+      "v8, \"fabric\"",
+      "v8, \"cdnProvider\"",
+      "v8, \"cdnCache\"",
+      "v8, \"contentType\"",
+      "v8, isSocketReused",
+      "v8, responseMetadata",
+      "v10, \"X-LI-Server-Info\"",
+      "v10, sendResourceLoadEndEvent: ",
+      "v11, \", \"",
+      "v11, \"Tracer\""
+    ]
+  },
+  {
+    "dex": "classes6.dex",
+    "class": "Lcom/linkedin/android/verification/VerificationWebViewFragment;",
+    "method": "onViewCreated",
+    "strings": [
+      "v3, \" com.linkedin.android/218400 [LinkedInApp]/\"",
+      "v0, \"Android\"",
+      "v7, liveness_to_verification_webview_key"
+    ]
+  },
+  {
+    "dex": "classes7.dex",
+    "class": "Lcom/linkedin/android/networking/grpc/GrpcHeaders;",
+    "method": "<clinit>",
+    "strings": [
+      "v7, \"keep-alive\"",
+      "v8, \"transfer-encoding\"",
+      "v1, \"accept\"",
+      "v2, \"accept-encoding\"",
+      "v3, \"content-type\"",
+      "v4, \"content-length\"",
+      "v5, \"content-encoding\"",
+      "v6, \"connection\"",
+      "v1, x-li-uuid",
+      "v2, \"X-LI-UUID\"",
+      "v2, x-li-fabric",
+      "v3, \"X-Li-Fabric\"",
+      "v3, x-li-server-info",
+      "v4, \"X-Li-Server-Info\"",
+      "v4, x-li-pop",
+      "v5, \"X-Li-Pop\""
+    ]
+  },
+  {
+    "dex": "classes7.dex",
+    "class": "Lcom/linkedin/sdui/DerivedStateFlow$collect$2;",
+    "method": "emit",
+    "strings": [
+      "v9, \"call to 'resume' before 'invoke' with coroutine\"",
+      "v5, \"Invalid message data\"",
+      "v6, \"cannot deserialize message\"",
+      "v4, \"cannot deserialize conversation\"",
+      "v5, \"game_connections_leaderboard_profile_entity_nudged_urns\"",
+      "v4, \"PagesReusableCardGroupTransformer\"",
+      "v1, \"msg_media_message_hold\"",
+      "v12, \"X-LI-UUID\"",
+      "v2, \"X-Li-Fabric\"",
+      "v1, \"Received 401 Unauthorized for screenId=\"",
+      "v10, \". Skipping PEM reporting\"",
+      "v5, \"SduiViewModel\"",
+      "v9, \"Failed to fetch screen content: screenId=\"",
+      "v14, \", network error=\"",
+      "v5, \"SDUI screenless response on \"",
+      "v5, \": REDIRECT externalRedirectUrl=\"",
+      "v4, \": EMPTY (no screen, no externalRedirect), hasMetadata=\"",
+      "v1, \"Restoring top: anchored at \"",
+      "v1, \" without any scroll\"",
+      "v1, \"LazyColumnItems\"",
+      "v1, \"Confirmed\"",
+      "v1, \"Dismissed\"",
+      "v1, \"Error fetching conversion use case.\""
+    ]
+  }
+]

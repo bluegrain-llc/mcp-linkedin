@@ -1,0 +1,214 @@
+{
+  "classes.dex": {
+    "classes": [
+      "Lcom/linkedin/android/liauthlib/biometric/ISettingsChangeListener;",
+      "Lcom/linkedin/android/liauthlib/login/PasskeyInitialResponse;",
+      "Lcom/linkedin/android/liauthlib/postlogin/PostLoginChallengeActivityLifecycle;",
+      "Lcom/linkedin/android/liauthlib/postlogin/util/PostLoginChallengeErrorType;",
+      "Lcom/linkedin/android/liauthlib/registration/CountryDialingCodeMap;",
+      "Lcom/linkedin/android/liauthlib/thirdparty/LiThirdPartyPermissionInfo;"
+    ],
+    "strings": [
+      "User-Agent"
+    ]
+  },
+  "classes2.dex": {
+    "classes": [
+      "Lcom/linkedin/android/liauthlib/common/Constants;",
+      "Lcom/linkedin/android/liauthlib/login/LiPasswordlessEmailEligibilityResponse;",
+      "Lcom/linkedin/android/liauthlib/thirdparty/LiThirdPartyAuthorizeResponse;"
+    ],
+    "strings": []
+  },
+  "classes3.dex": {
+    "classes": [
+      "Lcom/linkedin/android/liauthlib/network/HttpOperationListener;",
+      "Lcom/linkedin/android/liauthlib/network/PemRawResponseListener;",
+      "Lcom/linkedin/android/growth/login/AppLockPromptBottomSheetFragment;",
+      "Lcom/linkedin/android/growth/login/AppleLoginFeature;",
+      "Lcom/linkedin/android/growth/login/AuthLiveData;",
+      "Lcom/linkedin/android/growth/login/BaseLoginFeature;",
+      "Lcom/linkedin/android/growth/login/BaseLoginFragment;",
+      "Lcom/linkedin/android/growth/login/BaseLoginViewModel;",
+      "Lcom/linkedin/android/growth/login/ChallengeAccountRecoveryLiveData;",
+      "Lcom/linkedin/android/growth/login/ChallengeLiveData;",
+      "Lcom/linkedin/android/growth/login/FastrackData;",
+      "Lcom/linkedin/android/growth/login/FastrackLiveData;",
+      "Lcom/linkedin/android/growth/login/FastrackLoginFeature;",
+      "Lcom/linkedin/android/growth/login/FastrackLoginFragment;",
+      "Lcom/linkedin/android/growth/login/FastrackLoginPresenter;",
+      "Lcom/linkedin/android/growth/login/FastrackLoginViewDataTransformer;",
+      "Lcom/linkedin/android/growth/login/FastrackLoginViewModel;",
+      "Lcom/linkedin/android/growth/login/GoogleLoginFeature;",
+      "Lcom/linkedin/android/growth/login/LoginFeature;",
+      "Lcom/linkedin/android/growth/login/LoginFeatureHelper;",
+      "Lcom/linkedin/android/growth/login/LoginFragment;",
+      "Lcom/linkedin/android/growth/login/LoginGuestLix;",
+      "Lcom/linkedin/android/growth/login/LoginIntentBundle;",
+      "Lcom/linkedin/android/growth/login/LoginNavigationModule;",
+      "Lcom/linkedin/android/growth/login/LoginNavigationUtils;",
+      "Lcom/linkedin/android/growth/login/LoginPemMetadataUtil;",
+      "Lcom/linkedin/android/growth/login/LoginPresenter;",
+      "Lcom/linkedin/android/growth/login/LoginRepository;",
+      "Lcom/linkedin/android/growth/login/LoginResultViewData;",
+      "Lcom/linkedin/android/growth/login/LoginTextUtils;",
+      "Lcom/linkedin/android/growth/login/OnJoinListener;",
+      "Lcom/linkedin/android/growth/login/LoginUtils;",
+      "Lcom/linkedin/android/growth/login/LoginViewData;",
+      "Lcom/linkedin/android/growth/login/LoginViewDataTransformer;",
+      "Lcom/linkedin/android/growth/login/LoginViewModel;",
+      "Lcom/linkedin/android/growth/login/OneClickAuthLiveData;",
+      "Lcom/linkedin/android/growth/login/PasskeyLiveData;",
+      "Lcom/linkedin/android/growth/login/PasswordlessEmailEligibilityLiveData;",
+      "Lcom/linkedin/android/growth/login/PersonaAccountRecoveryManager;",
+      "Lcom/linkedin/android/growth/login/PostLoginLandingHandler;",
+      "Lcom/linkedin/android/growth/login/PushDeregisterRepository;",
+      "Lcom/linkedin/android/growth/login/RegNavigationClickableSpan;",
+      "Lcom/linkedin/android/growth/login/RememberMeAuthLiveData;",
+      "Lcom/linkedin/android/growth/login/RememberMeLoginFeature;",
+      "Lcom/linkedin/android/growth/login/RememberMeLoginLoaderFragment;",
+      "Lcom/linkedin/android/growth/login/RememberMeLoginLoaderHeadlessFragment;",
+      "Lcom/linkedin/android/growth/login/RememberMeLoginViewModel;",
+      "Lcom/linkedin/android/growth/login/RememberMePreLogoutBaseFeature;",
+      "Lcom/linkedin/android/growth/login/RememberMePreLogoutBottomSheetFragment;",
+      "Lcom/linkedin/android/growth/login/RememberMePreLogoutFeature;",
+      "Lcom/linkedin/android/growth/login/RememberMeValidateLiveData;",
+      "Lcom/linkedin/android/growth/login/SSOFeature;",
+      "Lcom/linkedin/android/growth/login/SSOFragment;",
+      "Lcom/linkedin/android/growth/login/SSOPresenter;",
+      "Lcom/linkedin/android/growth/login/SSORepository;",
+      "Lcom/linkedin/android/growth/login/SSOViewDataTransformer;",
+      "Lcom/linkedin/android/growth/login/SSOViewModel;",
+      "Lcom/linkedin/android/liauthlib/biometric/AppLockSettingsSource;",
+      "Lcom/linkedin/android/liauthlib/common/LiChallengeAuthResponse;",
+      "Lcom/linkedin/android/liauthlib/common/LiChallengeResponse;",
+      "Lcom/linkedin/android/liauthlib/common/LiRmAuthResponse;",
+      "Lcom/linkedin/android/liauthlib/common/LiRmResponse;",
+      "Lcom/linkedin/android/liauthlib/lioneclicklogin/TokenGenerationException;",
+      "Lcom/linkedin/android/liauthlib/lioneclicklogin/TokenManager;",
+      "Lcom/linkedin/android/liauthlib/login/SoogleLoginRequestType;",
+      "Lcom/linkedin/android/liauthlib/rememberme/RememberMePreLogoutManager;",
+      "Lcom/linkedin/android/liauthlib/sso/SSOSignatures;"
+    ],
+    "strings": [
+      "/uas/oauth2/createToken",
+      "/uas/oauth2/revokeToken",
+      "_passwordLoginLiveData",
+      "passwordLoginLiveData"
+    ]
+  },
+  "classes4.dex": {
+    "classes": [
+      "Lcom/linkedin/android/growth/login/AuthLibTrackingEventListener;",
+      "Lcom/linkedin/android/growth/login/LoginDevSettingHelper;",
+      "Lcom/linkedin/android/growth/login/RememberMePreLogoutViewModel;",
+      "Lcom/linkedin/android/liauthlib/network/HttpStack;",
+      "Lcom/linkedin/android/liauthlib/LiAuthImpl;",
+      "Lcom/linkedin/android/liauthlib/LiAuthProvider;",
+      "Lcom/linkedin/android/liauthlib/LiAuthWebActivity;",
+      "Lcom/linkedin/android/liauthlib/biometric/BiometricAuthManager;",
+      "Lcom/linkedin/android/liauthlib/biometric/BiometricNotSupportedException;",
+      "Lcom/linkedin/android/liauthlib/biometric/BiometricUtils;",
+      "Lcom/linkedin/android/liauthlib/biometric/DeviceCredentialVerificationActivity;",
+      "Lcom/linkedin/android/liauthlib/common/DeviceIdentifier;",
+      "Lcom/linkedin/android/liauthlib/common/DummyFragmentActivity;",
+      "Lcom/linkedin/android/liauthlib/common/EncryptionDecryptionException;",
+      "Lcom/linkedin/android/liauthlib/common/LiResponse;",
+      "Lcom/linkedin/android/liauthlib/common/LiAppleAuthResponse;",
+      "Lcom/linkedin/android/liauthlib/common/LiAuthResponse;",
+      "Lcom/linkedin/android/liauthlib/common/LiCSRFResponse;",
+      "Lcom/linkedin/android/liauthlib/common/LiException;",
+      "Lcom/linkedin/android/liauthlib/common/LiPasskeyResponseWrapper;",
+      "Lcom/linkedin/android/liauthlib/common/LiRegistrationException;",
+      "Lcom/linkedin/android/liauthlib/common/LiRegistrationResponse;",
+      "Lcom/linkedin/android/liauthlib/common/LiRmApiErrorCode;",
+      "Lcom/linkedin/android/liauthlib/common/LiRmAssociationResponse;",
+      "Lcom/linkedin/android/liauthlib/common/LiRmEligibilityResponse;",
+      "Lcom/linkedin/android/liauthlib/common/LiSSOInfo;",
+      "Lcom/linkedin/android/liauthlib/common/LiSharedPrefUtils;",
+      "Lcom/linkedin/android/liauthlib/cookies/HttpCookieWrapper;",
+      "Lcom/linkedin/android/liauthlib/enterprise/AbstractEnterpriseAuthActivity;",
+      "Lcom/linkedin/android/liauthlib/enterprise/EnterpriseAuth;",
+      "Lcom/linkedin/android/liauthlib/network/NetworkUtils;",
+      "Lcom/linkedin/android/liauthlib/network/impl/AuthHttpStackWrapper;",
+      "Lcom/linkedin/android/liauthlib/postlogin/PostLoginChallengeHeaderListener;",
+      "Lcom/linkedin/android/liauthlib/postlogin/PostLoginChallengeWebViewActivity;",
+      "Lcom/linkedin/android/liauthlib/postlogin/util/PostLoginChallengeCounterMetric;",
+      "Lcom/linkedin/android/liauthlib/postlogin/util/PostLoginChallengeSharedPreference;",
+      "Lcom/linkedin/android/liauthlib/postlogin/util/PostLoginChallengeTaskStatus;",
+      "Lcom/linkedin/android/liauthlib/registration/ChallengeWebViewV2Activity;",
+      "Lcom/linkedin/android/liauthlib/registration/CheckpointChallengeResponseData;",
+      "Lcom/linkedin/android/liauthlib/registration/RegistrationHelper;",
+      "Lcom/linkedin/android/liauthlib/registration/RegistrationInfo;",
+      "Lcom/linkedin/android/liauthlib/registration/RegistrationResponseData;",
+      "Lcom/linkedin/android/liauthlib/sso/IAuthService;",
+      "Lcom/linkedin/android/liauthlib/sso/LiSSOServiceBindingListener;",
+      "Lcom/linkedin/android/liauthlib/sso/LiSSOHelper;",
+      "Lcom/linkedin/android/liauthlib/sso/LiSSOService;",
+      "Lcom/linkedin/android/liauthlib/sso/LiSSOServiceConnection;",
+      "Lcom/linkedin/android/liauthlib/thirdparty/LiThirdPartyAuthorizeActivity;",
+      "Lcom/linkedin/android/liauthlib/thirdparty/LiThirdPartyAuthorizeActivityHelper;",
+      "Lcom/linkedin/android/liauthlib/thirdparty/LiThirdPartyAuthorizer;",
+      "Lcom/linkedin/android/liauthlib/thirdparty/LiThirdPartyViewUrlActivity;",
+      "Lcom/linkedin/android/liauthlib/thirdparty/LiThirdPartyWebViewAuthorizeActivity;",
+      "Lcom/linkedin/android/liauthlib/utils/EdgeToEdgeUtil;",
+      "Lcom/linkedin/android/liauthlib/utils/InputValidator;",
+      "Lcom/linkedin/android/liauthlib/utils/LiAuthLocaleUtils;",
+      "Lcom/linkedin/android/liauthlib/utils/LiAuthUtils;",
+      "Lcom/linkedin/android/liauthlib/utils/LoginHelperUtil;",
+      "Lcom/linkedin/android/liauthlib/utils/LoginResultUtil;",
+      "Lcom/linkedin/android/liauthlib/utils/UrlUtils;",
+      "Lcom/linkedin/android/liauthlib/utils/UserAgentUtil;",
+      "Lcom/linkedin/android/liauthlib/webview/AppleSignInWebViewInterface;",
+      "Lcom/linkedin/android/liauthlib/webview/JSBridgeWebViewInterface;",
+      "Lcom/linkedin/android/liauthlib/webview/LivenessCheckWebViewInterface;",
+      "Lcom/linkedin/android/liauthlib/webview/RememberMeWebViewInterface;"
+    ],
+    "strings": [
+      "/uas/authenticate",
+      "/uas/directLogout",
+      "/uas/issueLoginCookie",
+      "/uas/mobilesdk/authorize",
+      "User-Agent",
+      "X-LI-User-Agent"
+    ]
+  },
+  "classes5.dex": {
+    "classes": [
+      "Lcom/linkedin/android/growth/login/FastrackLoginViewData;",
+      "Lcom/linkedin/android/growth/login/SSOViewData;",
+      "Lcom/linkedin/android/liauthlib/common/AppleSignInResponseData;",
+      "Lcom/linkedin/android/liauthlib/cookies/CookieUtils;"
+    ],
+    "strings": [
+      "/uas/authenticate",
+      "https://www.linkedin.com/uas/login?fromSignIn=true&session_redirect="
+    ]
+  },
+  "classes6.dex": {
+    "classes": [
+      "Lcom/linkedin/android/growth/login/AppLockIdleTimeout;",
+      "Lcom/linkedin/android/growth/login/AppLockPostLoginPrompt;",
+      "Lcom/linkedin/android/growth/login/LoginUrlMappingImpl;",
+      "Lcom/linkedin/android/growth/login/SSOLoginCounterMetric;"
+    ],
+    "strings": [
+      "(http|https)://www.linkedin(-ei)?.com/uas/logout+",
+      "/uas/auth",
+      "/uas/logout",
+      "User-Agent"
+    ]
+  },
+  "classes7.dex": {
+    "classes": [
+      "Lcom/linkedin/android/liauthlib/thirdparty/LiThirdPartyErrorCode;"
+    ],
+    "strings": [
+      "User-Agent"
+    ]
+  },
+  "classes8.dex": {
+    "classes": [],
+    "strings": []
+  }
+}

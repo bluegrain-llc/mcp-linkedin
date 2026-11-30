@@ -1,0 +1,77 @@
+{
+  "feature": "antiabuse",
+  "methods": [
+    {
+      "id": "d37afa7be9c23c21",
+      "signature": "Lcom/linkedin/android/antiabuse/AntiAbuseActivityLifeCycle$onActivityPostResumed$1;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;",
+      "owner": "Lcom/linkedin/android/antiabuse/AntiAbuseActivityLifeCycle$onActivityPostResumed$1;",
+      "name": "invokeSuspend",
+      "dex": "classes.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Ljava/lang/Object;",
+          "type": "java.lang.Object"
+        }
+      ],
+      "return_type": "java.lang.Object",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "9af0e7996f6312a9",
+      "signature": "Lcom/linkedin/android/antiabuse/AntiAbuseWebView$$ExternalSyntheticLambda5;->onReceiveValue(Ljava/lang/Object;)V",
+      "owner": "Lcom/linkedin/android/antiabuse/AntiAbuseWebView$$ExternalSyntheticLambda5;",
+      "name": "onReceiveValue",
+      "dex": "classes.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Ljava/lang/Object;",
+          "type": "java.lang.Object"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "112bc3aa6053c130",
+      "signature": "Lcom/linkedin/android/antiabuse/preLoginFingerprinting/PreLoginFingerprintingHeaderWebView$createWebView$1$2;->postMessage(Ljava/lang/String;)V",
+      "owner": "Lcom/linkedin/android/antiabuse/preLoginFingerprinting/PreLoginFingerprintingHeaderWebView$createWebView$1$2;",
+      "name": "postMessage",
+      "dex": "classes.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    }
+  ]
+}

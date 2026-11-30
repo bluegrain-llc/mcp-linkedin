@@ -1,0 +1,3 @@
+interface:
+  display_name: "LinkedIn Assistant"
+  short_description: "Read LinkedIn and prepare account actions"

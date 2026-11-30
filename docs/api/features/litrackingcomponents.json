@@ -1,0 +1,145 @@
+{
+  "feature": "litrackingcomponents",
+  "methods": [
+    {
+      "id": "54e2032f11fd3f8d",
+      "signature": "Lcom/linkedin/android/litrackingcomponents/symbols/SymbolTableHolder$GeneratedSymbolTable$InnerPopulator27;->populateSymbols([Ljava/lang/String;Ljava/util/HashMap;)V",
+      "owner": "Lcom/linkedin/android/litrackingcomponents/symbols/SymbolTableHolder$GeneratedSymbolTable$InnerPopulator27;",
+      "name": "populateSymbols",
+      "dex": "classes6.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "[Ljava/lang/String;",
+          "type": "java.lang.String[]"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Ljava/util/HashMap;",
+          "type": "java.util.HashMap"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "c97eef345b6a8bea",
+      "signature": "Lcom/linkedin/android/litrackingcomponents/symbols/SymbolTableHolder$GeneratedSymbolTable$InnerPopulator28;->populateSymbols([Ljava/lang/String;Ljava/util/HashMap;)V",
+      "owner": "Lcom/linkedin/android/litrackingcomponents/symbols/SymbolTableHolder$GeneratedSymbolTable$InnerPopulator28;",
+      "name": "populateSymbols",
+      "dex": "classes6.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "[Ljava/lang/String;",
+          "type": "java.lang.String[]"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Ljava/util/HashMap;",
+          "type": "java.util.HashMap"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "e7b2b26d6205effe",
+      "signature": "Lcom/linkedin/android/litrackingcomponents/symbols/SymbolTableHolder$GeneratedSymbolTable$InnerPopulator72;->populateSymbols([Ljava/lang/String;Ljava/util/HashMap;)V",
+      "owner": "Lcom/linkedin/android/litrackingcomponents/symbols/SymbolTableHolder$GeneratedSymbolTable$InnerPopulator72;",
+      "name": "populateSymbols",
+      "dex": "classes6.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "[Ljava/lang/String;",
+          "type": "java.lang.String[]"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Ljava/util/HashMap;",
+          "type": "java.util.HashMap"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "59bc6a705c9265ba",
+      "signature": "Lcom/linkedin/android/litrackingcomponents/symbols/SymbolTableHolder$GeneratedSymbolTable$InnerPopulator84;->populateSymbols([Ljava/lang/String;Ljava/util/HashMap;)V",
+      "owner": "Lcom/linkedin/android/litrackingcomponents/symbols/SymbolTableHolder$GeneratedSymbolTable$InnerPopulator84;",
+      "name": "populateSymbols",
+      "dex": "classes6.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "[Ljava/lang/String;",
+          "type": "java.lang.String[]"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Ljava/util/HashMap;",
+          "type": "java.util.HashMap"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "005debbcb747ac70",
+      "signature": "Lcom/linkedin/android/litrackingcomponents/utils/DataUtils;->getRequestHeaders(Z)Ljava/util/TreeMap;",
+      "owner": "Lcom/linkedin/android/litrackingcomponents/utils/DataUtils;",
+      "name": "getRequestHeaders",
+      "dex": "classes7.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Z",
+          "type": "boolean"
+        }
+      ],
+      "return_type": "java.util.TreeMap",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    }
+  ]
+}

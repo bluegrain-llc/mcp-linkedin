@@ -1,0 +1,34 @@
+{
+  "feature": "flow",
+  "methods": [
+    {
+      "id": "383c70fc1c1f6161",
+      "signature": "Lcom/linkedin/android/flow/resources/CacheReservoirImpl$write$$inlined$map$1;->collect(Lkotlinx/coroutines/flow/FlowCollector;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;",
+      "owner": "Lcom/linkedin/android/flow/resources/CacheReservoirImpl$write$$inlined$map$1;",
+      "name": "collect",
+      "dex": "classes7.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lkotlinx/coroutines/flow/FlowCollector;",
+          "type": "kotlinx.coroutines.flow.FlowCollector"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Lkotlin/coroutines/Continuation;",
+          "type": "kotlin.coroutines.Continuation"
+        }
+      ],
+      "return_type": "java.lang.Object",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    }
+  ]
+}

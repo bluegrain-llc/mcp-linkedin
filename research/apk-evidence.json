@@ -1,0 +1,1911 @@
+{
+  "sha256": "374d90477a2d2249498ba081742e297e38ec60218784e634dd760d77e899f3cd",
+  "package": "com.linkedin.android",
+  "version_name": "6.1.1",
+  "version_code": "111206000",
+  "certificate_sha256": [
+    "3b6a403ca91d56ab854517720203176640816d3f923f92cca16138f5cc3d0727"
+  ],
+  "signer_note": "Certificate extraction is not APK signature validation or publisher attribution.",
+  "signature_verification": {
+    "performed": true,
+    "passed": true,
+    "apksigner_jar_sha256": "3716d9311e55d2b0918a2fd9d54ba9e406c5f6abeea700b287f11259bc163dec",
+    "verified_schemes": [
+      "v1 scheme (JAR signing)",
+      "v2 scheme (APK Signature Scheme v2)"
+    ],
+    "publisher_attribution": "Requires independent comparison with a trusted publisher certificate."
+  },
+  "api_roots": [
+    "/zephyr/api/",
+    "/zephyr/api/"
+  ],
+  "routes": [
+    {
+      "name": "CONFIGURATION",
+      "path": "configuration",
+      "line": 25
+    },
+    {
+      "name": "ME",
+      "path": "me",
+      "line": 26
+    },
+    {
+      "name": "SETTINGS",
+      "path": "me/settings",
+      "line": 27
+    },
+    {
+      "name": "LIX",
+      "path": "lixTreatments",
+      "line": 28
+    },
+    {
+      "name": "MUX",
+      "path": "mux",
+      "line": 29
+    },
+    {
+      "name": "SECURE_MUX",
+      "path": "mux/secure",
+      "line": 30
+    },
+    {
+      "name": "PSETTINGS_GROUP",
+      "path": "/psettings/group",
+      "line": 31
+    },
+    {
+      "name": "FEED",
+      "path": "feed/updates",
+      "line": 32
+    },
+    {
+      "name": "FEED_BADGING",
+      "path": "feed/badge",
+      "line": 33
+    },
+    {
+      "name": "FEED_LIKES",
+      "path": "feed/likes",
+      "line": 34
+    },
+    {
+      "name": "FEED_COMMENTS",
+      "path": "feed/comments",
+      "line": 35
+    },
+    {
+      "name": "FEED_URL_PREVIEW",
+      "path": "feed/urlpreview",
+      "line": 36
+    },
+    {
+      "name": "FEED_HITS",
+      "path": "feed/hits",
+      "line": 37
+    },
+    {
+      "name": "FEED_SOCIAL",
+      "path": "feed/social",
+      "line": 38
+    },
+    {
+      "name": "FEED_LEAD_GEN_FORM",
+      "path": "feed/leadGenForm",
+      "line": 39
+    },
+    {
+      "name": "FEED_PACKAGE_RECOMMENDATIONS",
+      "path": "feed/packageRecommendations",
+      "line": 40
+    },
+    {
+      "name": "FEED_RICH_RECOMMENDATIONS",
+      "path": "feed/richRecommendedEntities",
+      "line": 41
+    },
+    {
+      "name": "FEED_TOPICS",
+      "path": "feed/topics",
+      "line": 42
+    },
+    {
+      "name": "FEED_ATTACHMENTS",
+      "path": "feed/attachments",
+      "line": 43
+    },
+    {
+      "name": "FEED_GDPR_CONSENT",
+      "path": "feed/gdprConsent",
+      "line": 44
+    },
+    {
+      "name": "FEED_SAVE_ACTION",
+      "path": "voyagerFeedSaveActions",
+      "line": 45
+    },
+    {
+      "name": "FEED_CONTENT_TOPIC_DATA",
+      "path": "feed/contentTopicData",
+      "line": 46
+    },
+    {
+      "name": "FEED_SPONSORED_UPDATES",
+      "path": "feed/sponsoredUpdates",
+      "line": 47
+    },
+    {
+      "name": "FEED_TRANSLATION",
+      "path": "feed/dynamicTranslations",
+      "line": 48
+    },
+    {
+      "name": "NEW_STORYLINES",
+      "path": "voyagerNewsStorylines",
+      "line": 49
+    },
+    {
+      "name": "FEED_POLL",
+      "path": "zephyrNormPolls",
+      "line": 50
+    },
+    {
+      "name": "FEED_POLL_VOTE",
+      "path": "zephyrPollVotes",
+      "line": 51
+    },
+    {
+      "name": "FEED_POLL_SUMMARY",
+      "path": "voyagerFeedPollsPollSummary",
+      "line": 52
+    },
+    {
+      "name": "FEED_CAMPAIGN_SEARCH",
+      "path": "zephyrSearchHotWords",
+      "line": 53
+    },
+    {
+      "name": "ME_FEED_BADGING",
+      "path": "identity/badge",
+      "line": 54
+    },
+    {
+      "name": "ME_FEED_CARDS",
+      "path": "identity/cards",
+      "line": 55
+    },
+    {
+      "name": "ME_FEED_PANELS",
+      "path": "identity/panels",
+      "line": 56
+    },
+    {
+      "name": "ME_FEED_HEADER",
+      "path": "identity/header",
+      "line": 57
+    },
+    {
+      "name": "ME_WVMP_CARDS",
+      "path": "identity/wvmpCards",
+      "line": 58
+    },
+    {
+      "name": "ME_CONTENT_ANALYTICS_HEADER",
+      "path": "identity/socialUpdateAnalyticsHeader",
+      "line": 59
+    },
+    {
+      "name": "ME_CONTENT_ANALYTICS_HIGHLIGHTS",
+      "path": "identity/socialUpdateAnalytics",
+      "line": 60
+    },
+    {
+      "name": "NOTIFICATION_CARDS",
+      "path": "identity/notificationCards",
+      "line": 61
+    },
+    {
+      "name": "NOTIFICATION_SEGMENTS",
+      "path": "identity/notificationSegments",
+      "line": 62
+    },
+    {
+      "name": "NOTIFICATION_SETTINGS",
+      "path": "identity/notificationSettings",
+      "line": 63
+    },
+    {
+      "name": "NOTIFICATION_GROUPS",
+      "path": "identity/notificationSettingGroups",
+      "line": 64
+    },
+    {
+      "name": "NOTIFICATION_APPRECIATION_TEMPLATE",
+      "path": "identity/appreciationTemplate",
+      "line": 65
+    },
+    {
+      "name": "NOTIFICATION_APPRECIATION_CREATE",
+      "path": "identity/appreciation",
+      "line": 66
+    },
+    {
+      "name": "ABI_FLOW",
+      "path": "growth/pageContent/voyager_abi_flow",
+      "line": 67
+    },
+    {
+      "name": "ABI_PAST_IMPORTED_CONTACTS_FLOW",
+      "path": "growth/pageContent/voyager_abi_past_imported_contacts_flow",
+      "line": 68
+    },
+    {
+      "name": "ABI_AUTOSYNC_TOAST",
+      "path": "growth/pageContent/voyager_abi_autosync_toast",
+      "line": 69
+    },
+    {
+      "name": "ABI_CONTACTS_FILTERING",
+      "path": "growth/contactsFiltering",
+      "line": 70
+    },
+    {
+      "name": "PROFILE",
+      "path": "identity/profiles",
+      "line": 71
+    },
+    {
+      "name": "POSITION_PRIVACY",
+      "path": "zephyrBarcodePrivacySettings",
+      "line": 72
+    },
+    {
+      "name": "PROFILE_IN_APP_EDUCATION",
+      "path": "growth/pageContent/voyager_profile_in_app_education",
+      "line": 73
+    },
+    {
+      "name": "NORMALIZED_PROFILE",
+      "path": "identity/normProfiles",
+      "line": 74
+    },
+    {
+      "name": "MINIPROFILE",
+      "path": "identity/miniprofiles",
+      "line": 75
+    },
+    {
+      "name": "PROFILE_COMPLETENESS",
+      "path": "identity/profileCompleteness",
+      "line": 76
+    },
+    {
+      "name": "DASHBOARD",
+      "path": "identity/profile/dashboard",
+      "line": 77
+    },
+    {
+      "name": "SUGGESTED_ENDORSEMENT",
+      "path": "identity/suggestedEndorsements",
+      "line": 78
+    },
+    {
+      "name": "SEARCH_APPEARANCES",
+      "path": "voyagerIdentitySearchAppearances",
+      "line": 79
+    },
+    {
+      "name": "STATE",
+      "path": "states",
+      "line": 80
+    },
+    {
+      "name": "CITY",
+      "path": "cities",
+      "line": 81
+    },
+    {
+      "name": "REGION",
+      "path": "regions",
+      "line": 82
+    },
+    {
+      "name": "SEARCH",
+      "path": "search/hits",
+      "line": 83
+    },
+    {
+      "name": "SEARCH_QUERY_SUGGESTION",
+      "path": "voyagerSearchQueries",
+      "line": 84
+    },
+    {
+      "name": "SEARCH_BLENDED",
+      "path": "search/blended",
+      "line": 85
+    },
+    {
+      "name": "SEARCH_HISTORY",
+      "path": "search/history",
+      "line": 86
+    },
+    {
+      "name": "SEARCH_FACET",
+      "path": "search/facets",
+      "line": 87
+    },
+    {
+      "name": "SEARCH_TOPICS",
+      "path": "search/topics",
+      "line": 88
+    },
+    {
+      "name": "SEARCH_QUERIES",
+      "path": "search/queries",
+      "line": 89
+    },
+    {
+      "name": "SEARCH_DEGREES",
+      "path": "search/degrees",
+      "line": 90
+    },
+    {
+      "name": "SEARCH_ADS",
+      "path": "search/ads",
+      "line": 91
+    },
+    {
+      "name": "SEARCH_FILTERS",
+      "path": "search/filters",
+      "line": 92
+    },
+    {
+      "name": "SEARCH_JYMBII_ADS",
+      "path": "search/wwuAds",
+      "line": 93
+    },
+    {
+      "name": "SEARCH_SAVED_SEARCH",
+      "path": "search/savedSearches",
+      "line": 94
+    },
+    {
+      "name": "TYPEAHEAD",
+      "path": "typeahead/hits",
+      "line": 95
+    },
+    {
+      "name": "TYPEAHEADV2",
+      "path": "typeahead/hitsV2",
+      "line": 96
+    },
+    {
+      "name": "TYPEAHEAD_HITS",
+      "path": "voyagerTypeaheadHits",
+      "line": 97
+    },
+    {
+      "name": "GUIDED_SEARCH_CLUSTER",
+      "path": "search/cluster",
+      "line": 98
+    },
+    {
+      "name": "FILE_UPLOAD_TOKEN",
+      "path": "fileUploadToken",
+      "line": 99
+    },
+    {
+      "name": "AMBRY_UPLOAD_URLS",
+      "path": "voyagerAmbryUploadUrls",
+      "line": 100
+    },
+    {
+      "name": "MESSAGING_REALTIME_ONBOARDING",
+      "path": "growth/pageContent/messaging_realtime",
+      "line": 101
+    },
+    {
+      "name": "MESSAGING_PRESENCE_ONBOARDING",
+      "path": "growth/pageContent/messaging_presence",
+      "line": 102
+    },
+    {
+      "name": "MESSAGING_GIF_TOOLTIP_ONBOARDING",
+      "path": "growth/pageContent/messaging%3Agif_tooltip",
+      "line": 103
+    },
+    {
+      "name": "MESSAGING_EXPANDABLE_COMPOSE_TOOLTIP_ONBOARDING",
+      "path": "growth/pageContent/messaging%3Aexpandable_compose_tooltip",
+      "line": 104
+    },
+    {
+      "name": "MESSAGING_INBOX_ONBOARDING",
+      "path": "growth/pageContent/message_inbox",
+      "line": 105
+    },
+    {
+      "name": "MESSAGING_ROOT",
+      "path": "messaging",
+      "line": 106
+    },
+    {
+      "name": "MESSAGING_CONVERSATIONS",
+      "path": "messaging/conversations",
+      "line": 107
+    },
+    {
+      "name": "MESSAGING_CONVERSATION_ACCESS_CODE_PREVIEWS",
+      "path": "messaging/conversationAccessCodePreviews",
+      "line": 108
+    },
+    {
+      "name": "MESSAGING_BADGING",
+      "path": "messaging/badge",
+      "line": 109
+    },
+    {
+      "name": "MESSAGING_INMAIL_CREDITS",
+      "path": "messaging/credits",
+      "line": 110
+    },
+    {
+      "name": "MESSAGING_ATTACHMENTS",
+      "path": "voyagerMessagingAttachments",
+      "line": 111
+    },
+    {
+      "name": "MESSAGING_RECONNECT_BANNER",
+      "path": "messaging/peripheral/reconnectionSuggestions",
+      "line": 112
+    },
+    {
+      "name": "MESSAGING_SUGGESTED_RECIPIENTS",
+      "path": "messaging/peripheral/recipientSuggestions",
+      "line": 113
+    },
+    {
+      "name": "MESSAGING_SEARCH_HISTORY",
+      "path": "messaging/peripheral/messagingSearchHistory",
+      "line": 114
+    },
+    {
+      "name": "MESSAGING_TYPEAHEAD",
+      "path": "messaging/typeahead/hits",
+      "line": 115
+    },
+    {
+      "name": "MESSAGING_PROMO",
+      "path": "messaging/peripheral/promo",
+      "line": 116
+    },
+    {
+      "name": "MESSAGING_INBOT",
+      "path": "messaging/bots/inbot",
+      "line": 117
+    },
+    {
+      "name": "MESSAGING_TWILIO_VIDEO_ACCESS",
+      "path": "messaging/videoPrototype",
+      "line": 118
+    },
+    {
+      "name": "MESSAGING_PRESENCE_STATUSES",
+      "path": "messaging/presenceStatuses",
+      "line": 119
+    },
+    {
+      "name": "MESSAGING_THIRD_PARTY_MEDIA",
+      "path": "messaging/thirdPartyMedia",
+      "line": 120
+    },
+    {
+      "name": "MESSAGING_SYNC_CONVERSATIONS",
+      "path": "messaging/sync/conversations",
+      "line": 121
+    },
+    {
+      "name": "MUPLD",
+      "path": "mupld/upload",
+      "line": 122
+    },
+    {
+      "name": "MUPLD_ATTACHMENT",
+      "path": "mupld/attachment",
+      "line": 123
+    },
+    {
+      "name": "MUPLD_JOB_APPLICATION_RESUME",
+      "path": "mupld/cappts",
+      "line": 124
+    },
+    {
+      "name": "COMPANY",
+      "path": "entities/companies",
+      "line": 125
+    },
+    {
+      "name": "COMPANY_VIEW",
+      "path": "entities/companiesView",
+      "line": 126
+    },
+    {
+      "name": "COMPANY_DECO",
+      "path": "organization/companies",
+      "line": 127
+    },
+    {
+      "name": "SCHOOL_DECO",
+      "path": "organization/schools",
+      "line": 128
+    },
+    {
+      "name": "COMPANY_LANDING_PAGE",
+      "path": "organization/landingPageContents",
+      "line": 129
+    },
+    {
+      "name": "COMPANY_CAREER_PAGE_SETTINGS",
+      "path": "organization/careerPageSettings",
+      "line": 130
+    },
+    {
+      "name": "COMPANY_TARGETED_CONTENT",
+      "path": "organization/targetedContents",
+      "line": 131
+    },
+    {
+      "name": "COMPANY_CULTURAL_INSIGHTS",
+      "path": "organization/culturalInsights",
+      "line": 132
+    },
+    {
+      "name": "COMPANY_PREMIUM_INSIGHTS",
+      "path": "organization/premiumInsights",
+      "line": 133
+    },
+    {
+      "name": "COMPANY_RECOMMENDATIONS",
+      "path": "organization/companyRecommendations",
+      "line": 134
+    },
+    {
+      "name": "COMPANY_NOTIFICATION_CARDS",
+      "path": "organization/notificationCards",
+      "line": 135
+    },
+    {
+      "name": "ORGANIZATION_ADMIN_UPDATES",
+      "path": "organization/adminUpdates",
+      "line": 136
+    },
+    {
+      "name": "JOB_SEEKER_PREFERENCES",
+      "path": "jobs/jobSeekerPreferences",
+      "line": 137
+    },
+    {
+      "name": "JOB_SEEKER_SAVED_ANSWERS",
+      "path": "jobs/jobSeekerSavedAnswers",
+      "line": 138
+    },
+    {
+      "name": "JOB_POSTINGS",
+      "path": "jobs/jobPostings",
+      "line": 139
+    },
+    {
+      "name": "JOB_SALARY_STATUS",
+      "path": "zephyrSalarySubmissionStatus",
+      "line": 140
+    },
+    {
+      "name": "JOB_SALARY_SUBMISSION",
+      "path": "voyagerSalarySubmission",
+      "line": 141
+    },
+    {
+      "name": "JOB_ZEPHYR_SALARY_INSIGHTS",
+      "path": "zephyrSalaryInsights",
+      "line": 142
+    },
+    {
+      "name": "JOB_APPLICATIONS",
+      "path": "jobs/jobApplications",
+      "line": 143
+    },
+    {
+      "name": "JOB_RELEVANCE_FEEDBACK",
+      "path": "jobs/entityRelevanceFeedback",
+      "line": 144
+    },
+    {
+      "name": "JOB_RECOMMENDATIONS",
+      "path": "jobs/jobPostingRecommendations",
+      "line": 145
+    },
+    {
+      "name": "FLAVORED_JOB_RECOMMENDATIONS",
+      "path": "voyagerJobsFlavoredJobPostingRecommendations",
+      "line": 146
+    },
+    {
+      "name": "JOB_APPLICANT_INSIGHTS",
+      "path": "jobs/applicantInsights",
+      "line": 147
+    },
+    {
+      "name": "JOB_FAST_GROWING_COMPANIES",
+      "path": "jobs/fastGrowingCompanies",
+      "line": 148
+    },
+    {
+      "name": "JOB_POSTING_REFERRALS",
+      "path": "jobs/jobPostingReferrals",
+      "line": 149
+    },
+    {
+      "name": "JOB_TOP_APPLICANT_JOB",
+      "path": "jobs/topApplicantJobs",
+      "line": 150
+    },
+    {
+      "name": "JOB_MEMBER_RESUME",
+      "path": "jobs/resumes",
+      "line": 151
+    },
+    {
+      "name": "JOB_STATIC_IMAGE_MAP_URLS",
+      "path": "jobs/staticImageMapUrls",
+      "line": 152
+    },
+    {
+      "name": "JOB_COMMUTE_ROUTES",
+      "path": "jobs/commuteRoutes",
+      "line": 153
+    },
+    {
+      "name": "JOB_SEARCH",
+      "path": "jobs/search",
+      "line": 154
+    },
+    {
+      "name": "JOBS_HOME_TEMPLATES",
+      "path": "jobs/jobsHomeTemplates",
+      "line": 155
+    },
+    {
+      "name": "JOBS_SAVED_SEARCHES",
+      "path": "voyagerJobsSavedSearches",
+      "line": 156
+    },
+    {
+      "name": "JOBS_SUPERTITLE",
+      "path": "jobs/superTitles",
+      "line": 157
+    },
+    {
+      "name": "JOB",
+      "path": "entities/jobs",
+      "line": 158
+    },
+    {
+      "name": "JOB_NO_INTEREST",
+      "path": "voyagerJobsEntityRelevanceFeedback",
+      "line": 159
+    },
+    {
+      "name": "JYMBII",
+      "path": "entities/jymbii",
+      "line": 160
+    },
+    {
+      "name": "SCHOOL",
+      "path": "entities/schools",
+      "line": 161
+    },
+    {
+      "name": "GROUP",
+      "path": "entities/groups",
+      "line": 162
+    },
+    {
+      "name": "GROUPS",
+      "path": "groups/groups",
+      "line": 163
+    },
+    {
+      "name": "GROUPS_UPDATES",
+      "path": "groups/updates",
+      "line": 164
+    },
+    {
+      "name": "GROUP_MEMBERSHIPS",
+      "path": "groups/groupMemberships",
+      "line": 165
+    },
+    {
+      "name": "LOCAL_SKILL_EXPERT_SUGGESTIONS",
+      "path": "voyagerIdentityLocalSkillExpertSuggestions",
+      "line": 166
+    },
+    {
+      "name": "PREMIUM_PRODUCTS",
+      "path": "premium/products",
+      "line": 167
+    },
+    {
+      "name": "SUBSCRIPTION_CART",
+      "path": "premium/cart",
+      "line": 168
+    },
+    {
+      "name": "PREMIUM_ONBOARDING",
+      "path": "premium/onboarding",
+      "line": 169
+    },
+    {
+      "name": "PREMIUM_FEATURE_ACCESS",
+      "path": "premium/featureAccess",
+      "line": 170
+    },
+    {
+      "name": "PREMIUM_PROFINDER_PROMO",
+      "path": "premium/profinderPromo",
+      "line": 171
+    },
+    {
+      "name": "PREMIUM_MY_PREMIUM",
+      "path": "premium/myPremium",
+      "line": 172
+    },
+    {
+      "name": "PREMIUM_EXPLORE_PREMIUM",
+      "path": "premium/explorePremium",
+      "line": 173
+    },
+    {
+      "name": "PREMIUM_INSIGHTS",
+      "path": "premium/premiumInsights",
+      "line": 174
+    },
+    {
+      "name": "PREMIUM_FREEMIUM_ELIGIBILITY",
+      "path": "premium/timeBasedFreeFeatureAccessEligibility",
+      "line": 175
+    },
+    {
+      "name": "PREMIUM_LEARNING",
+      "path": "learning/recommendations",
+      "line": 176
+    },
+    {
+      "name": "PREMIUM_PROFINDER_QUESTIONNAIRE",
+      "path": "premium/profinderQuestionnaires",
+      "line": 177
+    },
+    {
+      "name": "PREMIUM_PROFINDER_REQUEST_FOR_PROPOSALS",
+      "path": "premium/requestsForProposals",
+      "line": 178
+    },
+    {
+      "name": "PREMIUM_PROFINDER_RELATEDSERVICES",
+      "path": "premium/relatedProfinderServices",
+      "line": 179
+    },
+    {
+      "name": "PREMIUM_WELCOME_FLOW_CARDS",
+      "path": "premium/welcomeFlowCards",
+      "line": 180
+    },
+    {
+      "name": "CONNECTIONS_DASH",
+      "path": "relationships/dash/connections",
+      "line": 181
+    },
+    {
+      "name": "CONNECTIONS",
+      "path": "relationships/connections",
+      "line": 182
+    },
+    {
+      "name": "CONNECTIONS_SUMMARY",
+      "path": "relationships/connectionsSummary",
+      "line": 183
+    },
+    {
+      "name": "RELATIONSHIPS_DISCOVERY",
+      "path": "voyagerRelationshipsDiscovery",
+      "line": 184
+    },
+    {
+      "name": "CONTACT_SYNC_CONNECTIONS",
+      "path": "relationships/contactSyncConnections",
+      "line": 185
+    },
+    {
+      "name": "PROPS",
+      "path": "relationships/propsV2",
+      "line": 186
+    },
+    {
+      "name": "RELATIONSHIPS_COHORTS",
+      "path": "voyagerRelationshipsCohorts",
+      "line": 187
+    },
+    {
+      "name": "RELATIONSHIPS_PYMKS",
+      "path": "relationships/pymks",
+      "line": 188
+    },
+    {
+      "name": "RELATIONSHIPS_PEOPLE_YOU_MAY_KNOW",
+      "path": "voyagerRelationshipsPeopleYouMayKnow",
+      "line": 189
+    },
+    {
+      "name": "RELATIONSHIPS_INVITATIONS_SUMMARY",
+      "path": "relationships/invitationsSummary",
+      "line": 190
+    },
+    {
+      "name": "RELATIONSHIPS_INVITATIONS",
+      "path": "relationships/invitations",
+      "line": 191
+    },
+    {
+      "name": "RELATIONSHIPS_INVITATION_VIEWS",
+      "path": "relationships/invitationViews",
+      "line": 192
+    },
+    {
+      "name": "RELATIONSHIPS_NORM_INVITATIONS",
+      "path": "relationships/normInvitations",
+      "line": 193
+    },
+    {
+      "name": "RELATIONSHIPS_BADGING",
+      "path": "relationships/badge",
+      "line": 194
+    },
+    {
+      "name": "RELATIONSHIPS_THERMOMETER_CARD",
+      "path": "relationships/thermometerCard",
+      "line": 195
+    },
+    {
+      "name": "RELATIONSHIPS_MYNETWORK_NOTIFICATIONS",
+      "path": "voyagerRelationshipsMyNetworkNotifications",
+      "line": 196
+    },
+    {
+      "name": "MY_NETWORK_ABI_IN_PYMK",
+      "path": "growth/pageContent/voyager_my_network_abi_in_pymk",
+      "line": 197
+    },
+    {
+      "name": "MY_NETWORK_CONNECTION_INSIGHTS",
+      "path": "voyagerRelationshipsConnectionInsights",
+      "line": 198
+    },
+    {
+      "name": "MY_NETWORK_CONNECTION_SUGGESTIONS",
+      "path": "voyagerRelationshipsConnectionSuggestions",
+      "line": 199
+    },
+    {
+      "name": "MY_NETWORK_START_DATE_PROMO",
+      "path": "growth/pageContent/my_network_start_date_promo",
+      "line": 200
+    },
+    {
+      "name": "BASIC_LOCATION",
+      "path": "voyagerGrowthBasicLocations",
+      "line": 201
+    },
+    {
+      "name": "ONBOARDING_FLOW",
+      "path": "growth/pageContent/onboarding-voyager",
+      "line": 202
+    },
+    {
+      "name": "ONBOARDING_LAPSE_FLOW_ZEPHYR",
+      "path": "growth/pageContent/onboarding-zephyr-lapsed",
+      "line": 203
+    },
+    {
+      "name": "REGISTRATION_SOURCE",
+      "path": "zephyrRegistrationSource",
+      "line": 204
+    },
+    {
+      "name": "ONBOARDING_STEP_FLOW",
+      "path": "voyagerOnboardingOnboardingStep",
+      "line": 205
+    },
+    {
+      "name": "NEW_TO_VOYAGER",
+      "path": "growth/pageContent/new-to-voyager",
+      "line": 206
+    },
+    {
+      "name": "BABY_CARROT",
+      "path": "growth/pageContent/baby-carrot",
+      "line": 207
+    },
+    {
+      "name": "ONBOARDING_LAUNCH",
+      "path": "growth/onboardingLaunch",
+      "line": 208
+    },
+    {
+      "name": "TAKEOVERS",
+      "path": "takeovers",
+      "line": 209
+    },
+    {
+      "name": "UNDERAGE_CHECK",
+      "path": "growth/underage",
+      "line": 210
+    },
+    {
+      "name": "CHANNELS",
+      "path": "growth/channels",
+      "line": 211
+    },
+    {
+      "name": "NORM_INVITATIONS",
+      "path": "voyagerGrowthNormInvitations",
+      "line": 212
+    },
+    {
+      "name": "EMAIL",
+      "path": "growth/emailConfirmationTask",
+      "line": 213
+    },
+    {
+      "name": "INDUSTRY",
+      "path": "industries",
+      "line": 214
+    },
+    {
+      "name": "COUNTRY",
+      "path": "countries",
+      "line": 215
+    },
+    {
+      "name": "VOYAGERGEO",
+      "path": "voyagerGeo",
+      "line": 216
+    },
+    {
+      "name": "GOAL_TYPE_RECOMMENDATIONS",
+      "path": "growth/goalTypeRecommendations",
+      "line": 217
+    },
+    {
+      "name": "GOALS",
+      "path": "growth/goals",
+      "line": 218
+    },
+    {
+      "name": "GROWTH_PYMK",
+      "path": "growth/pymk",
+      "line": 219
+    },
+    {
+      "name": "GROWTH_WECHAT_INVITE_INFO",
+      "path": "zephyrGrowthWeChatInviteInfo",
+      "line": 220
+    },
+    {
+      "name": "GROWTH_TENCENT_MEETING",
+      "path": "zephyrGrowthTencentMeetings",
+      "line": 221
+    },
+    {
+      "name": "CONTACTS",
+      "path": "growth/contacts",
+      "line": 222
+    },
+    {
+      "name": "SUGGESTED_ROUTES",
+      "path": "growth/suggestedRoutes",
+      "line": 223
+    },
+    {
+      "name": "GROWTH_SUGGESTED_CONTACTS_GROUP",
+      "path": "growth/suggestedContactsGroups",
+      "line": 224
+    },
+    {
+      "name": "INLAY",
+      "path": "growth/inLay",
+      "line": 225
+    },
+    {
+      "name": "LEGO_PAGE_IMPRESSION",
+      "path": "legoPageImpressionEvents",
+      "line": 226
+    },
+    {
+      "name": "LEGO_WIDGET_IMPRESSION",
+      "path": "legoWidgetImpressionEvents",
+      "line": 227
+    },
+    {
+      "name": "LEGO_WIDGET_ACTION",
+      "path": "legoWidgetActionEvents",
+      "line": 228
+    },
+    {
+      "name": "GUIDED_EDIT_FLOWS",
+      "path": "identity/ge",
+      "line": 229
+    },
+    {
+      "name": "PROFILE_COMPLETION_METER",
+      "path": "voyagerIdentityProfileCompletionMeter",
+      "line": 230
+    },
+    {
+      "name": "GUIDED_EDIT_U_EDIT",
+      "path": "voyagerUbiquitousEdit",
+      "line": 231
+    },
+    {
+      "name": "STANDARDIZED_TITLE",
+      "path": "voyagerIdentityStandardizedTitles",
+      "line": 232
+    },
+    {
+      "name": "NEXT",
+      "path": "entities/next",
+      "line": 233
+    },
+    {
+      "name": "PUSH_REGISTRATION",
+      "path": "pushRegistration",
+      "line": 234
+    },
+    {
+      "name": "ZEPHYR_RECOMMENDED_JOBS",
+      "path": "entities/miniJobs",
+      "line": 235
+    },
+    {
+      "name": "ZEPHYR_JOBS_PREFERENCE",
+      "path": "entities/jobRecommendationPreference",
+      "line": 236
+    },
+    {
+      "name": "CHINA_BLOCKED_URLS",
+      "path": "chinaBlockedUrls",
+      "line": 237
+    },
+    {
+      "name": "INDUSTRY_CATEGORY",
+      "path": "industryCategory",
+      "line": 238
+    },
+    {
+      "name": "COMPANY_SIZE",
+      "path": "companySizes",
+      "line": 239
+    },
+    {
+      "name": "SENIORITY",
+      "path": "seniorityLevels",
+      "line": 240
+    },
+    {
+      "name": "ZEPHYR_RECENT_JOBS",
+      "path": "entities/miniJobs",
+      "line": 241
+    },
+    {
+      "name": "UNFOLLOW_EDUCATE",
+      "path": "feed/packageRecommendations",
+      "line": 242
+    },
+    {
+      "name": "SYNC_CALENDAR",
+      "path": "voyagerGrowthCalendar",
+      "line": 243
+    },
+    {
+      "name": "APP_LAUNCHER",
+      "path": "appUniverse",
+      "line": 244
+    },
+    {
+      "name": "SAME_NAME_DIRECTORY",
+      "path": "voyagerGrowthSameNames",
+      "line": 245
+    },
+    {
+      "name": "BOOST",
+      "path": "premium/boost",
+      "line": 246
+    },
+    {
+      "name": "IDENTITY_PROFILES",
+      "path": "voyagerIdentityProfiles",
+      "line": 247
+    },
+    {
+      "name": "IDENTITY_PROFILE_ACTIONS_V2",
+      "path": "voyagerIdentityProfileActionsV2",
+      "line": 248
+    },
+    {
+      "name": "IDENTITY_OPPORTUNITY_MARKETPLACE",
+      "path": "voyagerIdentityMentorshipOpportunities",
+      "line": 249
+    },
+    {
+      "name": "MENTORSHIP_CONVERSATIONS",
+      "path": "voyagerMessagingConversations",
+      "line": 250
+    },
+    {
+      "name": "IDENTITY_MARKETPLACE_ROLES",
+      "path": "voyagerIdentityMarketplaceRoles",
+      "line": 251
+    },
+    {
+      "name": "IDENTITY_MARKETPLACE_CARDS",
+      "path": "voyagerIdentityMarketplaceCards",
+      "line": 252
+    },
+    {
+      "name": "IDENTITY_MARKETPLACE_PREFERENCES_FORM",
+      "path": "voyagerIdentityMarketplacePreferencesForm",
+      "line": 253
+    },
+    {
+      "name": "IDENTITY_MARKETPLACE_PREFERENCES_FORM_RESPONSE",
+      "path": "voyagerIdentityMarketplacePreferencesFormResponse",
+      "line": 254
+    },
+    {
+      "name": "TREASURY_URL_PREVIEW",
+      "path": "voyagerTreasuryUrlpreview",
+      "line": 255
+    },
+    {
+      "name": "IWERESTRICTION",
+      "path": "voyagerGrowthIWERestriction",
+      "line": 256
+    },
+    {
+      "name": "IDENTITY_NORMALIZED_PROFILES",
+      "path": "identity/normalizedProfiles",
+      "line": 257
+    },
+    {
+      "name": "COMMUNICATIONS_TAB_BADGES",
+      "path": "voyagerCommunicationsTabBadges",
+      "line": 258
+    },
+    {
+      "name": "INTERACTIVE_CAMPAIGN_HIGHLIGHTS",
+      "path": "voyagerOnboardingInteractiveCampaignHighlights",
+      "line": 259
+    },
+    {
+      "name": "ORGANIZATION_COMPANIES",
+      "path": "voyagerOrganizationCompanies",
+      "line": 260
+    },
+    {
+      "name": "ORGANIZATION_SCHOOL_V2",
+      "path": "voyagerOrganizationSchoolsV2",
+      "line": 261
+    },
+    {
+      "name": "LAUNCHPAD_CARD",
+      "path": "voyagerOnboardingLaunchpadCard",
+      "line": 262
+    },
+    {
+      "name": "LAUNCHPAD_CARD_V2",
+      "path": "zephyrGrowthChinaLaunchpad",
+      "line": 263
+    },
+    {
+      "name": "GROWTH_PAGE_CONTENT",
+      "path": "voyagerGrowthPageContent",
+      "line": 264
+    },
+    {
+      "name": "GROWTH_ONBOARDING_HANDLES",
+      "path": "voyagerOnboardingMemberHandles",
+      "line": 265
+    },
+    {
+      "name": "GROWTH_BENEFITS",
+      "path": "zephyrGrowthLightPremiumEntitlements",
+      "line": 266
+    },
+    {
+      "name": "PUBLISHING_CONTENT",
+      "path": "publishing/firstPartyContent",
+      "line": 267
+    },
+    {
+      "name": "MEDIA_UPLOAD_METADATA",
+      "path": "voyagerMediaUploadMetadata",
+      "line": 268
+    },
+    {
+      "name": "CONTENT_CREATION",
+      "path": "contentcreation/normShares",
+      "line": 269
+    },
+    {
+      "name": "PUBLISHING_ARTICLES",
+      "path": "publishing/firstPartyArticles",
+      "line": 270
+    },
+    {
+      "name": "NORM_FIRST_PARTY_ARTICLE",
+      "path": "publishing/normFirstPartyArticle",
+      "line": 271
+    },
+    {
+      "name": "MEDIA_ASSET_STATUS",
+      "path": "contentcreation/mediaAssetStatuses/",
+      "line": 272
+    },
+    {
+      "name": "MEDIA_OVERLAY",
+      "path": "contentcreation/overlays",
+      "line": 273
+    },
+    {
+      "name": "UPDATE_TARGETINGS",
+      "path": "contentcreation/updateTargetings",
+      "line": 274
+    },
+    {
+      "name": "VIDEO_STORY_ITEMS",
+      "path": "video/storyItems",
+      "line": 275
+    },
+    {
+      "name": "URL_PREVIEW_V2",
+      "path": "contentcreation/urlPreview",
+      "line": 276
+    },
+    {
+      "name": "VIDEO_STORIES",
+      "path": "video/stories",
+      "line": 277
+    },
+    {
+      "name": "PUBLISHING_FEED_MINI_ARTICLE",
+      "path": "voyagerFeedMiniArticle",
+      "line": 278
+    },
+    {
+      "name": "PYMK_BY_PEOPLE_SEARCH",
+      "path": "zephyrPymkByPeopleSearch",
+      "line": 279
+    },
+    {
+      "name": "REWARDS",
+      "path": "entities/rewards",
+      "line": 280
+    },
+    {
+      "name": "JOB_SEEKING_GIFT",
+      "path": "zephyrGrowthRegistrationRewardInfo",
+      "line": 281
+    },
+    {
+      "name": "ZEOHYR_LINKEDIN_REWARD_MISSIONS",
+      "path": "zephyrMissions",
+      "line": 282
+    },
+    {
+      "name": "ZEPHYR_PROFILE_COMPLETENESS",
+      "path": "zephyrProfileCompletenessResource",
+      "line": 283
+    },
+    {
+      "name": "ZEPHYR_NEARBY_PEOPLE",
+      "path": "relationships/nearbyPeople",
+      "line": 284
+    },
+    {
+      "name": "ZEPHYR_BIZ_CARDS",
+      "path": "zephyrGrowthBizCard",
+      "line": 285
+    },
+    {
+      "name": "QQ_ABI_FLOW",
+      "path": "growth/pageContent/zephyr_qq_abi_flow",
+      "line": 286
+    },
+    {
+      "name": "QQ_ABI_CONFIG",
+      "path": "growth/qqABIConfig",
+      "line": 287
+    },
+    {
+      "name": "MESSAGING_CONVERSATION_ID",
+      "path": "messaging/conversationId",
+      "line": 288
+    },
+    {
+      "name": "COMPANY_REVIEW",
+      "path": "companyReviews",
+      "line": 289
+    },
+    {
+      "name": "MINI_COMPANY_REVIEW",
+      "path": "miniCompanyReviews",
+      "line": 290
+    },
+    {
+      "name": "COMPANY_REVIEW_REVIEWED_COMPANIES",
+      "path": "zephyrReviewedCompanies",
+      "line": 291
+    },
+    {
+      "name": "ZEPHYR_FEED_TOP_ANSWERERS",
+      "path": "zephyrFeedTopAnswerers",
+      "line": 292
+    },
+    {
+      "name": "SAVE_JOB_SEARCHES",
+      "path": "jobs/savedSearches",
+      "line": 293
+    },
+    {
+      "name": "CAMPAIGN_STORY",
+      "path": "search/campaignStory",
+      "line": 294
+    },
+    {
+      "name": "CAMPAIGN_ALLOWLIST",
+      "path": "campaignHashtag",
+      "line": 295
+    },
+    {
+      "name": "CAMPAIGN_DEBATEACTION",
+      "path": "zephyrCampaignTopics",
+      "line": 296
+    },
+    {
+      "name": "PROFILE_EMPTY_CARD_SECOND_LINE",
+      "path": "identity/guidedEditSubtitle",
+      "line": 297
+    },
+    {
+      "name": "NYMK",
+      "path": "zephyrNymk",
+      "line": 298
+    },
+    {
+      "name": "NEARBY_PEOPLE_V2",
+      "path": "zephyrNearbyV2",
+      "line": 299
+    },
+    {
+      "name": "COMPANY_REVIEW_TAGS",
+      "path": "zephyrReviewedTags",
+      "line": 300
+    },
+    {
+      "name": "SIMPLIFIED_TOPICS",
+      "path": "simplifiedTopics",
+      "line": 301
+    },
+    {
+      "name": "ZEPHYR_MY_QUESTIONS",
+      "path": "zephyrMyQuestions",
+      "line": 302
+    },
+    {
+      "name": "ZEPHYR_MY_ANSWERS",
+      "path": "zephyrMyAnswers",
+      "line": 303
+    },
+    {
+      "name": "ZEPHYR_HIRING_PROFESSIONAL_RECOMMENDATIONS",
+      "path": "zephyrHiringProfessionalRecommendations",
+      "line": 304
+    },
+    {
+      "name": "MEMBER_PHONE_NUMBER",
+      "path": "identity/phoneNumbers",
+      "line": 305
+    },
+    {
+      "name": "ZEPHYR_CREATE_PHONE_NUMBER",
+      "path": "voyagerOnboardingMemberHandles",
+      "line": 306
+    },
+    {
+      "name": "CAMPUS_RECRUITING_PROMO",
+      "path": "zephyrCampusRecruits",
+      "line": 307
+    },
+    {
+      "name": "PROFILE_RECOMMEND_SKILL",
+      "path": "identity/zephyrRecommendedSkills",
+      "line": 308
+    },
+    {
+      "name": "PROFILE_MISSING_QP_COMPONENTS",
+      "path": "identity/zephyrProfileReward",
+      "line": 309
+    },
+    {
+      "name": "ZEPHYR_ONBOARDING_TOPIC_LIST",
+      "path": "zephyrFollow",
+      "line": 310
+    },
+    {
+      "name": "PHONE_NUMBER_REGISTRATION",
+      "path": "phoneNumberRegistration",
+      "line": 311
+    },
+    {
+      "name": "COMPANY_REFLECTION",
+      "path": "zephyrQuestions",
+      "line": 312
+    },
+    {
+      "name": "COMPANY_REFLECTION_ALL_ANSWER",
+      "path": "zephyrCompanyReviews",
+      "line": 313
+    },
+    {
+      "name": "COMPANY_BASIC_INFO",
+      "path": "voyagerEntitiesCompanies",
+      "line": 314
+    },
+    {
+      "name": "ZEPHYR_CAREER_INSIGHT",
+      "path": "careerInsights",
+      "line": 315
+    },
+    {
+      "name": "ZEPHYR_CAREER_MINI_INSIGHT",
+      "path": "miniCareerInsights",
+      "line": 316
+    },
+    {
+      "name": "ZEPHYR_VOTES",
+      "path": "zephyrVotes",
+      "line": 317
+    },
+    {
+      "name": "ZEPHYR_CAREER_INSIGHT_COMPANY",
+      "path": "zephyrCareerInsightCompanies",
+      "line": 318
+    },
+    {
+      "name": "ZEPHYR_VOTES_COMMENTS",
+      "path": "zephyrVoteComments",
+      "line": 319
+    },
+    {
+      "name": "ZEPHYR_VOTES_ALLOWLIST",
+      "path": "careerInsightWhitelists",
+      "line": 320
+    },
+    {
+      "name": "SESAME_CREDIT",
+      "path": "zephyrSesameCredit",
+      "line": 321
+    },
+    {
+      "name": "CAREER_PATH_OCCUPATIONS",
+      "path": "zephyrCareerPaths",
+      "line": 322
+    },
+    {
+      "name": "CAREER_PATH_VIEW",
+      "path": "zephyrCareerPathViews",
+      "line": 323
+    },
+    {
+      "name": "LEARNING_FEATURED_COURSES",
+      "path": "zephyrLearningFeaturedCourses",
+      "line": 324
+    },
+    {
+      "name": "LEARNING_CAREER_PATH_COLLECTION",
+      "path": "zephyrLearningCareerPathCollection",
+      "line": 325
+    },
+    {
+      "name": "LEARNING_AGGREGATED_MINI_COURSES",
+      "path": "zephyrLearningAggregatedMiniCourses",
+      "line": 326
+    },
+    {
+      "name": "LEARNING_CAREER_PATH_COURSE_COLLECTION",
+      "path": "zephyrLearningCareerPathCourseCollection",
+      "line": 327
+    },
+    {
+      "name": "LEARNING_MINI_COURSES",
+      "path": "zephyrLearningMiniCourses",
+      "line": 328
+    },
+    {
+      "name": "LEARNING_COURSE_DETAIL",
+      "path": "zephyrLearningCourses",
+      "line": 329
+    },
+    {
+      "name": "ZEPHYR_MINI_JOB_POSTINGS",
+      "path": "zephyrMiniJobPostings",
+      "line": 330
+    },
+    {
+      "name": "ZEPHYR_MINI_COMPANIES",
+      "path": "zephyrMiniCompanies",
+      "line": 331
+    },
+    {
+      "name": "ZEPHYR_JOB_POSTINGS",
+      "path": "zephyrJobPostings",
+      "line": 332
+    },
+    {
+      "name": "INTERNAL_PROMOTION",
+      "path": "internalPromotions",
+      "line": 333
+    },
+    {
+      "name": "CAREER_CONVERSATION_PREFERENCE",
+      "path": "zephyrCareerConversationPreference",
+      "line": 334
+    },
+    {
+      "name": "ZEPHYR_JOB_CANDIDATE_RECOMMENDATIONS",
+      "path": "zephyrJobCandidateRecommendations",
+      "line": 335
+    },
+    {
+      "name": "ZEPHYR_VIDEO_ASSETS",
+      "path": "zephyrVideoAssets",
+      "line": 336
+    },
+    {
+      "name": "VOYAGER_JOBS_SKILLS",
+      "path": "voyagerJobsSkills",
+      "line": 337
+    },
+    {
+      "name": "ZEPHYR_HASHTAGS",
+      "path": "zephyrHashtags",
+      "line": 338
+    },
+    {
+      "name": "ZEPHYR_HASHTAG_BOX",
+      "path": "zephyrHashtagBox",
+      "line": 339
+    },
+    {
+      "name": "ZEPHYR_JOBS_JOB_POSTER_RESPONSIVENESS",
+      "path": "jobPosterResponsivenessBadge",
+      "line": 340
+    },
+    {
+      "name": "ZEPHYR_JOBS_JOB_POSTER_SETTING",
+      "path": "jobPosterBadgeSetting",
+      "line": 341
+    },
+    {
+      "name": "ZEPHYR_CAREER_HOME_RECOMMEND",
+      "path": "zephyrCareerHomeRecommend",
+      "line": 342
+    },
+    {
+      "name": "ZEPHYR_CAREER_DAILY_QUESTIONS",
+      "path": "zephyrCareerDailyQuestions",
+      "line": 343
+    },
+    {
+      "name": "ZEPHYR_FEED_LINKEDIN_SELECTED_SLOTS",
+      "path": "zephyrFeedLinkedInSelectedSlots",
+      "line": 344
+    },
+    {
+      "name": "ZEPHYR_HOVR_TOKEN",
+      "path": "zephyrHovrToken",
+      "line": 345
+    },
+    {
+      "name": "ZEPHYR_QUESTION",
+      "path": "normQuestion",
+      "line": 346
+    },
+    {
+      "name": "ZEPHYR_ANSWER",
+      "path": "normAnswer",
+      "line": 347
+    },
+    {
+      "name": "QUESTION_DETAIL_PATH",
+      "path": "zephyrRichQuestion",
+      "line": 348
+    },
+    {
+      "name": "ANSWER_DETAIL_PATH",
+      "path": "zephyrRichAnswer",
+      "line": 349
+    },
+    {
+      "name": "ANSWER_LIST_PATH",
+      "path": "zephyrSimplifiedAnswers",
+      "line": 350
+    },
+    {
+      "name": "MY_ANSWERS_PATH",
+      "path": "zephyrMyAnswers",
+      "line": 351
+    },
+    {
+      "name": "MY_QUESTIONS_PATH",
+      "path": "zephyrMyQuestions",
+      "line": 352
+    },
+    {
+      "name": "PREVIEW_QUESTION_ANSWER",
+      "path": "previewQuestionAndAnswer",
+      "line": 353
+    },
+    {
+      "name": "ZEPHYR_STABLENESS_INSIGHTS",
+      "path": "zephyrStablenessInsights",
+      "line": 354
+    },
+    {
+      "name": "ZEPHYR_SALARY_INSIGHTS_JOB_POSTING",
+      "path": "zephyrSalaryInsightJobPosting",
+      "line": 355
+    },
+    {
+      "name": "ZEPHYR_NEARBY_PEOPLE_ENTRY_STATUS",
+      "path": "zephyrNearbyPeopleEntryStatus",
+      "line": 356
+    },
+    {
+      "name": "ZEPHYR_JOB_ALERT_CREATE_RECOMMENDATIONS",
+      "path": "zephyrJobAlertCreateRecommendations",
+      "line": 357
+    },
+    {
+      "name": "ZEPHYR_COACH_CAMPAIGN_CONNECTED_MENTEES",
+      "path": "zephyrCoachCampaignConnectedMentees",
+      "line": 358
+    },
+    {
+      "name": "ZEPHYR_COACH_CAMPAIGN_MENTEES",
+      "path": "zephyrCoachCampaignMentees",
+      "line": 359
+    },
+    {
+      "name": "ZEPHYR_CAREER_COACH_CAMPAIGN_CONSULTED_MENTEE",
+      "path": "zephyrCareerCoachCampaignConsultedMentee",
+      "line": 360
+    },
+    {
+      "name": "ZEPHYR_COACH_CAMPAIGN_CONNECTED_MENTORS",
+      "path": "zephyrCoachCampaignConnectedMentors",
+      "line": 361
+    },
+    {
+      "name": "ZEPHYR_COACH_CAMPAIGN",
+      "path": "zephyrCoachCampaign",
+      "line": 362
+    },
+    {
+      "name": "ZEPHYR_CAREER_COACH_CAMPAIGN_CONSULTED_MENTOR",
+      "path": "zephyrCareerCoachCampaignConsultedMentor",
+      "line": 363
+    },
+    {
+      "name": "ZEPHYR_COACH_CAMPAIGN_MENTOR_BADGE",
+      "path": "zephyrCoachCampaignMentorBadge",
+      "line": 364
+    },
+    {
+      "name": "ZEPHYR_PROFILE_CHANGE_LOCATION_PROMPT",
+      "path": "zephyrGrowthChangeLocations",
+      "line": 365
+    },
+    {
+      "name": "ZEPHYR_ANDROID_HOTFIX_PATCH",
+      "path": "zephyrDefaultAndroidHotFixPatch",
+      "line": 366
+    },
+    {
+      "name": "ZEPHYR_COACH_CAMPAIGN_RECOMMENDED_MENTORS",
+      "path": "zephyrCoachCampaignRecommendedMentors",
+      "line": 367
+    },
+    {
+      "name": "ZEPHYR_JOB_COHORTS",
+      "path": "zephyrJobCohorts",
+      "line": 368
+    },
+    {
+      "name": "WECHAT_BIND_NOTIFICATION_ROUTE",
+      "path": "zephyrGrowthWechatAccountInfo/LINKEDIN_OFFICIAL_ACCOUNT",
+      "line": 369
+    },
+    {
+      "name": "ZEPHYR_JOB_REFERRER_ENTITIES",
+      "path": "zephyrJobReferrerEntities",
+      "line": 370
+    },
+    {
+      "name": "ZEPHYR_MINI_PROGRAM_QUESTION_INVITEES",
+      "path": "zephyrMiniProgramQuestionInvitees",
+      "line": 371
+    },
+    {
+      "name": "ZEPHYR_COUPONS_LIST",
+      "path": "zephyrGrowthMiniCoupons",
+      "line": 372
+    },
+    {
+      "name": "ZEPHYR_COUPONS_DETAIL",
+      "path": "zephyrGrowthCoupon",
+      "line": 373
+    },
+    {
+      "name": "ZEPHYR_MINI_JOBS",
+      "path": "zephyrMiniJobs",
+      "line": 374
+    },
+    {
+      "name": "ZEPHYR_GEO_GROUPS",
+      "path": "zephyrGeoGroups",
+      "line": 375
+    },
+    {
+      "name": "ZEPHYR_JOB_POSTER_COMPLIANCE",
+      "path": "zephyrJobPosterCompliance",
+      "line": 376
+    },
+    {
+      "name": "ZEPHYR_JOB_NOTIFICATION",
+      "path": "zephyrJobNotifications",
+      "line": 377
+    },
+    {
+      "name": "ZEPHYR_JOB_TAB_BADGE",
+      "path": "zephyrJobTabBadges",
+      "line": 378
+    },
+    {
+      "name": "ZEPHYR_JOB_DESCRIPTION_RECOMMENDATIONS",
+      "path": "zephyrJobDescriptionRecommendations",
+      "line": 379
+    },
+    {
+      "name": "ZEPHYR_JOB_CANDIDATE_REFERRALS",
+      "path": "zephyrJobCandidateReferrals",
+      "line": 380
+    },
+    {
+      "name": "VOYAGER_JOBS_JOB_POSTINGS",
+      "path": "voyagerJobsJobPostings",
+      "line": 381
+    },
+    {
+      "name": "ZEPHYR_JOB_SOCIAL_HIRING_JOB_SEEKER_CARDS",
+      "path": "zephyrJobSocialHiringJobSeekerCards",
+      "line": 382
+    },
+    {
+      "name": "ZEPHYR_JOB_SOCIAL_HIRING_REFERRERS",
+      "path": "zephyrJobSocialHiringReferrers",
+      "line": 383
+    },
+    {
+      "name": "ZEPHYR_JOB_SOCIAL_HIRING_JOB_SHARE_HISTORIES",
+      "path": "zephyrJobSocialHiringJobShareHistories",
+      "line": 384
+    },
+    {
+      "name": "ZEPHYR_JOB_SOCIAL_HIRING_JOB_SEEKER_REQUEST_CARDS",
+      "path": "zephyrJobSocialHiringJobSeekerRequestCards",
+      "line": 385
+    },
+    {
+      "name": "ZEPHYR_JOB_SOCIAL_HIRING_JOB_SEEKER_AUTO_PILOT_PREFERENCES",
+      "path": "zephyrJobSocialHiringJobSeekerAutoPilotPreferences",
+      "line": 386
+    },
+    {
+      "name": "MARS_V2",
+      "path": "zephyrMarsCampaign",
+      "line": 387
+    },
+    {
+      "name": "TOPIC",
+      "path": "voyagerFeedFollows",
+      "line": 388
+    },
+    {
+      "name": "FOLLOWS",
+      "path": "feed/follows",
+      "line": 389
+    },
+    {
+      "name": "FOLLOW_RECOMMENDATIONS",
+      "path": "voyagerFeedRichRecommendedEntities",
+      "line": 390
+    },
+    {
+      "name": "SCHOLARSHIP_SIGNUP",
+      "path": "zephyrMiniProgramScholarshipCampaignSignup",
+      "line": 391
+    },
+    {
+      "name": "SCHOLARSHIP_REWARD",
+      "path": "zephyrMiniProgramScholarshipCampaignReferralReward",
+      "line": 392
+    },
+    {
+      "name": "SCHOLARSHIP_CAMPAIGN_PROFILE",
+      "path": "zephyrMiniProgramScholarshipCampaignProfile",
+      "line": 393
+    },
+    {
+      "name": "SCHOLARSHIP_CAMPAIGN_EDITOR_PICK_PROFILES",
+      "path": "zephyrMiniProgramScholarshipCampaignEditorPickProfiles",
+      "line": 394
+    },
+    {
+      "name": "SCHOLARSHIP_CHECK_SUBSCRIBE",
+      "path": "zephyrMiniProgramScholarshipCampaignSignup",
+      "line": 395
+    },
+    {
+      "name": "SCHOLARSHIP_CAMPAIGN_TASK_PROGRESS",
+      "path": "zephyrMiniProgramScholarshipCampaignTaskProgresses",
+      "line": 396
+    },
+    {
+      "name": "SCHOLARSHIP_RANK",
+      "path": "zephyrMiniProgramScholarshipCampaignRanking",
+      "line": 397
+    },
+    {
+      "name": "SCHOLARSHIP_DAILY_RANK",
+      "path": "zephyrMiniProgramScholarshipCampaignApplicantCompetitivenessDailyReport",
+      "line": 398
+    },
+    {
+      "name": "SCHOLARSHIP_EXAM_RESULT",
+      "path": "zephyrMiniProgramScholarshipCampaignApplicantCompetitivenessReport",
+      "line": 399
+    }
+  ],
+  "evidence_files": {
+    "infra/shared/Routes.java": "09d0388be07b4b6ed4723303978f5aa03e52c2c9ca726f9a68d366afd92c10d3",
+    "infra/network/NetworkClientConfigurator.java": "30469c8049db2e465939b16ac3fcc084a4a9d73cedfef1d17a687a94e95edb6c",
+    "networking/cookies/LinkedInHttpCookieManager.java": "712a1262feaae86dc0692410161d3455684d9e3fce052dd17ac17d3cdac6efec",
+    "networking/cookies/CsrfCookieHelper.java": "fd710f026c442b61faba9038885bb4ab8f92e132ea1c08b2db04f2e5fca79167",
+    "messaging/MessagingRoutes.java": "f311942585e32e9f9846ea218262e8e082664e3d0f92c5eac37fcb556f8e32a3",
+    "messaging/integration/ConversationFetcher.java": "92d6c483131aa0213694c32385d60da4844d64b51fdec52d991409c82f64172c",
+    "messaging/util/EventCreateBuilderUtil.java": "1065ed57e514403afbe38e9f61f4092c308d952bccc53f8b24adcb5b3d784690",
+    "identity/profile/shared/view/ProfileRoutes.java": "e96f774644f45945c8add19cca343488a88f435b0c810c0b0c37e2bc7e3ff83b"
+  }
+}

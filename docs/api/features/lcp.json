@@ -1,0 +1,312 @@
+{
+  "feature": "lcp",
+  "methods": [
+    {
+      "id": "4f7e59a4a4176b4c",
+      "signature": "Lcom/linkedin/android/lcp/company/CareersCompanyLifeTabBrandingCardPresenter;->onBind(Lcom/linkedin/android/architecture/viewdata/ViewData;Landroidx/databinding/ViewDataBinding;)V",
+      "owner": "Lcom/linkedin/android/lcp/company/CareersCompanyLifeTabBrandingCardPresenter;",
+      "name": "onBind",
+      "dex": "classes4.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/architecture/viewdata/ViewData;",
+          "type": "com.linkedin.android.architecture.viewdata.ViewData"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Landroidx/databinding/ViewDataBinding;",
+          "type": "androidx.databinding.ViewDataBinding"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "9969e2d53c64c519",
+      "signature": "Lcom/linkedin/android/lcp/company/CareersCompanyLifeTabSpotlightsItemPresenter$attachViewData$3;->onClick(Landroid/view/View;)V",
+      "owner": "Lcom/linkedin/android/lcp/company/CareersCompanyLifeTabSpotlightsItemPresenter$attachViewData$3;",
+      "name": "onClick",
+      "dex": "classes4.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Landroid/view/View;",
+          "type": "android.view.View"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [
+        "Lcom/linkedin/android/careers/company/CareersSpotlightItemViewData;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/talentbrand/Video;"
+      ],
+      "http_methods_observed": [],
+      "protocol_literals": [
+        "https://www.vimeo.com/",
+        "https://www.youtube.com/watch?v="
+      ],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "85ed1d8f33d27c33",
+      "signature": "Lcom/linkedin/android/lcp/company/CareersCompanyLifeTabSpotlightsItemPresenter;->onBind(Lcom/linkedin/android/architecture/viewdata/ViewData;Landroidx/databinding/ViewDataBinding;)V",
+      "owner": "Lcom/linkedin/android/lcp/company/CareersCompanyLifeTabSpotlightsItemPresenter;",
+      "name": "onBind",
+      "dex": "classes4.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/architecture/viewdata/ViewData;",
+          "type": "com.linkedin.android.architecture.viewdata.ViewData"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Landroidx/databinding/ViewDataBinding;",
+          "type": "androidx.databinding.ViewDataBinding"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "0a0813fc4bf086a6",
+      "signature": "Lcom/linkedin/android/lcp/company/CareersContactCompanyPresenter$1;->onClick(Landroid/view/View;)V",
+      "owner": "Lcom/linkedin/android/lcp/company/CareersContactCompanyPresenter$1;",
+      "name": "onClick",
+      "dex": "classes3.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Landroid/view/View;",
+          "type": "android.view.View"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [
+        "Lcom/linkedin/android/careers/company/CareersBrandingCardViewData;",
+        "Lcom/linkedin/android/careers/company/CareersCompanyParagraphViewData;",
+        "Lcom/linkedin/android/careers/company/CareersDropDownMenuCardViewData;",
+        "Lcom/linkedin/android/hiring/opento/ExistingJobPreviewPresenter;",
+        "Lcom/linkedin/android/hiring/opento/HiringPartnerSelectedChipViewData;",
+        "Lcom/linkedin/android/hiring/promote/JobPromotionBottomButtonCardViewData;",
+        "Lcom/linkedin/android/hiring/promote/JobPromotionBudgetCardViewData;",
+        "Lcom/linkedin/android/hiring/trust/VerifiedHiringV2ViewData;",
+        "Lcom/linkedin/android/landingpages/LandingPagesSectionViewData;",
+        "Lcom/linkedin/android/landingpages/LandingPagesTopCardViewData;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/common/text/TextLink;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/common/ux/InlineFeedbackViewModel;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/jobs/JobState;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/jobs/NavigationAction;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/organization/content/YouTubeVideo;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/organization/landingPage/LandingPageContent;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/organization/landingPage/LandingPageVariablesTypeUnion;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/segments/lego/ActionCategory;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/talentbrand/Video;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/talentbrand/VideoSourceType;"
+      ],
+      "http_methods_observed": [],
+      "protocol_literals": [
+        "https://www.vimeo.com/",
+        "https://www.youtube.com/watch?v="
+      ],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "5bf17df06edc11d2",
+      "signature": "Lcom/linkedin/android/lcp/company/CompanyJobMenuOnClickListener;->onMenuPopupClick(Landroid/view/View;Ljava/lang/Object;Lcom/linkedin/android/infra/ui/popupmenu/MenuPopupActionModel;)V",
+      "owner": "Lcom/linkedin/android/lcp/company/CompanyJobMenuOnClickListener;",
+      "name": "onMenuPopupClick",
+      "dex": "classes3.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Landroid/view/View;",
+          "type": "android.view.View"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Ljava/lang/Object;",
+          "type": "java.lang.Object"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "Lcom/linkedin/android/infra/ui/popupmenu/MenuPopupActionModel;",
+          "type": "com.linkedin.android.infra.ui.popupmenu.MenuPopupActionModel"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [
+        "Lcom/linkedin/android/careers/company/CompanyJobItemViewData;",
+        "Lcom/linkedin/android/lcp/company/CompanyJobMenuOnClickListener;",
+        "Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/jobs/feedback/JobPostingRelevanceFeedbackChannel;",
+        "Lcom/linkedin/android/pegasus/gen/voyager/entities/shared/JobSavingInfo$Builder;"
+      ],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 566,
+          "target": "Lcom/linkedin/android/architecture/data/Resource$Companion;->error(Ljava/lang/Throwable; Lcom/linkedin/android/architecture/data/RequestMetadata;)Lcom/linkedin/android/architecture/data/Resource$Error;",
+          "arguments": [
+            {
+              "new": "Ljava/lang/RuntimeException;",
+              "expr": "new:Ljava/lang/RuntimeException;",
+              "constructor_arguments": [
+                "Failed to generate diff for saving job.",
+                {
+                  "expr": "register:v0"
+                }
+              ]
+            },
+            {
+              "expr": "register:v7"
+            }
+          ]
+        },
+        {
+          "offset": 616,
+          "target": "Lcom/linkedin/android/architecture/data/Resource$Companion;->error(Ljava/lang/Throwable; Lcom/linkedin/android/architecture/data/RequestMetadata;)Lcom/linkedin/android/architecture/data/Resource$Error;",
+          "arguments": [
+            {
+              "new": "Ljava/lang/RuntimeException;",
+              "expr": "new:Ljava/lang/RuntimeException;",
+              "constructor_arguments": [
+                "Failed to build model for generating diff.",
+                {
+                  "expr": "register:v0"
+                }
+              ]
+            },
+            {
+              "expr": "register:v7"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "3268136bea790601",
+      "signature": "Lcom/linkedin/android/lcp/company/InterviewAiFragment;-><init>(Lcom/linkedin/android/infra/screen/ScreenObserverRegistry;Lcom/linkedin/android/infra/permissions/PermissionManager;Lcom/linkedin/android/infra/webviewer/WebViewManager;Lcom/linkedin/android/infra/navigation/NavigationController;)V",
+      "owner": "Lcom/linkedin/android/lcp/company/InterviewAiFragment;",
+      "name": "<init>",
+      "dex": "classes4.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/infra/screen/ScreenObserverRegistry;",
+          "type": "com.linkedin.android.infra.screen.ScreenObserverRegistry"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Lcom/linkedin/android/infra/permissions/PermissionManager;",
+          "type": "com.linkedin.android.infra.permissions.PermissionManager"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "Lcom/linkedin/android/infra/webviewer/WebViewManager;",
+          "type": "com.linkedin.android.infra.webviewer.WebViewManager"
+        },
+        {
+          "name": "arg3",
+          "jvm_type": "Lcom/linkedin/android/infra/navigation/NavigationController;",
+          "type": "com.linkedin.android.infra.navigation.NavigationController"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [
+        "https://"
+      ],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "0dcfa7b1d49e9cd7",
+      "signature": "Lcom/linkedin/android/lcp/view/DataBinderMapperImpl$InnerLayoutIdLookup;-><clinit>()V",
+      "owner": "Lcom/linkedin/android/lcp/view/DataBinderMapperImpl$InnerLayoutIdLookup;",
+      "name": "<clinit>",
+      "dex": "classes4.dex",
+      "parameters": [],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "30c74cf33cfe8a72",
+      "signature": "Lcom/linkedin/android/lcp/view/DataBinderMapperImpl;->getDataBinder(Landroidx/databinding/DataBindingComponent;Landroid/view/View;I)Landroidx/databinding/ViewDataBinding;",
+      "owner": "Lcom/linkedin/android/lcp/view/DataBinderMapperImpl;",
+      "name": "getDataBinder",
+      "dex": "classes4.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Landroidx/databinding/DataBindingComponent;",
+          "type": "androidx.databinding.DataBindingComponent"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Landroid/view/View;",
+          "type": "android.view.View"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "I",
+          "type": "int"
+        }
+      ],
+      "return_type": "androidx.databinding.ViewDataBinding",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    }
+  ]
+}

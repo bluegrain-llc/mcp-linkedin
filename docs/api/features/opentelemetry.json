@@ -1,0 +1,44 @@
+{
+  "feature": "opentelemetry",
+  "methods": [
+    {
+      "id": "d3dc59e403447ef2",
+      "signature": "Lcom/linkedin/android/opentelemetry/LITracerImpl;-><init>(Lcom/linkedin/android/litrackinglib/metric/Tracker;Ljava/util/concurrent/ExecutorService;Lcom/linkedin/android/opentelemetry/LITracerConfig;Lcom/linkedin/android/infra/applaunch/InfraAppLaunchOnAppProcessStartedObserver$$ExternalSyntheticLambda1;)V",
+      "owner": "Lcom/linkedin/android/opentelemetry/LITracerImpl;",
+      "name": "<init>",
+      "dex": "classes7.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/litrackinglib/metric/Tracker;",
+          "type": "com.linkedin.android.litrackinglib.metric.Tracker"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Ljava/util/concurrent/ExecutorService;",
+          "type": "java.util.concurrent.ExecutorService"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "Lcom/linkedin/android/opentelemetry/LITracerConfig;",
+          "type": "com.linkedin.android.opentelemetry.LITracerConfig"
+        },
+        {
+          "name": "arg3",
+          "jvm_type": "Lcom/linkedin/android/infra/applaunch/InfraAppLaunchOnAppProcessStartedObserver$$ExternalSyntheticLambda1;",
+          "type": "com.linkedin.android.infra.applaunch.InfraAppLaunchOnAppProcessStartedObserver$$ExternalSyntheticLambda1"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    }
+  ]
+}

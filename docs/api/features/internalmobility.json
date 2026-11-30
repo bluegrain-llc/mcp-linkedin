@@ -1,0 +1,46 @@
+{
+  "feature": "internalmobility",
+  "methods": [
+    {
+      "id": "4d09ac14a56f410b",
+      "signature": "Lcom/linkedin/android/internalmobility/graphql/InternalMobilityGraphQLClient;-><clinit>()V",
+      "owner": "Lcom/linkedin/android/internalmobility/graphql/InternalMobilityGraphQLClient;",
+      "name": "<clinit>",
+      "dex": "classes4.dex",
+      "parameters": [],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [
+        "voyagerJobsDashInternalMobilityPreference.458c21adeb552d7fa205abf5a6434f71",
+        "voyagerJobsDashInternalMobilityPreference.5bae5bd18f37b20160930c1be0a59395",
+        "voyagerJobsDashInternalMobilityPreference.f0e2c77dc9c9586276663cfe3b65fc3f",
+        "voyagerJobsDashOpenToInternalMobilityPreferencesView.b30cda5563b902677bd266b07c95d3db"
+      ],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "968f0fb435038cd3",
+      "signature": "Lcom/linkedin/android/internalmobility/graphql/InternalMobilityGraphQLClient;-><init>()V",
+      "owner": "Lcom/linkedin/android/internalmobility/graphql/InternalMobilityGraphQLClient;",
+      "name": "<init>",
+      "dex": "classes4.dex",
+      "parameters": [],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    }
+  ]
+}

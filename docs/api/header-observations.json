@@ -1,0 +1,769 @@
+[
+  {
+    "name": "X-IsAJAXForm",
+    "value": "1",
+    "evidence": "Lcom/linkedin/android/app/LogoutManagerImpl;->onSignout()V",
+    "offset": 82
+  },
+  {
+    "name": "X-RestLi-Method",
+    "value": "batch_create",
+    "evidence": "Lcom/linkedin/android/assessments/screeningquestion/ScreeningQuestionFeature;->submitQuestionsAndSettings()Lcom/linkedin/android/assessments/shared/aggregator/ResourceStatusAggregator;",
+    "offset": 628
+  },
+  {
+    "name": "X-RestLi-Method",
+    "value": "batch_create",
+    "evidence": "Lcom/linkedin/android/coach/CoachChatRepository$3;->getDataManagerRequest()Lcom/linkedin/android/datamanager/DataRequest$Builder;",
+    "offset": 332
+  },
+  {
+    "name": "X-LI-Redirected-Response",
+    "value": {
+      "expr": "singletonList(toString(field:Ljava/lang/Boolean;->TRUE Ljava/lang/Boolean;))",
+      "result_of": "Ljava/util/Collections;->singletonList(Ljava/lang/Object;)Ljava/util/List;"
+    },
+    "evidence": "Lcom/linkedin/android/datamanager/net/NetworkResponseListener$1;-><init>(ILjava/util/Map;Ljava/util/Map;Ljava/lang/String;Lcom/linkedin/android/networking/engines/cronet/MessageLoopResponseInputStream;)V",
+    "offset": 256
+  },
+  {
+    "name": "X-IsAJAXForm",
+    "value": "1",
+    "evidence": "Lcom/linkedin/android/developer/OAuthNetworkHelper;->getToken(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/linkedin/android/developer/OAuthNetworkHelper$OAuthResponseListener;)V",
+    "offset": 18
+  },
+  {
+    "name": "X-li-page-instance",
+    "value": {
+      "expr": "register:v2"
+    },
+    "evidence": "Lcom/linkedin/android/feed/pages/repost/SelectRepostBottomSheetFragment$$ExternalSyntheticLambda0;->onChanged(Ljava/lang/Object;)V",
+    "offset": 72
+  },
+  {
+    "name": "X-RestLi-Method",
+    "value": "batch_create",
+    "evidence": "Lcom/linkedin/android/forms/FormsRepository$1;->getDataManagerRequest()Lcom/linkedin/android/datamanager/DataRequest$Builder;",
+    "offset": 2170
+  },
+  {
+    "name": "content-type",
+    "value": {
+      "expr": "singletonList(application/json; charset=utf-8)",
+      "result_of": "Ljava/util/Collections;->singletonList(Ljava/lang/Object;)Ljava/util/List;"
+    },
+    "evidence": "Lcom/linkedin/android/graphqldatamanager/GraphQLErrorPayload;->toDataManagerException()Lcom/linkedin/android/graphqldatamanager/GraphQLDataManagerException;",
+    "offset": 106
+  },
+  {
+    "name": "x-restli-error-response",
+    "value": {
+      "expr": "singletonList(true)",
+      "result_of": "Ljava/util/Collections;->singletonList(Ljava/lang/Object;)Ljava/util/List;"
+    },
+    "evidence": "Lcom/linkedin/android/graphqldatamanager/GraphQLErrorPayload;->toDataManagerException()Lcom/linkedin/android/graphqldatamanager/GraphQLDataManagerException;",
+    "offset": 132
+  },
+  {
+    "name": "x-li-graphql-pegasus-client",
+    "value": "true",
+    "evidence": "Lcom/linkedin/android/graphqldatamanager/GraphQLRequestBuilder;->build()Lcom/linkedin/android/datamanager/DataRequest;",
+    "offset": 60
+  },
+  {
+    "name": "content-type",
+    "value": "text",
+    "evidence": "Lcom/linkedin/android/growth/login/BaseLoginFragment;->processLoginArgs()V",
+    "offset": 756
+  },
+  {
+    "name": "x-requested-with",
+    "value": "XMLHttpRequest",
+    "evidence": "Lcom/linkedin/android/growth/onboarding/emailconfirmation/OnboardingPinEmailConfirmationFeature;->confirmEmailWithPinChallenge()V",
+    "offset": 194
+  },
+  {
+    "name": "X-RestLi-Method",
+    "value": "partial_update",
+    "evidence": "Lcom/linkedin/android/hiring/jobcreate/JobCreateRepository;->listDraftJob(Lcom/linkedin/android/pegasus/gen/common/Urn;Lcom/linkedin/android/tracking/v2/event/PageInstance;)Landroidx/lifecycle/LiveData;",
+    "offset": 52
+  },
+  {
+    "name": "Accept",
+    "value": {
+      "expr": "register:v14"
+    },
+    "evidence": "Lcom/linkedin/android/infra/network/BaseHttpRequest;-><init>(ILjava/lang/String;Lcom/linkedin/android/networking/interfaces/ResponseListener;Lcom/linkedin/android/networking/interfaces/RequestDelegate;ZJJ)V",
+    "offset": 258
+  },
+  {
+    "name": "x-restli-symbol-table-name",
+    "value": {
+      "expr": "field:Lcom/linkedin/android/infra/network/BaseHttpRequest;->SYMBOL_TABLE_NAME Ljava/lang/String;"
+    },
+    "evidence": "Lcom/linkedin/android/infra/network/BaseHttpRequest;-><init>(ILjava/lang/String;Lcom/linkedin/android/networking/interfaces/ResponseListener;Lcom/linkedin/android/networking/interfaces/RequestDelegate;ZJJ)V",
+    "offset": 274
+  },
+  {
+    "name": "X-LI-Integrity-Token",
+    "value": {
+      "expr": "register:v3"
+    },
+    "evidence": "Lcom/linkedin/android/infra/network/IntegrityTokenInterceptor;->intercept(Landroidx/media3/common/util/GlProgram;)Lcom/linkedin/android/networking/interfaces/RawResponse;",
+    "offset": 122
+  },
+  {
+    "name": "X-RestLi-Protocol-Version",
+    "value": "2.0.0",
+    "evidence": "Lcom/linkedin/android/infra/network/NetworkClientConfigurator;->configure(Lcom/linkedin/android/networking/NetworkClient;Lcom/linkedin/android/infra/network/UnauthorizedStatusCodeHandler;Lcom/linkedin/android/infra/network/ForbiddenStatusCodeHandler;Lcom/linkedin/android/infra/networking/VoyagerNetworkRequestLogger;)V",
+    "offset": 16
+  },
+  {
+    "name": "X-LinkedIn-traceDataContext",
+    "value": {
+      "expr": "field:Ljava/util/Collections;->EMPTY_SET Ljava/util/Set;"
+    },
+    "evidence": "Lcom/linkedin/android/infra/networking/CookiePolicyUtil;->getCookiePolicy()Ljava/util/HashMap;",
+    "offset": 66
+  },
+  {
+    "name": "X-LinkedIn-traceDataContext-debugEnabled",
+    "value": {
+      "expr": "field:Ljava/util/Collections;->EMPTY_SET Ljava/util/Set;"
+    },
+    "evidence": "Lcom/linkedin/android/infra/networking/CookiePolicyUtil;->getCookiePolicy()Ljava/util/HashMap;",
+    "offset": 76
+  },
+  {
+    "name": "X-LinkedIn-traceDataContext-forceTraceEnabled",
+    "value": {
+      "expr": "field:Ljava/util/Collections;->EMPTY_SET Ljava/util/Set;"
+    },
+    "evidence": "Lcom/linkedin/android/infra/networking/CookiePolicyUtil;->getCookiePolicy()Ljava/util/HashMap;",
+    "offset": 86
+  },
+  {
+    "name": "X-LinkedIn-traceDataContext-traceGroupingKey",
+    "value": {
+      "expr": "field:Ljava/util/Collections;->EMPTY_SET Ljava/util/Set;"
+    },
+    "evidence": "Lcom/linkedin/android/infra/networking/CookiePolicyUtil;->getCookiePolicy()Ljava/util/HashMap;",
+    "offset": 96
+  },
+  {
+    "name": "x-ms-cpim-csrf",
+    "value": {
+      "expr": "register:v1"
+    },
+    "evidence": "Lcom/linkedin/android/infra/networking/CookiePolicyUtil;->getCookiePolicy()Ljava/util/HashMap;",
+    "offset": 4258
+  },
+  {
+    "name": "x-ms-cpim-trans",
+    "value": {
+      "expr": "register:v1"
+    },
+    "evidence": "Lcom/linkedin/android/infra/networking/CookiePolicyUtil;->getCookiePolicy()Ljava/util/HashMap;",
+    "offset": 4280
+  },
+  {
+    "name": "X-Salesforce-CHAT",
+    "value": {
+      "expr": "m$1()",
+      "result_of": "Lcom/linkedin/android/notifications/push/Push$$ExternalSyntheticOutline1;->m$1()Ljava/util/Set;"
+    },
+    "evidence": "Lcom/linkedin/android/infra/networking/CookiePolicyUtil;->getCookiePolicy()Ljava/util/HashMap;",
+    "offset": 4886
+  },
+  {
+    "name": "x-ms-cpim-geo",
+    "value": {
+      "expr": "register:v1"
+    },
+    "evidence": "Lcom/linkedin/android/infra/networking/CookiePolicyUtil;->getCookiePolicy()Ljava/util/HashMap;",
+    "offset": 5400
+  },
+  {
+    "name": "x-li-entity-urn",
+    "value": {
+      "expr": "register:v1"
+    },
+    "evidence": "Lcom/linkedin/android/infra/sdui/network/SduiRequestFactory;->getRestProxyRequest-BAHpl2s$default(Lcom/linkedin/android/infra/sdui/network/SduiRequestFactory;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/linkedin/android/tracking/v2/event/PageInstance;Lcom/google/protobuf/GeneratedMessageLite;Lcom/linkedin/android/networking/interfaces/ResponseListener;Lcom/linkedin/android/infra/sdui/repo/SduiNetworkPerfEventListener;Lkotlin/time/Duration;Ljava/lang/String;II)Lcom/linkedin/android/semaphore/util/NetworkManagerUtil$1;",
+    "offset": 332
+  },
+  {
+    "name": "X-LI-Actor",
+    "value": {
+      "expr": "register:v2"
+    },
+    "evidence": "Lcom/linkedin/android/infra/sdui/network/SduiRequestFactory;->getRestProxyRequest-BAHpl2s$default(Lcom/linkedin/android/infra/sdui/network/SduiRequestFactory;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/linkedin/android/tracking/v2/event/PageInstance;Lcom/google/protobuf/GeneratedMessageLite;Lcom/linkedin/android/networking/interfaces/ResponseListener;Lcom/linkedin/android/infra/sdui/repo/SduiNetworkPerfEventListener;Lkotlin/time/Duration;Ljava/lang/String;II)Lcom/linkedin/android/semaphore/util/NetworkManagerUtil$1;",
+    "offset": 366
+  },
+  {
+    "name": "x-li-timing",
+    "value": "true",
+    "evidence": "Lcom/linkedin/android/infra/sdui/network/SduiRequestFactory;->getRestProxyRequest-BAHpl2s$default(Lcom/linkedin/android/infra/sdui/network/SduiRequestFactory;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/linkedin/android/tracking/v2/event/PageInstance;Lcom/google/protobuf/GeneratedMessageLite;Lcom/linkedin/android/networking/interfaces/ResponseListener;Lcom/linkedin/android/infra/sdui/repo/SduiNetworkPerfEventListener;Lkotlin/time/Duration;Ljava/lang/String;II)Lcom/linkedin/android/semaphore/util/NetworkManagerUtil$1;",
+    "offset": 412
+  },
+  {
+    "name": "content-type",
+    "value": "application/x-www-form-urlencoded",
+    "evidence": "Lcom/linkedin/android/liauthlib/LiAuthImpl$$ExternalSyntheticLambda16;->run()V",
+    "offset": 742
+  },
+  {
+    "name": "content-type",
+    "value": "application/x-www-form-urlencoded",
+    "evidence": "Lcom/linkedin/android/liauthlib/LiAuthImpl$$ExternalSyntheticLambda3;->run()V",
+    "offset": 4850
+  },
+  {
+    "name": "content-type",
+    "value": "application/x-www-form-urlencoded",
+    "evidence": "Lcom/linkedin/android/liauthlib/LiAuthImpl;->getLoginCookies(Ljava/lang/String;Lcom/linkedin/android/liauthlib/network/HttpOperationListener;)V",
+    "offset": 84
+  },
+  {
+    "name": "content-type",
+    "value": "application/x-www-form-urlencoded",
+    "evidence": "Lcom/linkedin/android/liauthlib/LiAuthImpl;->logoutInternal(Landroid/content/Context;Lcom/linkedin/android/liauthlib/common/LiAuthResponse$AuthListener;ZLcom/linkedin/android/liauthlib/LiAuth$LogoutReason;)V",
+    "offset": 188
+  },
+  {
+    "name": "X-LI-User-Agent",
+    "value": {
+      "expr": "getXliUserAgent(field:Lcom/linkedin/android/liauthlib/network/impl/AuthHttpStackWrapper;->mContext Landroid/content/Context;)",
+      "result_of": "Lcom/linkedin/android/liauthlib/network/NetworkUtils;->getXliUserAgent(Landroid/content/Context;)Ljava/lang/String;"
+    },
+    "evidence": "Lcom/linkedin/android/liauthlib/network/impl/AuthHttpStackWrapper;->addDefaultHeaders(Ljava/util/Map;)Ljava/util/Map;",
+    "offset": 26
+  },
+  {
+    "name": "User-Agent",
+    "value": "ANDROID OS",
+    "evidence": "Lcom/linkedin/android/liauthlib/network/impl/AuthHttpStackWrapper;->addDefaultHeaders(Ljava/util/Map;)Ljava/util/Map;",
+    "offset": 40
+  },
+  {
+    "name": "Accept-Language",
+    "value": {
+      "expr": "replace(getCurrentLocale(field:Lcom/linkedin/android/liauthlib/network/impl/AuthHttpStackWrapper;->mContext Landroid/content/Context;),_,-)",
+      "result_of": "Ljava/lang/String;->replace(Ljava/lang/CharSequence; Ljava/lang/CharSequence;)Ljava/lang/String;"
+    },
+    "evidence": "Lcom/linkedin/android/liauthlib/network/impl/AuthHttpStackWrapper;->addDefaultHeaders(Ljava/util/Map;)Ljava/util/Map;",
+    "offset": 74
+  },
+  {
+    "name": "content-type",
+    "value": "application/json",
+    "evidence": "Lcom/linkedin/android/liauthlib/registration/RegistrationHelper;->addRequestHeaders(Landroid/content/Context;Lcom/linkedin/android/liauthlib/network/HttpStack;Ljava/lang/String;Ljava/util/HashMap;)V",
+    "offset": 8
+  },
+  {
+    "name": "Csrf-Token",
+    "value": {
+      "expr": "getCookie(parameter:arg1,JSESSIONID,getHost(parse(parameter:arg2)))",
+      "result_of": "Lcom/linkedin/android/liauthlib/network/HttpStack;->getCookie(Ljava/lang/String; Ljava/lang/String;)Ljava/lang/String;"
+    },
+    "evidence": "Lcom/linkedin/android/liauthlib/registration/RegistrationHelper;->addRequestHeaders(Landroid/content/Context;Lcom/linkedin/android/liauthlib/network/HttpStack;Ljava/lang/String;Ljava/util/HashMap;)V",
+    "offset": 46
+  },
+  {
+    "name": "X-LI-Track",
+    "value": {
+      "expr": "getXLiTrackHeader(parameter:arg0)",
+      "result_of": "Lcom/linkedin/android/liauthlib/network/NetworkUtils;->getXLiTrackHeader(Landroid/content/Context;)Ljava/lang/String;"
+    },
+    "evidence": "Lcom/linkedin/android/liauthlib/registration/RegistrationHelper;->addRequestHeaders(Landroid/content/Context;Lcom/linkedin/android/liauthlib/network/HttpStack;Ljava/lang/String;Ljava/util/HashMap;)V",
+    "offset": 64
+  },
+  {
+    "name": "content-type",
+    "value": "application/x-www-form-urlencoded",
+    "evidence": "Lcom/linkedin/android/liauthlib/thirdparty/LiThirdPartyAuthorizer$1;->run()V",
+    "offset": 722
+  },
+  {
+    "name": "X-isAJAXForm",
+    "value": "1",
+    "evidence": "Lcom/linkedin/android/liauthlib/thirdparty/LiThirdPartyAuthorizer$1;->run()V",
+    "offset": 746
+  },
+  {
+    "name": "content-type",
+    "value": "application/json",
+    "evidence": "Lcom/linkedin/android/liauthlib/utils/LoginHelperUtil;->getRequestHeaders(Landroid/content/Context;Lcom/linkedin/android/liauthlib/network/HttpStack;Ljava/lang/String;)Ljava/util/HashMap;",
+    "offset": 18
+  },
+  {
+    "name": "Csrf-Token",
+    "value": {
+      "expr": "getCookie(parameter:arg1,JSESSIONID,getHost(parse(parameter:arg2)))",
+      "result_of": "Lcom/linkedin/android/liauthlib/network/HttpStack;->getCookie(Ljava/lang/String; Ljava/lang/String;)Ljava/lang/String;"
+    },
+    "evidence": "Lcom/linkedin/android/liauthlib/utils/LoginHelperUtil;->getRequestHeaders(Landroid/content/Context;Lcom/linkedin/android/liauthlib/network/HttpStack;Ljava/lang/String;)Ljava/util/HashMap;",
+    "offset": 56
+  },
+  {
+    "name": "X-LI-Track",
+    "value": {
+      "expr": "getXLiTrackHeader(parameter:arg0)",
+      "result_of": "Lcom/linkedin/android/liauthlib/network/NetworkUtils;->getXLiTrackHeader(Landroid/content/Context;)Ljava/lang/String;"
+    },
+    "evidence": "Lcom/linkedin/android/liauthlib/utils/LoginHelperUtil;->getRequestHeaders(Landroid/content/Context;Lcom/linkedin/android/liauthlib/network/HttpStack;Ljava/lang/String;)Ljava/util/HashMap;",
+    "offset": 74
+  },
+  {
+    "name": "accept",
+    "value": {
+      "expr": "valueOf(5538)",
+      "result_of": "Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;"
+    },
+    "evidence": "Lcom/linkedin/android/litrackingcomponents/symbols/SymbolTableHolder$GeneratedSymbolTable$InnerPopulator27;->populateSymbols([Ljava/lang/String;Ljava/util/HashMap;)V",
+    "offset": 3736
+  },
+  {
+    "name": "AUTHORIZATION",
+    "value": {
+      "expr": "valueOf(5772)",
+      "result_of": "Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;"
+    },
+    "evidence": "Lcom/linkedin/android/litrackingcomponents/symbols/SymbolTableHolder$GeneratedSymbolTable$InnerPopulator28;->populateSymbols([Ljava/lang/String;Ljava/util/HashMap;)V",
+    "offset": 4640
+  },
+  {
+    "name": "authorization",
+    "value": {
+      "expr": "valueOf(14400)",
+      "result_of": "Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;"
+    },
+    "evidence": "Lcom/linkedin/android/litrackingcomponents/symbols/SymbolTableHolder$GeneratedSymbolTable$InnerPopulator72;->populateSymbols([Ljava/lang/String;Ljava/util/HashMap;)V",
+    "offset": 20
+  },
+  {
+    "name": "ACCEPT",
+    "value": {
+      "expr": "valueOf(16995)",
+      "result_of": "Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;"
+    },
+    "evidence": "Lcom/linkedin/android/litrackingcomponents/symbols/SymbolTableHolder$GeneratedSymbolTable$InnerPopulator84;->populateSymbols([Ljava/lang/String;Ljava/util/HashMap;)V",
+    "offset": 5240
+  },
+  {
+    "name": "X-RestLi-Protocol-Version",
+    "value": "2.0.0",
+    "evidence": "Lcom/linkedin/android/litrackingcomponents/utils/DataUtils;->getRequestHeaders(Z)Ljava/util/TreeMap;",
+    "offset": 52
+  },
+  {
+    "name": "X-li-page-instance",
+    "value": {
+      "expr": "toHeaderString(parameter:arg0)",
+      "result_of": "Lcom/linkedin/android/tracking/v2/event/PageInstance;->toHeaderString()Ljava/lang/String;"
+    },
+    "evidence": "Lcom/linkedin/android/litrackinglib/metric/Tracker;->createPageInstanceHeader(Lcom/linkedin/android/tracking/v2/event/PageInstance;)Landroidx/collection/ArrayMap;",
+    "offset": 22
+  },
+  {
+    "name": "X-li-page-instance",
+    "value": {
+      "expr": "toHeaderString(generateBackgroundPageInstance(field:Lcom/linkedin/android/lixclient/LixNetworkManager;->tracker Lcom/linkedin/android/litrackinglib/metric/Tracker;))",
+      "result_of": "Lcom/linkedin/android/tracking/v2/event/PageInstance;->toHeaderString()Ljava/lang/String;"
+    },
+    "evidence": "Lcom/linkedin/android/lixclient/LixNetworkManager;->buildPostRequest(Lcom/android/billingclient/api/zzcl;Landroidx/room/SharedSQLiteStatement;)Lcom/linkedin/android/networking/request/AbstractRequest;",
+    "offset": 44
+  },
+  {
+    "name": "x-restli-protocol-version",
+    "value": "2.0.0",
+    "evidence": "Lcom/linkedin/android/lixclient/LixNetworkManager;->buildPostRequest(Lcom/android/billingclient/api/zzcl;Landroidx/room/SharedSQLiteStatement;)Lcom/linkedin/android/networking/request/AbstractRequest;",
+    "offset": 60
+  },
+  {
+    "name": "x-restli-method",
+    "value": "action",
+    "evidence": "Lcom/linkedin/android/lixclient/LixNetworkManager;->buildPostRequest(Lcom/android/billingclient/api/zzcl;Landroidx/room/SharedSQLiteStatement;)Lcom/linkedin/android/networking/request/AbstractRequest;",
+    "offset": 76
+  },
+  {
+    "name": "Accept",
+    "value": {
+      "expr": "register:v0"
+    },
+    "evidence": "Lcom/linkedin/android/lixclient/LixNetworkManager;->buildPostRequest(Lcom/android/billingclient/api/zzcl;Landroidx/room/SharedSQLiteStatement;)Lcom/linkedin/android/networking/request/AbstractRequest;",
+    "offset": 106
+  },
+  {
+    "name": "x-restli-symbol-table-name",
+    "value": {
+      "expr": "field:Lcom/linkedin/android/lixclient/LixNetworkManager;->SYMBOL_TABLE_NAME Ljava/lang/String;"
+    },
+    "evidence": "Lcom/linkedin/android/lixclient/LixNetworkManager;->buildPostRequest(Lcom/android/billingclient/api/zzcl;Landroidx/room/SharedSQLiteStatement;)Lcom/linkedin/android/networking/request/AbstractRequest;",
+    "offset": 122
+  },
+  {
+    "name": "Accept",
+    "value": "text/html,application/xml",
+    "evidence": "Lcom/linkedin/android/media/ingester/tracking/TrackingUtil;->uploadTrackingEvent([BZ)Z",
+    "offset": 36
+  },
+  {
+    "name": "Content-Type",
+    "value": "application/json",
+    "evidence": "Lcom/linkedin/android/media/ingester/tracking/TrackingUtil;->uploadTrackingEvent([BZ)Z",
+    "offset": 50
+  },
+  {
+    "name": "X-RestLi-Method",
+    "value": "batch_create",
+    "evidence": "Lcom/linkedin/android/mynetwork/invitations/InvitationActionManagerImpl;->batchSendInvite(Ljava/util/List;Lcom/linkedin/android/pegasus/dash/gen/voyager/dash/relationships/invitation/GenericInvitationType;Lcom/linkedin/android/tracking/v2/event/PageInstance;Lcom/linkedin/android/health/pem/PemAvailabilityTrackingMetadata;Z)Landroidx/lifecycle/LiveData;",
+    "offset": 1184
+  },
+  {
+    "name": "X-LI-Lang",
+    "value": {
+      "expr": "register:v10"
+    },
+    "evidence": "Lcom/linkedin/android/networking/LinkedInNetwork;->onRequestPreExecute(Lcom/linkedin/android/networking/request/AbstractRequest;)Lcom/linkedin/android/networking/request/RequestExecutionContext;",
+    "offset": 890
+  },
+  {
+    "name": "Accept-Language",
+    "value": {
+      "expr": "replace(register:v10,95,45)",
+      "result_of": "Ljava/lang/String;->replace(C C)Ljava/lang/String;"
+    },
+    "evidence": "Lcom/linkedin/android/networking/LinkedInNetwork;->onRequestPreExecute(Lcom/linkedin/android/networking/request/AbstractRequest;)Lcom/linkedin/android/networking/request/RequestExecutionContext;",
+    "offset": 916
+  },
+  {
+    "name": "Content-Type",
+    "value": {
+      "expr": "getType(register:v10)",
+      "result_of": "Lcom/linkedin/android/networking/interfaces/RequestBody;->getType()Ljava/lang/String;"
+    },
+    "evidence": "Lcom/linkedin/android/networking/LinkedInNetwork;->onRequestPreExecute(Lcom/linkedin/android/networking/request/AbstractRequest;)Lcom/linkedin/android/networking/request/RequestExecutionContext;",
+    "offset": 982
+  },
+  {
+    "name": "Csrf-Token",
+    "value": {
+      "expr": "getValue(register:v5)",
+      "result_of": "Ljava/net/HttpCookie;->getValue()Ljava/lang/String;"
+    },
+    "evidence": "Lcom/linkedin/android/networking/cookies/LinkedInHttpCookieManager;->readCookieHeaders(Ljava/net/URI;ZZ)Ljava/util/Map;",
+    "offset": 136
+  },
+  {
+    "name": "Content-Type",
+    "value": {
+      "expr": "register:v1"
+    },
+    "evidence": "Lcom/linkedin/android/networking/grpc/transport/GrpcNetworkClient;->requestHeaders(Lcom/linkedin/android/networking/request/AbstractRequest;)Ljava/util/LinkedHashMap;",
+    "offset": 134
+  },
+  {
+    "name": "X-UDID",
+    "value": {
+      "expr": "id(parameter:arg1)",
+      "result_of": "Lcom/linkedin/android/networking/util/Installation;->id(Landroid/content/Context;)Ljava/lang/String;"
+    },
+    "evidence": "Lcom/linkedin/android/networking/util/HeaderUtil;->setDefaultHeaders(Ljava/util/Map;Landroid/content/Context;Lcom/linkedin/android/networking/AppConfig;)V",
+    "offset": 12
+  },
+  {
+    "name": "X-LI-Track",
+    "value": {
+      "expr": "getXLitrackHeader(parameter:arg1,parameter:arg2)",
+      "result_of": "Lcom/linkedin/android/networking/util/XLiTrackHeader;->getXLitrackHeader(Landroid/content/Context; Lcom/linkedin/android/networking/AppConfig;)Ljava/lang/String;"
+    },
+    "evidence": "Lcom/linkedin/android/networking/util/HeaderUtil;->setDefaultHeaders(Ljava/util/Map;Landroid/content/Context;Lcom/linkedin/android/networking/AppConfig;)V",
+    "offset": 30
+  },
+  {
+    "name": "X-HTTP-Method-Override",
+    "value": {
+      "expr": "getHTTPMethodName(register:v14)",
+      "result_of": "Lcom/linkedin/android/networking/request/AbstractRequest;->getHTTPMethodName(I)Ljava/lang/String;"
+    },
+    "evidence": "Lcom/linkedin/android/networking/util/QueryTunnelUtil;->getTunnelRequest(Lcom/linkedin/android/networking/request/AbstractRequest;Landroid/content/Context;ILcom/linkedin/android/networking/interfaces/RequestFactory;Ljava/util/List;)Lcom/linkedin/android/networking/request/AbstractRequest;",
+    "offset": 528
+  },
+  {
+    "name": "X-RestLi-Method",
+    "value": "BATCH_PARTIAL_UPDATE",
+    "evidence": "Lcom/linkedin/android/pages/admin/suggestions/PagesOrganizationSuggestionsFeature$1;->onLoadWithArgument(Ljava/lang/Object;)Landroidx/lifecycle/LiveData;",
+    "offset": 232
+  },
+  {
+    "name": "X-li-page-instance",
+    "value": {
+      "expr": "toHeaderString(field:Lcom/linkedin/android/pages/admin/PagesSuggestionsBatchUpdateRequest;->pageInstance Lcom/linkedin/android/tracking/v2/event/PageInstance;)",
+      "result_of": "Lcom/linkedin/android/tracking/v2/event/PageInstance;->toHeaderString()Ljava/lang/String;"
+    },
+    "evidence": "Lcom/linkedin/android/pages/admin/suggestions/PagesOrganizationSuggestionsFeature$1;->onLoadWithArgument(Ljava/lang/Object;)Landroidx/lifecycle/LiveData;",
+    "offset": 250
+  },
+  {
+    "name": "X-RestLi-Method",
+    "value": "BATCH_PARTIAL_UPDATE",
+    "evidence": "Lcom/linkedin/android/profile/edit/treasury/ProfileEditFormPageTreasuryFeature;->postTreasury(Lcom/linkedin/android/pegasus/gen/common/Urn;)V",
+    "offset": 164
+  },
+  {
+    "name": "X-li-page-instance",
+    "value": {
+      "expr": "toHeaderString(register:v2)",
+      "result_of": "Lcom/linkedin/android/tracking/v2/event/PageInstance;->toHeaderString()Ljava/lang/String;"
+    },
+    "evidence": "Lcom/linkedin/android/profile/edit/treasury/ProfileEditFormPageTreasuryFeature;->postTreasury(Lcom/linkedin/android/pegasus/gen/common/Urn;)V",
+    "offset": 182
+  },
+  {
+    "name": "X-RestLi-Method",
+    "value": "batch_create",
+    "evidence": "Lcom/linkedin/android/profile/edit/treasury/ProfileEditFormPageTreasuryFeature;->postTreasuryCreateDeleteAndReorderSequentially(Lcom/linkedin/android/pegasus/gen/common/Urn;Ljava/util/List;Ljava/util/ArrayList;Ljava/util/List;)V",
+    "offset": 138
+  },
+  {
+    "name": "X-RestLi-Method",
+    "value": {
+      "expr": "register:v3"
+    },
+    "evidence": "Lcom/linkedin/android/realtime/internal/RealTimeConnection;->buildAndSendRequest(Ljava/util/Set;Lradiography/AttributeAppendable;II)V",
+    "offset": 506
+  },
+  {
+    "name": "Accept",
+    "value": "text/event-stream",
+    "evidence": "Lcom/linkedin/android/realtime/internal/RealTimeOnlineManager;->connect()V",
+    "offset": 320
+  },
+  {
+    "name": "x-li-realtime-session",
+    "value": {
+      "expr": "register:v4"
+    },
+    "evidence": "Lcom/linkedin/android/realtime/internal/RealTimeOnlineManager;->connect()V",
+    "offset": 336
+  },
+  {
+    "name": "x-li-recipe-accept",
+    "value": {
+      "expr": "register:v4"
+    },
+    "evidence": "Lcom/linkedin/android/realtime/internal/RealTimeOnlineManager;->connect()V",
+    "offset": 356
+  },
+  {
+    "name": "x-li-recipe-map",
+    "value": {
+      "expr": "toString(new:Lorg/json/JSONObject;)",
+      "result_of": "Lorg/json/JSONObject;->toString()Ljava/lang/String;"
+    },
+    "evidence": "Lcom/linkedin/android/realtime/internal/RealTimeOnlineManager;->connect()V",
+    "offset": 412
+  },
+  {
+    "name": "x-li-query-map",
+    "value": {
+      "expr": "toString(toJSONObject(build(new:Lcom/linkedin/android/pegasus/gen/realtimefrontend/TopicToGraphQLQueryParamsMap$Builder;),register:v2))",
+      "result_of": "Lorg/json/JSONObject;->toString()Ljava/lang/String;"
+    },
+    "evidence": "Lcom/linkedin/android/realtime/internal/RealTimeOnlineManager;->connect()V",
+    "offset": 478
+  },
+  {
+    "name": "x-li-graphql-pegasus-client",
+    "value": "true",
+    "evidence": "Lcom/linkedin/android/realtime/internal/RealTimeOnlineManager;->connect()V",
+    "offset": 534
+  },
+  {
+    "name": "X-Li-Fabric",
+    "value": {
+      "expr": "field:Lcom/linkedin/gen/avro2pegasus/events/nativerum/HttpHeaderName;->X_LI_FABRIC Lcom/linkedin/gen/avro2pegasus/events/nativerum/HttpHeaderName;"
+    },
+    "evidence": "Lcom/linkedin/android/rumclient/RUMResponseHeaderUtil;-><clinit>()V",
+    "offset": 22
+  },
+  {
+    "name": "X-Li-Pop",
+    "value": {
+      "expr": "field:Lcom/linkedin/gen/avro2pegasus/events/nativerum/HttpHeaderName;->X_LI_POP Lcom/linkedin/gen/avro2pegasus/events/nativerum/HttpHeaderName;"
+    },
+    "evidence": "Lcom/linkedin/android/rumclient/RUMResponseHeaderUtil;-><clinit>()V",
+    "offset": 36
+  },
+  {
+    "name": "X-CDN",
+    "value": {
+      "expr": "field:Lcom/linkedin/gen/avro2pegasus/events/nativerum/HttpHeaderName;->X_LI_CDN Lcom/linkedin/gen/avro2pegasus/events/nativerum/HttpHeaderName;"
+    },
+    "evidence": "Lcom/linkedin/android/rumclient/RUMResponseHeaderUtil;-><clinit>()V",
+    "offset": 50
+  },
+  {
+    "name": "X-Cache",
+    "value": {
+      "expr": "field:Lcom/linkedin/gen/avro2pegasus/events/nativerum/HttpHeaderName;->X_CACHE Lcom/linkedin/gen/avro2pegasus/events/nativerum/HttpHeaderName;"
+    },
+    "evidence": "Lcom/linkedin/android/rumclient/RUMResponseHeaderUtil;-><clinit>()V",
+    "offset": 64
+  },
+  {
+    "name": "Content-Type",
+    "value": {
+      "expr": "field:Lcom/linkedin/gen/avro2pegasus/events/nativerum/HttpHeaderName;->CONTENT_TYPE Lcom/linkedin/gen/avro2pegasus/events/nativerum/HttpHeaderName;"
+    },
+    "evidence": "Lcom/linkedin/android/rumclient/RUMResponseHeaderUtil;-><clinit>()V",
+    "offset": 78
+  },
+  {
+    "name": "X-LI-Server-Info",
+    "value": {
+      "expr": "field:Lcom/linkedin/gen/avro2pegasus/events/nativerum/HttpHeaderName;->X_LI_SERVER_INFO Lcom/linkedin/gen/avro2pegasus/events/nativerum/HttpHeaderName;"
+    },
+    "evidence": "Lcom/linkedin/android/rumclient/RUMResponseHeaderUtil;-><clinit>()V",
+    "offset": 92
+  },
+  {
+    "name": "X-li-page-instance",
+    "value": {
+      "expr": "toString(new:Ljava/lang/StringBuilder; + m(new:Ljava/lang/StringBuilder;,field:Lcom/linkedin/android/litrackinglib/metric/Tracker;->trackingCodePrefix Ljava/lang/String;,_background) + 59 + encodeToString(uuidToBytes(randomUUID()),2))",
+      "result_of": "Ljava/lang/StringBuilder;->toString()Ljava/lang/String;"
+    },
+    "evidence": "Lcom/linkedin/android/segment/ChameleonConfigFetcher;->fetchAsync(ZLcom/linkedin/android/segment/ChameleonConfigFetcher$ConfigFetchCallback;)V",
+    "offset": 344
+  },
+  {
+    "name": "X-IsAjaxForm",
+    "value": "1",
+    "evidence": "Lcom/linkedin/android/semaphore/dialogs/BaseReportEntityDialog;->sendActionRequest(Lcom/linkedin/semaphore/models/android/Action;Z)V",
+    "offset": 162
+  },
+  {
+    "name": "X-IsAjaxForm",
+    "value": "1",
+    "evidence": "Lcom/linkedin/android/semaphore/pages/BaseReportFragment;->sendActionRequest(Lcom/linkedin/semaphore/models/android/Action;Z)V",
+    "offset": 148
+  },
+  {
+    "name": "X-LI-Lang",
+    "value": {
+      "expr": "register:v2"
+    },
+    "evidence": "Lcom/linkedin/android/settings/SettingsWebViewContainerFragment;->customRequestHeaderMap()Landroidx/collection/ArrayMap;",
+    "offset": 46
+  },
+  {
+    "name": "Accept-Language",
+    "value": {
+      "expr": "replace(register:v2,95,45)",
+      "result_of": "Ljava/lang/String;->replace(C C)Ljava/lang/String;"
+    },
+    "evidence": "Lcom/linkedin/android/settings/SettingsWebViewContainerFragment;->customRequestHeaderMap()Landroidx/collection/ArrayMap;",
+    "offset": 72
+  },
+  {
+    "name": "X-LI-Track",
+    "value": {
+      "expr": "getXLitrackHeader(requireContext(register:v5),field:Lcom/linkedin/android/settings/SettingsWebViewContainerFragment;->appConfig Lcom/linkedin/android/networking/AppConfig;)",
+      "result_of": "Lcom/linkedin/android/networking/util/XLiTrackHeader;->getXLitrackHeader(Landroid/content/Context; Lcom/linkedin/android/networking/AppConfig;)Ljava/lang/String;"
+    },
+    "evidence": "Lcom/linkedin/android/settings/SettingsWebViewContainerFragment;->customRequestHeaderMap()Landroidx/collection/ArrayMap;",
+    "offset": 232
+  },
+  {
+    "name": "User-Agent",
+    "value": {
+      "expr": "field:Lcom/linkedin/android/settings/SettingsWebViewContainerFragment;->userAgent Ljava/lang/String;"
+    },
+    "evidence": "Lcom/linkedin/android/settings/SettingsWebViewContainerFragment;->shouldInterceptRequest(Landroid/webkit/WebView;Landroid/webkit/WebResourceRequest;)Landroid/webkit/WebResourceResponse;",
+    "offset": 138
+  },
+  {
+    "name": "Content-Type",
+    "value": "application/x-www-form-urlencoded",
+    "evidence": "Lcom/linkedin/android/tos/endpoint/PolicyHeaders;-><clinit>()V",
+    "offset": 22
+  },
+  {
+    "name": "x-requested-with",
+    "value": "XMLHttpRequest",
+    "evidence": "Lcom/linkedin/android/tos/endpoint/PolicyHeaders;-><clinit>()V",
+    "offset": 38
+  },
+  {
+    "name": "X-LI-Retry-Context",
+    "value": {
+      "expr": "toString(new:Lorg/json/JSONObject;)",
+      "result_of": "Lorg/json/JSONObject;->toString()Ljava/lang/String;"
+    },
+    "evidence": "Lcom/linkedin/android/tracking/v2/network/LiTrackingNetworkStack;->postData(Lcom/google/firebase/messaging/Metadata;Lcom/linkedin/android/litrackingcomponents/network/IResponseHandler;)V",
+    "offset": 94
+  },
+  {
+    "name": "Accept",
+    "value": "*/*",
+    "evidence": "Lcom/linkedin/android/util/PSettingsUtil;->getAdditionalHeaders(Ljava/lang/String;)Landroidx/collection/ArrayMap;",
+    "offset": 20
+  },
+  {
+    "name": "X-Requested-With",
+    "value": "XMLHttpRequest",
+    "evidence": "Lcom/linkedin/android/util/PSettingsUtil;->getAdditionalHeaders(Ljava/lang/String;)Landroidx/collection/ArrayMap;",
+    "offset": 54
+  },
+  {
+    "name": "X-UDID",
+    "value": {
+      "expr": "register:v2"
+    },
+    "evidence": "Lcom/linkedin/android/webrouter/core/Request;->createRequestHeaders(Lcom/linkedin/android/networking/request/AbstractRequest;)Ljava/util/LinkedHashMap;",
+    "offset": 34
+  },
+  {
+    "name": "X-LI-Track",
+    "value": {
+      "expr": "getXLitrackHeader(register:v1,field:Lcom/linkedin/android/webrouter/core/Request;->config Ljava/lang/Object;)",
+      "result_of": "Lcom/linkedin/android/networking/util/XLiTrackHeader;->getXLitrackHeader(Landroid/content/Context; Lcom/linkedin/android/networking/AppConfig;)Ljava/lang/String;"
+    },
+    "evidence": "Lcom/linkedin/android/webrouter/core/Request;->createRequestHeaders(Lcom/linkedin/android/networking/request/AbstractRequest;)Ljava/util/LinkedHashMap;",
+    "offset": 66
+  },
+  {
+    "name": "Content-Type",
+    "value": {
+      "expr": "register:v1"
+    },
+    "evidence": "Lcom/linkedin/android/webrouter/core/Request;->createRequestHeaders(Lcom/linkedin/android/networking/request/AbstractRequest;)Ljava/util/LinkedHashMap;",
+    "offset": 100
+  },
+  {
+    "name": "X-UDID",
+    "value": {
+      "expr": "register:v4"
+    },
+    "evidence": "Lcom/linkedin/sdui/viewdata/SplitViewViewData$$ExternalSyntheticLambda0;->invoke()Ljava/lang/Object;",
+    "offset": 1458
+  },
+  {
+    "name": "X-LI-Track",
+    "value": {
+      "expr": "getXLitrackHeader(register:v1,field:Lcom/linkedin/android/upload/dynamic/DynamicUploadTusClient;->appConfig Lcom/linkedin/android/networking/AppConfig;)",
+      "result_of": "Lcom/linkedin/android/networking/util/XLiTrackHeader;->getXLitrackHeader(Landroid/content/Context; Lcom/linkedin/android/networking/AppConfig;)Ljava/lang/String;"
+    },
+    "evidence": "Lcom/linkedin/sdui/viewdata/SplitViewViewData$$ExternalSyntheticLambda0;->invoke()Ljava/lang/Object;",
+    "offset": 1486
+  },
+  {
+    "name": "ACCEPT",
+    "value": {
+      "expr": "valueOf(3152)",
+      "result_of": "Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;"
+    },
+    "evidence": "Lcom/linkedin/symbols/SymbolTableHolder$GeneratedSymbolTable$InnerPopulator15;->populateSymbols([Ljava/lang/String;Ljava/util/HashMap;)V",
+    "offset": 4076
+  }
+]

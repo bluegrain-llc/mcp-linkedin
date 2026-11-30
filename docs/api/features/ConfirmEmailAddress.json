@@ -1,0 +1,212 @@
+{
+  "feature": "ConfirmEmailAddress",
+  "methods": [
+    {
+      "id": "5e3e70d6219ea898",
+      "signature": "Lcom/linkedin/android/ConfirmEmailAddress/EmailManagementController;->send(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/linkedin/android/ConfirmEmailAddress/EmailManagementController$ResultListener;Ljava/lang/String;Z)V",
+      "owner": "Lcom/linkedin/android/ConfirmEmailAddress/EmailManagementController;",
+      "name": "send",
+      "dex": "classes6.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        },
+        {
+          "name": "arg2",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        },
+        {
+          "name": "arg3",
+          "jvm_type": "Lcom/linkedin/android/ConfirmEmailAddress/EmailManagementController$ResultListener;",
+          "type": "com.linkedin.android.ConfirmEmailAddress.EmailManagementController$ResultListener"
+        },
+        {
+          "name": "arg4",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        },
+        {
+          "name": "arg5",
+          "jvm_type": "Z",
+          "type": "boolean"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [
+        "/psettings/email/emailConfirmationMessages"
+      ],
+      "call_evidence": [
+        {
+          "offset": 118,
+          "target": "Lcom/linkedin/android/networking/request/RequestDelegateBuilder;->create()Lcom/linkedin/android/networking/request/RequestDelegateBuilder;",
+          "arguments": []
+        },
+        {
+          "offset": 126,
+          "target": "Lcom/linkedin/android/networking/request/RequestDelegateBuilder;->setParams(Landroidx/collection/ArrayMap;)V",
+          "arguments": [
+            {
+              "expr": "create()",
+              "result_of": "Lcom/linkedin/android/networking/request/RequestDelegateBuilder;->create()Lcom/linkedin/android/networking/request/RequestDelegateBuilder;"
+            },
+            {
+              "expr": "register:v0"
+            }
+          ]
+        },
+        {
+          "offset": 146,
+          "target": "Lcom/linkedin/android/networking/interfaces/RequestFactory;->getAbsoluteRequest(I Ljava/lang/String; Lcom/linkedin/android/networking/interfaces/ResponseListener; Landroid/content/Context; Lcom/linkedin/android/networking/interfaces/RequestDelegate;)Lcom/linkedin/android/networking/request/AbstractRequest;",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/ConfirmEmailAddress/EmailManagementController;->requestFactory Lcom/linkedin/android/networking/interfaces/RequestFactory;"
+            },
+            1,
+            {
+              "expr": "toString(register:v8)",
+              "result_of": "Ljava/lang/StringBuilder;->toString()Ljava/lang/String;"
+            },
+            {
+              "new": "Lcom/google/mlkit/vision/text/internal/zzr;",
+              "expr": "new:Lcom/google/mlkit/vision/text/internal/zzr;",
+              "constructor_arguments": [
+                {
+                  "expr": "register:v11"
+                },
+                6
+              ]
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/ConfirmEmailAddress/EmailManagementController;->context Landroid/content/Context;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/networking/request/RequestDelegateBuilder;->requestDelegate Lcom/linkedin/android/networking/request/DefaultRequestDelegate;"
+            }
+          ]
+        },
+        {
+          "offset": 168,
+          "target": "Lcom/linkedin/android/networking/LinkedInNetwork;->performRequestAsync(Lcom/linkedin/android/networking/request/AbstractRequest;)V",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/networking/NetworkClient;->network Lcom/linkedin/android/networking/LinkedInNetwork;"
+            },
+            {
+              "expr": "getAbsoluteRequest(field:Lcom/linkedin/android/ConfirmEmailAddress/EmailManagementController;->requestFactory Lcom/linkedin/android/networking/interfaces/RequestFactory;,1,toString(register:v8),new:Lcom/google/mlkit/vision/text/internal/zzr;,field:Lcom/linkedin/android/ConfirmEmailAddress/EmailManagementController;->context Landroid/content/Context;,field:Lcom/linkedin/android/networking/request/R",
+              "result_of": "Lcom/linkedin/android/networking/interfaces/RequestFactory;->getAbsoluteRequest(I Ljava/lang/String; Lcom/linkedin/android/networking/interfaces/ResponseListener; Landroid/content/Context; Lcom/linkedin/android/networking/interfaces/RequestDelegate;)Lcom/linkedin/android/networking/request/AbstractRequest;"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "15bdf0f5efed0419",
+      "signature": "Lcom/linkedin/android/ConfirmEmailAddress/EmailManagementController;->sendWorkEmailConfirmation(Ljava/lang/String;Lcom/linkedin/android/ConfirmEmailAddress/EmailManagementController$ResultListener;)V",
+      "owner": "Lcom/linkedin/android/ConfirmEmailAddress/EmailManagementController;",
+      "name": "sendWorkEmailConfirmation",
+      "dex": "classes6.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Lcom/linkedin/android/ConfirmEmailAddress/EmailManagementController$ResultListener;",
+          "type": "com.linkedin.android.ConfirmEmailAddress.EmailManagementController$ResultListener"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [
+        "https://www.linkedin.com/psettings/email/workEmailConfirmationMessages"
+      ],
+      "call_evidence": [
+        {
+          "offset": 80,
+          "target": "Lcom/linkedin/android/networking/request/RequestDelegateBuilder;->create()Lcom/linkedin/android/networking/request/RequestDelegateBuilder;",
+          "arguments": []
+        },
+        {
+          "offset": 96,
+          "target": "Lcom/linkedin/android/networking/request/LinkedInRequestBodyFactory$ByteArrayRequestBody;-><init>(Ljava/lang/String; Z [B)V",
+          "arguments": [
+            {
+              "new": "Lcom/linkedin/android/networking/request/LinkedInRequestBodyFactory$ByteArrayRequestBody;",
+              "expr": "new:Lcom/linkedin/android/networking/request/LinkedInRequestBodyFactory$ByteArrayRequestBody;"
+            },
+            "application/json; charset=utf-8",
+            0,
+            {
+              "expr": "getBytes(toString(new:Lorg/json/JSONObject;),UTF-8)",
+              "result_of": "Ljava/lang/String;->getBytes(Ljava/lang/String;)[B"
+            }
+          ]
+        },
+        {
+          "offset": 126,
+          "target": "Lcom/linkedin/android/networking/interfaces/RequestFactory;->getAbsoluteRequest(I Ljava/lang/String; Lcom/linkedin/android/networking/interfaces/ResponseListener; Landroid/content/Context; Lcom/linkedin/android/networking/interfaces/RequestDelegate;)Lcom/linkedin/android/networking/request/AbstractRequest;",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/ConfirmEmailAddress/EmailManagementController;->requestFactory Lcom/linkedin/android/networking/interfaces/RequestFactory;"
+            },
+            1,
+            "https://www.linkedin.com/psettings/email/workEmailConfirmationMessages",
+            {
+              "new": "Lcom/google/mlkit/vision/text/internal/zzr;",
+              "expr": "new:Lcom/google/mlkit/vision/text/internal/zzr;",
+              "constructor_arguments": [
+                {
+                  "expr": "parameter:arg1",
+                  "type": "com.linkedin.android.ConfirmEmailAddress.EmailManagementController$ResultListener"
+                },
+                6
+              ]
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/ConfirmEmailAddress/EmailManagementController;->context Landroid/content/Context;"
+            },
+            {
+              "expr": "field:Lcom/linkedin/android/networking/request/RequestDelegateBuilder;->requestDelegate Lcom/linkedin/android/networking/request/DefaultRequestDelegate;"
+            }
+          ]
+        },
+        {
+          "offset": 146,
+          "target": "Lcom/linkedin/android/networking/LinkedInNetwork;->performRequestAsync(Lcom/linkedin/android/networking/request/AbstractRequest;)V",
+          "arguments": [
+            {
+              "expr": "field:Lcom/linkedin/android/networking/NetworkClient;->network Lcom/linkedin/android/networking/LinkedInNetwork;"
+            },
+            {
+              "expr": "getAbsoluteRequest(field:Lcom/linkedin/android/ConfirmEmailAddress/EmailManagementController;->requestFactory Lcom/linkedin/android/networking/interfaces/RequestFactory;,1,https://www.linkedin.com/psettings/email/workEmailConfirmationMessages,new:Lcom/google/mlkit/vision/text/internal/zzr;,field:Lcom/linkedin/android/ConfirmEmailAddress/EmailManagementController;->context Landroid/content/Context;",
+              "result_of": "Lcom/linkedin/android/networking/interfaces/RequestFactory;->getAbsoluteRequest(I Ljava/lang/String; Lcom/linkedin/android/networking/interfaces/ResponseListener; Landroid/content/Context; Lcom/linkedin/android/networking/interfaces/RequestDelegate;)Lcom/linkedin/android/networking/request/AbstractRequest;"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    }
+  ]
+}

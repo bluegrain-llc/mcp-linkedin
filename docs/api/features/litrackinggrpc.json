@@ -1,0 +1,204 @@
+{
+  "feature": "litrackinggrpc",
+  "methods": [
+    {
+      "id": "8678e4211ba27c66",
+      "signature": "Lcom/linkedin/android/litrackinggrpc/generated/proto/com/linkedin/events/GenericActionEvent;->getProtoFullName()Ljava/lang/String;",
+      "owner": "Lcom/linkedin/android/litrackinggrpc/generated/proto/com/linkedin/events/GenericActionEvent;",
+      "name": "getProtoFullName",
+      "dex": "classes4.dex",
+      "parameters": [],
+      "return_type": "java.lang.String",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "ae513dce5ecf2d41",
+      "signature": "Lcom/linkedin/android/litrackinggrpc/generated/proto/com/linkedin/events/GenericImpressionEvent;->getProtoFullName()Ljava/lang/String;",
+      "owner": "Lcom/linkedin/android/litrackinggrpc/generated/proto/com/linkedin/events/GenericImpressionEvent;",
+      "name": "getProtoFullName",
+      "dex": "classes4.dex",
+      "parameters": [],
+      "return_type": "java.lang.String",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "ff0ed197ab9c4476",
+      "signature": "Lcom/linkedin/android/litrackinggrpc/generated/proto/com/linkedin/events/GenericMediaStateChangeEvent;->getProtoFullName()Ljava/lang/String;",
+      "owner": "Lcom/linkedin/android/litrackinggrpc/generated/proto/com/linkedin/events/GenericMediaStateChangeEvent;",
+      "name": "getProtoFullName",
+      "dex": "classes4.dex",
+      "parameters": [],
+      "return_type": "java.lang.String",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "301c827b304322d2",
+      "signature": "Lcom/linkedin/android/litrackinggrpc/generated/proto/com/linkedin/events/NavigationEvent;->getProtoFullName()Ljava/lang/String;",
+      "owner": "Lcom/linkedin/android/litrackinggrpc/generated/proto/com/linkedin/events/NavigationEvent;",
+      "name": "getProtoFullName",
+      "dex": "classes4.dex",
+      "parameters": [],
+      "return_type": "java.lang.String",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "f911138a83759292",
+      "signature": "Lcom/linkedin/android/litrackinggrpc/generated/proto/com/linkedin/events/UserRequestHeader;->access$2800(Lcom/linkedin/android/litrackinggrpc/generated/proto/com/linkedin/events/UserRequestHeader;Ljava/lang/String;)V",
+      "owner": "Lcom/linkedin/android/litrackinggrpc/generated/proto/com/linkedin/events/UserRequestHeader;",
+      "name": "access$2800",
+      "dex": "classes4.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/litrackinggrpc/generated/proto/com/linkedin/events/UserRequestHeader;",
+          "type": "com.linkedin.android.litrackinggrpc.generated.proto.com.linkedin.events.UserRequestHeader"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [
+        {
+          "offset": 0,
+          "target": "Lcom/linkedin/android/litrackinggrpc/generated/proto/com/linkedin/events/UserRequestHeader;->setUserAgent(Ljava/lang/String;)V",
+          "arguments": [
+            {
+              "expr": "parameter:arg0",
+              "type": "com.linkedin.android.litrackinggrpc.generated.proto.com.linkedin.events.UserRequestHeader"
+            },
+            {
+              "expr": "parameter:arg1",
+              "type": "java.lang.String"
+            }
+          ]
+        }
+      ],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "f2ae33d2b448e4c9",
+      "signature": "Lcom/linkedin/android/litrackinggrpc/generated/proto/com/linkedin/events/lix/LixTreatmentsEvent;->getProtoFullName()Ljava/lang/String;",
+      "owner": "Lcom/linkedin/android/litrackinggrpc/generated/proto/com/linkedin/events/lix/LixTreatmentsEvent;",
+      "name": "getProtoFullName",
+      "dex": "classes4.dex",
+      "parameters": [],
+      "return_type": "java.lang.String",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "d7b3bf26422f6823",
+      "signature": "Lcom/linkedin/android/litrackinggrpc/generated/proto/com/linkedin/events/mobile/MobileApplicationSessionEvent;->getProtoFullName()Ljava/lang/String;",
+      "owner": "Lcom/linkedin/android/litrackinggrpc/generated/proto/com/linkedin/events/mobile/MobileApplicationSessionEvent;",
+      "name": "getProtoFullName",
+      "dex": "classes4.dex",
+      "parameters": [],
+      "return_type": "java.lang.String",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "25114ced70fc206c",
+      "signature": "Lcom/linkedin/android/litrackinggrpc/generated/proto/com/linkedin/events/tracers/OtelPilotClientTraceEvent;->getProtoFullName()Ljava/lang/String;",
+      "owner": "Lcom/linkedin/android/litrackinggrpc/generated/proto/com/linkedin/events/tracers/OtelPilotClientTraceEvent;",
+      "name": "getProtoFullName",
+      "dex": "classes4.dex",
+      "parameters": [],
+      "return_type": "java.lang.String",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    },
+    {
+      "id": "66d8ccc8eb7864f4",
+      "signature": "Lcom/linkedin/android/litrackinggrpc/generated/si/ResourceKey;->access$100(Lcom/linkedin/android/litrackinggrpc/generated/si/ResourceKey;Ljava/lang/String;)V",
+      "owner": "Lcom/linkedin/android/litrackinggrpc/generated/si/ResourceKey;",
+      "name": "access$100",
+      "dex": "classes8.dex",
+      "parameters": [
+        {
+          "name": "arg0",
+          "jvm_type": "Lcom/linkedin/android/litrackinggrpc/generated/si/ResourceKey;",
+          "type": "com.linkedin.android.litrackinggrpc.generated.si.ResourceKey"
+        },
+        {
+          "name": "arg1",
+          "jvm_type": "Ljava/lang/String;",
+          "type": "java.lang.String"
+        }
+      ],
+      "return_type": "void",
+      "routes": [],
+      "query_ids": [],
+      "variables": [],
+      "response_fields": [],
+      "model_types": [],
+      "http_methods_observed": [],
+      "protocol_literals": [],
+      "call_evidence": [],
+      "confidence": "static network candidate; does not establish a callable endpoint"
+    }
+  ]
+}
