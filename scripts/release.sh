@@ -20,6 +20,7 @@ commit="$(git rev-parse HEAD 2>/dev/null || printf 'uncommitted')"
 staging="$(mktemp -d)"
 trap 'rm -rf "$staging"' EXIT
 mkdir -p dist "$staging/licenses"
+cp "$(go env GOROOT)/LICENSE" "$staging/licenses/go-LICENSE.txt"
 go mod download
 while IFS='|' read -r module directory; do
   [[ "$module" == github.com/bluegrain-llc/mcp-linkedin || -z "$directory" ]] && continue
