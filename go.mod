@@ -3,7 +3,7 @@ module github.com/bluegrain-llc/mcp-linkedin
 go 1.25.0
 
 require (
-	github.com/modelcontextprotocol/go-sdk v1.8.0
+	github.com/modelcontextprotocol/go-sdk v1.9.0
 	golang.org/x/term v0.39.0
 )
 
